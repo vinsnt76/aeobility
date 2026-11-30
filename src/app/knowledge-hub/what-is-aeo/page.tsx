@@ -854,6 +854,12 @@ export default function WhatIsAeoPage() {
                   Explore Fixed-Scope Micro-Sprints
                 </Link>
               </div>
+              <p className="text-xs text-slate-400 pt-1">
+                Prefer founder-led technical execution? Work directly with our{' '}
+                <Link href="/about/freelance-seo-consultant-perth" className="text-aeo-cyan hover:underline font-semibold">
+                  Perth freelance SEO &amp; AEO consultant
+                </Link>.
+              </p>
             </div>
           </section>
 

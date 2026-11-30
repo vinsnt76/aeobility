@@ -920,6 +920,14 @@ export default function GEOKnowledgeNodePage() {
                   <ArrowRight className="w-4 h-4" />
                 </Link>
               </div>
+              <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 pt-2 text-xs text-white/70">
+                <Link href="/services/aeo/definition" className="text-aeo-cyan hover:underline font-semibold">
+                  Read the AEO Meaning &amp; Definition Guide &rarr;
+                </Link>
+                <Link href="/about/freelance-seo-consultant-perth" className="text-aeo-cyan hover:underline font-semibold">
+                  Work with a Perth Freelance SEO &amp; AEO Consultant &rarr;
+                </Link>
+              </div>
             </div>
           </div>
 

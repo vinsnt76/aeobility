@@ -582,7 +582,7 @@ export default function AiSeoToolsPage() {
               <span className="text-xs font-mono font-bold text-cyan-400 uppercase tracking-wider block">Foundational Methodology</span>
               <h2 className="text-2xl sm:text-3xl font-bold text-white font-soehne-breit">Understanding AEO Methodology</h2>
               <p className="text-sm text-zinc-300 font-serif leading-relaxed max-w-3xl">
-                Before selecting software tools, review our <Link href="/knowledge-hub/what-is-aeo" className="text-aeo-cyan underline hover:text-cyan-300 font-semibold">comprehensive Answer Engine Optimisation definition guide</Link> to see how self-contained, direct answer passages and clear factual statements work when AI search engines read and extract page content.
+                Before selecting software tools, review our <Link href="/knowledge-hub/what-is-aeo" className="text-aeo-cyan underline hover:text-cyan-300 font-semibold">comprehensive Answer Engine Optimisation guide</Link> and our technical <Link href="/services/aeo/definition" className="text-aeo-cyan underline hover:text-cyan-300 font-semibold">AEO meaning and RAG definition</Link> to see how self-contained, direct answer passages and clear factual statements work when AI search engines read and extract page content.
               </p>
             </div>
           </section>
@@ -604,7 +604,7 @@ export default function AiSeoToolsPage() {
               <span className="text-xs font-mono font-bold text-cyan-400 uppercase tracking-wider block">Local Strategy</span>
               <h2 className="text-2xl sm:text-3xl font-bold text-white font-soehne-breit">Local AEO Implementation in Australia</h2>
               <p className="text-sm text-zinc-300 font-serif leading-relaxed max-w-3xl">
-                Short-term automated scripts often backfire, causing AI engines to hallucinate or mislabel core business details. In our <Link href="/knowledge-hub/case-studies/aeo-geo-blueprint-90-days" className="text-aeo-cyan underline hover:text-cyan-300 font-semibold">78-day field trial</Link>, we focused on cleaning up basic entity data and structuring on-page answers. Over the test period, clear, verifiable business citations increased significantly across conversational search tools compared to unverified keyword pages. Working alongside a <Link href="/services/perth/seo-specialist" className="text-aeo-cyan underline hover:text-cyan-300 font-semibold">Perth SEO specialist and local AEO consultant</Link> ensures consistent entity facts beat keyword stuffing every time.
+                Short-term automated scripts often backfire, causing AI engines to hallucinate or mislabel core business details. In our <Link href="/knowledge-hub/case-studies/aeo-geo-blueprint-90-days" className="text-aeo-cyan underline hover:text-cyan-300 font-semibold">78-day field trial</Link>, we focused on cleaning up basic entity data and structuring on-page answers. Over the test period, clear, verifiable business citations increased significantly across conversational search tools compared to unverified keyword pages. Working alongside a <Link href="/services/perth/seo-specialist" className="text-aeo-cyan underline hover:text-cyan-300 font-semibold">Perth SEO specialist</Link> or directly with our <Link href="/about/freelance-seo-consultant-perth" className="text-aeo-cyan underline hover:text-cyan-300 font-semibold">Perth freelance SEO and AEO consultant</Link> ensures consistent entity facts beat keyword stuffing every time.
               </p>
             </div>
           </section>

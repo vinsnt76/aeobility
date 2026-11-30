@@ -325,7 +325,7 @@ export default function AEODefinitionPage() {
                 <span>Executive Summary &bull; Digital Marketing &amp; Search Architecture</span>
               </p>
               <p className="text-sm sm:text-base text-white/90 leading-relaxed font-light">
-                In digital marketing, <strong>AEO (Answer Engine Optimisation)</strong> means structuring your website facts, Schema.org markup, and concise answer passages so AI search engines such as Google AI Overviews, ChatGPT, and Perplexity can retrieve, verify, and cite your business directly. Unlike legacy keyword-only SEO, AEO formats each claim for machine extraction and entity verification. For a top-of-funnel primer on{' '}
+                <strong>AEO meaning in digital marketing:</strong> Answer Engine Optimisation (AEO) is the practice of structuring your website facts, Schema.org markup, and concise answer passages so Google AI Overviews, ChatGPT, and Perplexity can retrieve, verify, and cite your business directly. Unlike legacy keyword-only SEO, AEO formats each claim for machine extraction and entity verification. For a top-of-funnel primer on{' '}
                 <Link href="/knowledge-hub/what-is-aeo" className="text-[#00E5FF] font-semibold hover:underline">
                   what is AEO
                 </Link>, visit our Knowledge Hub guide.
