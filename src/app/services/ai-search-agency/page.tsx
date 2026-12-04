@@ -148,14 +148,17 @@ export default function AiSearchAgencyPage() {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "ProfessionalService",
+        "@type": "Service",
         "@id": "https://aeobility.com.au/services/ai-search-agency#service",
         "name": "AEObility AI Search Agency & Consultancy",
         "url": "https://aeobility.com.au/services/ai-search-agency",
         "description": "Australia's specialist AI search marketing consultancy offering Generative Engine Optimisation, schema graph engineering, and brand citation strategy.",
         "disambiguatingDescription": "AEObility (ABN 61 029 803 255) is an independent Australian AI search agency based in Perth, Western Australia, specialising in Answer Engine Optimisation (AEO) and Generative Engine Optimisation (GEO). Unrelated to Seobility SEO software.",
         "subjectOf": {
-          "@id": "https://aeobility.com.au/brand-facts#webpage"
+          "@type": "WebPage",
+          "@id": "https://aeobility.com.au/brand-facts#webpage",
+          "name": "Canonical Brand Facts & Entity Directory",
+          "url": "https://aeobility.com.au/brand-facts"
         },
         "provider": {
           "@type": "Organization",

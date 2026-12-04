@@ -17,11 +17,17 @@ export const getGeoMarketingSchemaGraph = (faqs?: FaqItem[]) => {
       "description": "AEObility helps Perth and Australian businesses improve visibility, brand accuracy, and citation consistency across Google AI features, ChatGPT Search, Perplexity and Gemini.",
       "inLanguage": "en-AU",
       "isPartOf": {
-        "@id": "https://aeobility.com.au/#website"
+        "@type": "WebSite",
+        "@id": "https://aeobility.com.au/#website",
+        "name": "AEObility",
+        "url": "https://aeobility.com.au"
       },
       "about": [
         {
-          "@id": "https://aeobility.com.au/#organization"
+          "@type": "Organization",
+          "@id": "https://aeobility.com.au/#organization",
+          "name": "AEObility",
+          "url": "https://aeobility.com.au"
         },
         {
           "@type": "Thing",
@@ -151,7 +157,10 @@ export const getGeoMarketingSchemaGraph = (faqs?: FaqItem[]) => {
         }
       ],
       "parentOrganization": {
-        "@id": "https://aeobility.com.au/#organization"
+        "@type": "Organization",
+        "@id": "https://aeobility.com.au/#organization",
+        "name": "AEObility",
+        "url": "https://aeobility.com.au"
       }
     },
     {

@@ -21,7 +21,8 @@ import {
   FileText, 
   ChevronDown, 
   HelpCircle, 
-  Code
+  Code,
+  Check
 } from 'lucide-react';
 
 export const BLUEPRINT_INTERNAL_LINKS = [
@@ -67,7 +68,7 @@ export default function AEOBlueprintPage() {
   const faqs = [
     {
       question: "What is included in the Strategic Blueprint?",
-      answer: "The Blueprint includes a website visibility assessment, structured-data review, visibility scorecard, prioritised 90-day action roadmap, and an audit of key service and content pages. You receive practical recommendations for technical gap analysis and entity optimisation."
+      answer: "The Strategic Blueprint includes four core deliverables: a 5-Check, 15-Point AEO & GEO Readiness Audit Report; an @id Entity Map with Code & Schema Recommendations; a Prioritised 90-Day Implementation Roadmap; and a 30-Min Walkthrough Call delivered on a 5-Day SLA with minimal disruption to your team."
     },
     {
       question: "How long does the Blueprint take to deliver?",
@@ -218,7 +219,7 @@ export default function AEOBlueprintPage() {
                       <strong className="text-white font-semibold">Why we recommend:</strong> The Strategic Blueprint (BPSTRAT) is a standalone $995 AUD ex. GST deep technical audit and 90-day execution roadmap that identifies entity gaps, schema errors, and LLM answer-retrieval blind spots.
                     </p>
                     <p>
-                      <strong className="text-white font-semibold">Understand the bottlenecks before investing further:</strong> Completed within 5-10 business days, the blueprint delivers a site crawl review, knowledge graph audit, and prioritised action plan.
+                      <strong className="text-white font-semibold">Understand the bottlenecks before investing further:</strong> Completed within 5 business days with minimal disruption, the blueprint delivers a 15-point AEO &amp; GEO audit, @id entity map, and prioritised 90-day implementation roadmap.
                     </p>
                     <p>
                       <strong className="text-white font-semibold">Risk Reversal:</strong> 100% of your $995 Blueprint fee is credited toward eligible AEO implementation sprints within 60 calendar days.
@@ -226,11 +227,36 @@ export default function AEOBlueprintPage() {
                   </div>
                 </div>
 
+                {/* What's Included Checklist */}
+                <div className="pt-5 border-t border-white/10 space-y-3">
+                  <div className="text-xs font-mono uppercase tracking-wider text-aeo-cyan font-bold">
+                    WHAT&apos;S INCLUDED IN THE BLUEPRINT:
+                  </div>
+                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm font-sans text-slate-100">
+                    <li className="flex items-start gap-2.5 p-2.5 rounded-xl bg-black/40 border border-white/10">
+                      <Check className="w-4 h-4 text-aeo-cyan shrink-0 mt-0.5" />
+                      <span>5-Check, 15-Point AEO &amp; GEO Readiness Audit Report</span>
+                    </li>
+                    <li className="flex items-start gap-2.5 p-2.5 rounded-xl bg-black/40 border border-white/10">
+                      <Check className="w-4 h-4 text-aeo-cyan shrink-0 mt-0.5" />
+                      <span><code className="font-mono text-aeo-cyan">@id</code> Entity Map, Code &amp; Schema Recommendations</span>
+                    </li>
+                    <li className="flex items-start gap-2.5 p-2.5 rounded-xl bg-black/40 border border-white/10">
+                      <Check className="w-4 h-4 text-aeo-cyan shrink-0 mt-0.5" />
+                      <span>Prioritised 90-Day Implementation Roadmap</span>
+                    </li>
+                    <li className="flex items-start gap-2.5 p-2.5 rounded-xl bg-black/40 border border-white/10">
+                      <Check className="w-4 h-4 text-aeo-cyan shrink-0 mt-0.5" />
+                      <span>30-Min Walkthrough Call (5-Day SLA, Minimal Disruption)</span>
+                    </li>
+                  </ul>
+                </div>
+
                 {/* Von Restorff Isolated SLA & Guarantee Stat Blocks with Oversized Numerals */}
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-white/10 font-mono">
                   <div className="p-4 rounded-xl bg-black/60 border border-white/10 space-y-1">
-                    <span className="text-3xl sm:text-4xl font-extrabold text-cyan-300 block tracking-tight">5-10 Days</span>
-                    <span className="text-[11px] font-mono uppercase tracking-wider text-slate-300 block">Delivery Turnaround</span>
+                    <span className="text-3xl sm:text-4xl font-extrabold text-cyan-300 block tracking-tight">5 Days</span>
+                    <span className="text-[11px] font-mono uppercase tracking-wider text-slate-300 block">Delivery SLA + Walkthrough</span>
                   </div>
                   <div className="p-4 rounded-xl bg-black/60 border border-white/10 space-y-1">
                     <span className="text-3xl sm:text-4xl font-extrabold text-white block tracking-tight">$995</span>

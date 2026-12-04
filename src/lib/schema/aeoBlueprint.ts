@@ -19,7 +19,7 @@ export interface FaqItem {
 export const DEFAULT_BLUEPRINT_FAQS: FaqItem[] = [
   {
     question: "What is included in the Strategic Blueprint?",
-    answer: "The Blueprint includes a website visibility assessment, structured-data review, visibility scorecard, prioritised 90-day action roadmap, and an audit of key service and content pages. You receive practical recommendations for technical gap analysis and entity optimisation."
+    answer: "The Strategic Blueprint includes four core deliverables: a 5-Check, 15-Point AEO & GEO Readiness Audit Report; an @id Entity Map with Code & Schema Recommendations; a Prioritised 90-Day Implementation Roadmap; and a 30-Min Walkthrough Call delivered on a 5-Day SLA with minimal disruption to your team."
   },
   {
     question: "How long does the Blueprint take to deliver?",
@@ -187,8 +187,23 @@ export const getAeoBlueprintSchemaGraph = (faqs?: FaqItem[]) => {
         "additionalProperty": [
           {
             "@type": "PropertyValue",
-            "name": "Delivery SLA",
-            "value": "5 Business Days"
+            "name": "Audit Report",
+            "value": "5-Check, 15-Point AEO & GEO Readiness Audit Report"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Entity & Schema Deliverables",
+            "value": "@id Entity Map, Code & Schema Recommendations"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Implementation Roadmap",
+            "value": "Prioritised 90-Day Implementation Roadmap"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Walkthrough & SLA",
+            "value": "30-Min Walkthrough Call (5-Day SLA, Minimal Disruption)"
           },
           {
             "@type": "PropertyValue",
