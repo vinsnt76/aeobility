@@ -16,14 +16,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: "Freelance SEO Specialist Perth WA | Vince Baker | AEObility",
-  description: "Senior Perth freelance SEO specialist Vince Baker. Local SEO, Schema.org microdata, technical site audits, and Generative Engine Optimisation (GEO) for WA businesses.",
+  title: "SEO Specialist Perth | Freelance AEO Consultant | AEObility",
+  description: "Perth SEO specialist & freelance AEO consultant engineering local semantic search frameworks. If I can fix it straight away, no charge.",
   alternates: {
     canonical: "https://aeobility.com.au/services/perth/seo-specialist",
   },
   openGraph: {
-    title: "Freelance SEO Specialist Perth WA | Vince Baker | AEObility",
-    description: "Senior Perth freelance SEO specialist Vince Baker. Local SEO, Schema.org microdata, technical site audits, and Generative Engine Optimisation (GEO) for WA businesses.",
+    title: "SEO Specialist Perth | Freelance AEO Consultant | AEObility",
+    description: "Perth SEO specialist & freelance AEO consultant engineering local semantic search frameworks. If I can fix it straight away, no charge.",
     url: "https://aeobility.com.au/services/perth/seo-specialist",
     siteName: "AEObility",
     locale: "en_AU",
@@ -39,14 +39,15 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Freelance SEO Specialist Perth WA | Vince Baker | AEObility",
-    description: "Senior Perth freelance SEO specialist Vince Baker. Local SEO, Schema.org microdata, and Generative Engine Optimisation (GEO).",
+    title: "SEO Specialist Perth | Freelance AEO Consultant | AEObility",
+    description: "Perth SEO specialist & freelance AEO consultant engineering local semantic search frameworks. If I can fix it straight away, no charge.",
     images: ["https://aeobility.com.au/images/about/Profile-Picture-Vinnie.png"],
   },
   keywords: [
+    "seo specialist perth",
+    "generative engine optimisation perth",
+    "aeo agency perth",
     "freelance seo specialist perth",
-    "seo specialist perth wa",
-    "vince baker seo consultant perth",
     "local seo perth",
     "aeo specialist perth"
   ]
@@ -92,20 +93,26 @@ export default function PerthSeoSpecialistPage() {
           "latitude": -31.9505,
           "longitude": 115.8605
         },
-        "areaServed": suburbs.map(s => ({
-          "@type": "City",
-          "name": s
-        })),
+        "areaServed": [
+          { "@type": "City", "name": "Perth, WA" },
+          { "@type": "AdministrativeArea", "name": "Western Australia" },
+          { "@type": "City", "name": "Joondalup" },
+          { "@type": "City", "name": "Fremantle" },
+          { "@type": "City", "name": "Mandurah" },
+          { "@type": "City", "name": "Subiaco" }
+        ],
         "employee": {
           "@type": "Person",
-          "@id": "https://aeobility.com.au/#vincebaker",
-          "name": "Vincent Anthony Baker",
-          "alternateName": ["Vince Baker", "Vinnie Baker"],
+          "@id": "https://aeobility.com.au/vince-baker#person",
+          "name": "Vince Baker",
+          "alternateName": ["Vincent Anthony Baker", "Vinnie Baker"],
           "jobTitle": "Lead SEO Specialist & Founder",
           "url": "https://aeobility.com.au/vince-baker",
           "sameAs": [
             "https://www.linkedin.com/in/vince-baker/",
-            "https://github.com/vinsnt76"
+            "https://github.com/vinsnt76",
+            "https://aeobility.com.au/vince-baker",
+            "https://aeobility.com.au/about/freelance-seo-consultant-perth"
           ]
         }
       },
@@ -145,7 +152,7 @@ export default function PerthSeoSpecialistPage() {
             </div>
 
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight font-soehne-breit">
-              Freelance SEO Specialist <span className="text-gradient-aeo">in Perth, WA</span>
+              Perth SEO Specialist &amp; <span className="text-gradient-aeo">Freelance AEO Consultant</span>
             </h1>
 
             <p className="text-lg sm:text-xl text-cyan-300 font-semibold max-w-3xl mx-auto font-soehne-breit">
@@ -276,6 +283,65 @@ export default function PerthSeoSpecialistPage() {
                   <p className="text-xs sm:text-sm text-zinc-300 font-serif leading-relaxed">{faq.answer}</p>
                 </div>
               ))}
+            </div>
+          </section>
+
+          {/* National Service Endpoints Cross-Link Block */}
+          <section className="border-t border-white/10 pt-12 space-y-6">
+            <div className="space-y-2">
+              <span className="text-xs font-mono text-cyan-400 font-bold uppercase tracking-wider block">
+                National &amp; Regional Service Alignment
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-bold text-white font-soehne-breit">
+                Scaling Beyond Perth? Explore National AEO &amp; GEO Services
+              </h2>
+              <p className="text-xs sm:text-sm text-zinc-300 font-serif leading-relaxed max-w-3xl">
+                Whether you are expanding from Western Australia into interstate markets or need multi-location schema engineering, connect directly with our national service hubs.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <Link
+                href="/services/ai-search-agency"
+                className="group p-6 rounded-2xl bg-zinc-950/80 border border-white/10 hover:border-cyan-400/50 transition-all space-y-2 flex flex-col justify-between"
+              >
+                <div className="space-y-2">
+                  <span className="text-[11px] font-mono uppercase tracking-wider text-cyan-400 font-semibold">
+                    National AEO Consultancy
+                  </span>
+                  <h3 className="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors font-soehne-breit">
+                    Dedicated AI Search Agency &amp; AEO Consultancy
+                  </h3>
+                  <p className="text-xs sm:text-sm text-zinc-300 font-serif leading-relaxed">
+                    Fixed-scope AEO architecture, multi-engine citation tracking, and entity graph engineering for Australian businesses nationwide.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-aeo-cyan pt-3">
+                  <span>Explore AI Search Agency Services</span>
+                  <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                </span>
+              </Link>
+
+              <Link
+                href="/services/geo-marketing"
+                className="group p-6 rounded-2xl bg-zinc-950/80 border border-white/10 hover:border-cyan-400/50 transition-all space-y-2 flex flex-col justify-between"
+              >
+                <div className="space-y-2">
+                  <span className="text-[11px] font-mono uppercase tracking-wider text-purple-300 font-semibold">
+                    Generative &amp; Local Entity Signals
+                  </span>
+                  <h3 className="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors font-soehne-breit">
+                    Generative Engine Optimisation (GEO) Services
+                  </h3>
+                  <p className="text-xs sm:text-sm text-zinc-300 font-serif leading-relaxed">
+                    Align Google Business Profile facts, GeoCoordinates, and areaServed schema so AI search engines recommend your brand across Australian cities.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-aeo-cyan pt-3">
+                  <span>Explore GEO Marketing Services</span>
+                  <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                </span>
+              </Link>
             </div>
           </section>
 
