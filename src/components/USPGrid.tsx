@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 import { Eye, Target, MessageSquare } from 'lucide-react';
 
 interface USPCardProps {
@@ -83,7 +84,10 @@ export default function USPGrid() {
               Capture High-Intent Demand Across Google, Maps, and AI
             </h2>
             <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-[56ch]">
-              We organise your business facts and website code so Google, Maps, and AI search systems can verify what you offer and recommend you.
+              We organise your business facts and website code so Google, Maps, and AI search systems can verify what you offer and recommend you. Evaluating software first? Explore our{' '}
+              <Link href="/knowledge-hub/ai-seo-tools" className="text-[#00E5FF] underline hover:text-cyan-300 font-medium">
+                top-rated AI SEO tools &amp; AEO software comparison
+              </Link>.
             </p>
           </div>
         </header>

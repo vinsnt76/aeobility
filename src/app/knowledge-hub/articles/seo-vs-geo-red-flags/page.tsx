@@ -411,6 +411,24 @@ export default function SeoVsGeoRedFlagsPage() {
               </article>
             ))}
           </div>
+          {/* Mid-Article Diagnostic Callout */}
+          <div className="p-6 rounded-2xl bg-cyan-950/20 border border-cyan-500/30 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="space-y-1">
+              <p className="text-xs font-mono uppercase tracking-wider text-aeo-cyan font-semibold">
+                Check Your Live Entity Signals
+              </p>
+              <p className="text-sm text-zinc-200 font-serif leading-relaxed">
+                Seeing one or more of these five red flags on your domain? Test how Google AI Overviews, ChatGPT, and Perplexity read your site right now.
+              </p>
+            </div>
+            <Link
+              href="/diagnostic"
+              className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-aeo-cyan text-black font-bold text-xs sm:text-sm hover:bg-white transition-colors whitespace-nowrap shrink-0"
+            >
+              <span>run a free AI search diagnostic audit</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
         </section>
 
         {/* SECTION 2: THE OPERATIONAL DIFFERENCE TABLE */}

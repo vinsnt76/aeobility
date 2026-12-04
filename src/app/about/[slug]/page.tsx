@@ -270,6 +270,12 @@ export default async function Page({ params }: PageProps) {
                 Explore Perth &amp; Australia AEO Services &rarr;
               </Link>
               <Link
+                href="/services/geo-marketing"
+                className="text-aeo-cyan hover:underline font-semibold"
+              >
+                Generative Engine Optimisation (GEO) services &rarr;
+              </Link>
+              <Link
                 href="/solutions/aeo-blueprint"
                 className="text-white/80 hover:text-aeo-cyan hover:underline font-medium"
               >

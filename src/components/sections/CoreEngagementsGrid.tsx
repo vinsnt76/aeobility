@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 import { ArrowRight, Sparkles, Rocket, Compass, Clock, Boxes, ShieldCheck } from 'lucide-react';
 import { PackageSelectLink } from '@/components/sections/PackageSelectLink';
 import { PRICING_TIERS, TECHNICAL_SPRINT_CATALOG, formatAudCurrency } from '@/lib/pricing';
@@ -44,7 +45,11 @@ export function CoreEngagementsGrid() {
             Fixed-Scope Sprints.
           </h2>
           <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-[56ch]">
-            Work directly with an Australian AEO specialist to improve your visibility across Google, Maps, and AI search. Every sprint has a clear scope and fixed price.
+            Work directly with a{' '}
+            <Link href="/services/perth/seo-specialist" className="text-[#00E5FF] underline hover:text-cyan-300 font-medium">
+              Perth SEO specialist &amp; local AEO consultant
+            </Link>{' '}
+            to improve your visibility across Google, Maps, and AI search. Every sprint has a clear scope and fixed price.
           </p>
         </header>
 
