@@ -299,6 +299,11 @@ export default function AiSeoToolsPage() {
       {
         "@type": "FAQPage",
         "@id": "https://aeobility.com.au/knowledge-hub/ai-seo-tools#faq",
+        "url": "https://aeobility.com.au/knowledge-hub/ai-seo-tools",
+        "inLanguage": "en-AU",
+        "isPartOf": {
+          "@id": "https://aeobility.com.au/knowledge-hub/ai-seo-tools#webpage"
+        },
         "mainEntity": faqs.map(f => ({
           "@type": "Question",
           "name": f.question,

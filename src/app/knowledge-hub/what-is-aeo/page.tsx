@@ -126,6 +126,11 @@ export default function WhatIsAeoPage() {
       {
         "@type": "FAQPage",
         "@id": "https://aeobility.com.au/knowledge-hub/what-is-aeo#faq",
+        "url": "https://aeobility.com.au/knowledge-hub/what-is-aeo",
+        "inLanguage": "en-AU",
+        "isPartOf": {
+          "@id": "https://aeobility.com.au/knowledge-hub/what-is-aeo#webpage"
+        },
         "mainEntity": faqs.map(f => ({
           "@type": "Question",
           "name": f.question,
@@ -301,8 +306,8 @@ export default function WhatIsAeoPage() {
                 <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
                   Why AEO Matters for Your Business
                 </h2>
-                <p className="text-sm sm:text-base text-slate-200 font-serif leading-relaxed max-w-3xl">
-                  People no longer just click links on Google. They ask AI assistants like ChatGPT, Perplexity, and Google AI Overviews for direct recommendations. If your web copy is vague, AI engines simply recommend your competitor instead.
+                <p data-monotopical="true" className="text-sm sm:text-base text-slate-200 font-sans leading-relaxed max-w-4xl">
+                  Answer Engine Optimisation matters because high-intent buyers increasingly ask ChatGPT, Perplexity, Gemini, and Google AI Overviews for direct recommendations instead of clicking through ten blue links. When your website relies on vague marketing copy or fragmented metadata, generative models struggle to verify your offerings and cite better-structured competitors instead. By publishing clear entity definitions, connected JSON-LD schema, and self-contained answer blocks, your business protects visibility in zero-click search environments and captures qualified buyers at the exact moment AI engines synthesise purchasing shortlists.
                 </p>
               </div>
 

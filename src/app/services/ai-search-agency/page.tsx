@@ -150,7 +150,8 @@ export default function AiSearchAgencyPage() {
         "url": "https://aeobility.com.au/services/ai-search-agency",
         "description": "Australia's specialist AI search marketing consultancy offering Generative Engine Optimisation, schema graph engineering, and brand citation strategy.",
         "provider": {
-          "@type": "Organisation",
+          "@type": "Organization",
+          "@id": "https://aeobility.com.au/#organization",
           "name": "AEObility",
           "url": "https://aeobility.com.au"
         },
@@ -253,6 +254,20 @@ export default function AiSearchAgencyPage() {
             </div>
           </section>
 
+          {/* Atomic Answer Block (90-120 tokens) */}
+          <section
+            data-entity-id="aeobility:services:ai-search-agency"
+            data-monotopical="true"
+            className="atomic-answer-block relative isolate rounded-2xl bg-slate-900/60 backdrop-blur-md border border-cyan-500/25 p-6 sm:p-8 space-y-3 max-w-4xl mx-auto"
+          >
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit tracking-tight">
+              What Does an AI Search Agency &amp; AEO Consultancy Do?
+            </h2>
+            <p className="text-sm sm:text-base text-slate-200 font-sans leading-relaxed">
+              An AI search agency and Answer Engine Optimisation (AEO) consultancy engineers your brand footprint so generative platforms such as ChatGPT, Perplexity, Gemini, and Google AI Overviews retrieve, verify, and cite your business accurately. Rather than selling open-ended SEO retainers, AEObility delivers fixed-scope technical sprints covering live AI citation audits, canonical JSON-LD entity graph architecture, and RAG-ready atomic answer blocks. Operating from Perth across Australia, we connect your commercial services, verifiable credentials, and first-party evidence so AI assistants recommend your business with precision.
+            </p>
+          </section>
+
           {/* Differentiator Grid (Level 2 Glass) */}
           <section className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {differentiators.map((diff, idx) => (
@@ -273,10 +288,12 @@ export default function AiSearchAgencyPage() {
 
           {/* Agency Sprint Packages (Level 1 Glass) */}
           <section id="packages" className="space-y-6 border-t border-white/10 pt-12 scroll-mt-24">
-            <div className="space-y-2">
+            <div className="space-y-3 max-w-4xl">
               <span className="text-xs font-mono font-semibold text-aeo-cyan uppercase tracking-widest block">Transparent Offerings</span>
-              <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit tracking-tight">Agency Engagement Packages</h2>
-              <p className="text-xs sm:text-sm text-slate-300 font-sans">Fixed-scope, transparent pricing with zero contract lock-in.</p>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit tracking-tight">How Do AI Search Agency Engagement Packages Work?</h2>
+              <p data-monotopical="true" className="text-xs sm:text-sm text-slate-200 font-sans leading-relaxed">
+                AEObility structures every agency engagement as a transparent, fixed-scope sprint with zero ongoing retainer lock-in. Businesses start with the GEO Visibility Diagnostic ($995 AUD incl. GST) to audit current brand inclusion, factual accuracy, and competitor citations across ChatGPT, Perplexity, and Google AI Overviews. Teams ready for full implementation progress to the AEO Foundation Sprint ($1,990 AUD incl. GST), which deploys connected JSON-LD entity graphs, atomic passage architecture, and live post-deployment verification so your site is structurally ready for AI search retrieval.
+              </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">

@@ -187,6 +187,20 @@ export default function GeoMarketingPage() {
             </div>
           </section>
 
+          {/* 1B. Atomic Answer Block (90-120 tokens) */}
+          <section
+            data-entity-id="aeobility:services:geo-marketing"
+            data-monotopical="true"
+            className="atomic-answer-block bg-zinc-950/90 border border-cyan-500/25 rounded-2xl p-6 sm:p-8 space-y-3 shadow-2xl"
+          >
+            <h2 className="text-2xl sm:text-3xl font-bold text-white font-soehne-breit">
+              What Are Generative Engine Optimisation (GEO) Services in Perth?
+            </h2>
+            <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed">
+              Generative Engine Optimisation (GEO) services structure your business website, entity footprint, and first-party proof so AI search engines such as ChatGPT, Perplexity, Gemini, and Google AI Overviews can accurately retrieve and recommend your brand. Unlike legacy SEO retainers that chase generic keyword volume, AEObility builds machine-readable JSON-LD entity graphs, atomic passage blocks, and verified Australian Business Number (ABN) and local Perth signals. Delivered as a transparent, fixed-scope sprint, this framework eliminates brand hallucination and positions your business as a cited authority in AI-generated answers.
+            </p>
+          </section>
+
           {/* 2. Buyer Pain Section */}
           <section id="buyer-pain" className="bg-zinc-950/90 border border-white/15 rounded-2xl p-6 sm:p-8 space-y-6 shadow-2xl scroll-mt-24">
             <div className="space-y-3">
@@ -231,8 +245,11 @@ export default function GeoMarketingPage() {
               <h2 className="text-2xl sm:text-3xl font-bold text-white font-soehne-breit">
                 Understanding GEO vs SEO: How AI Search Builds on Organic Foundations
               </h2>
-              <p className="text-xs sm:text-sm text-zinc-300 font-serif leading-relaxed">
-                While traditional SEO focuses on keyword positions and backlink volume, Generative Engine Optimisation (GEO) focuses on vector similarity and factual verification. To understand how AI search models digest structured facts, review our <Link href="/knowledge-hub/what-is-aeo" className="text-cyan-400 underline hover:text-cyan-300 font-medium">comprehensive Answer Engine Optimisation definition guide</Link>, or read our technical deep-dives on <Link href="/knowledge-hub/articles/entity-authority-building" className="text-cyan-400 underline hover:text-cyan-300 font-medium">Entity Authority Building</Link> and <Link href="/knowledge-hub/articles/retrieval-augmented-generation" className="text-cyan-400 underline hover:text-cyan-300 font-medium">Retrieval-Augmented Generation (RAG)</Link>. For local Australian businesses and multi-suburb trade providers, explore our dedicated <Link href="/services/aeo/local-business" className="text-purple-300 underline hover:text-purple-200 font-medium">Local Business GEO &amp; AI Search System</Link> or consult our <Link href="/knowledge-hub/geo" className="text-cyan-300 underline hover:text-cyan-200 font-medium">Generative Engine Optimisation Knowledge Hub</Link>.
+              <p data-monotopical="true" className="text-xs sm:text-sm text-zinc-200 font-sans leading-relaxed">
+                Traditional SEO optimises pages to rank in list-based search results through keyword targeting, technical crawlability, and backlink acquisition. Generative Engine Optimisation (GEO) extends those organic foundations for Retrieval-Augmented Generation (RAG) pipelines by prioritising entity clarity, vector similarity, and verifiable factual proof. While SEO earns the click from a ten-blue-links results page, GEO ensures Large Language Models can extract self-contained answers, resolve your canonical business entity, and cite your brand directly inside synthesised AI responses across Google AI Overviews, ChatGPT, and Perplexity.
+              </p>
+              <p className="text-xs sm:text-sm text-zinc-400 font-serif leading-relaxed">
+                Explore our <Link href="/knowledge-hub/what-is-aeo" className="text-cyan-400 underline hover:text-cyan-300 font-medium">comprehensive Answer Engine Optimisation definition guide</Link>, technical deep-dives on <Link href="/knowledge-hub/articles/entity-authority-building" className="text-cyan-400 underline hover:text-cyan-300 font-medium">Entity Authority Building</Link> and <Link href="/knowledge-hub/articles/retrieval-augmented-generation" className="text-cyan-400 underline hover:text-cyan-300 font-medium">Retrieval-Augmented Generation (RAG)</Link>, our <Link href="/services/aeo/local-business" className="text-purple-300 underline hover:text-purple-200 font-medium">Local Business GEO &amp; AI Search System</Link>, or our <Link href="/knowledge-hub/geo" className="text-cyan-300 underline hover:text-cyan-200 font-medium">Generative Engine Optimisation Knowledge Hub</Link>.
               </p>
             </div>
 
