@@ -24,7 +24,8 @@ import {
   Cpu, 
   ShieldCheck,
   TrendingDown,
-  Users
+  Users,
+  Download
 } from 'lucide-react';
 
 export const metadata: Metadata = {
@@ -347,10 +348,10 @@ export default function SeoVsGeoRedFlagsPage() {
               <span>Diagnostic Assessment</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-bold text-white font-soehne-breit">
-              Five Operational Indicators of AI Retrieval Failure
+              What Are the Top Indicators a Business Needs GEO Instead of Traditional SEO?
             </h2>
-            <p className="text-sm text-zinc-300 font-serif leading-relaxed">
-              Review each indicator to assess whether your digital presence is being filtered out by conversational search engines and zero-click AI answer panels.
+            <p className="text-sm sm:text-base text-zinc-200 font-serif leading-relaxed p-5 rounded-2xl bg-slate-900/60 border border-white/10 border-l-4 border-l-aeo-cyan">
+              A business needs Generative Engine Optimisation (GEO) alongside traditional SEO when five analytical indicators appear: organic click-through rates decline despite stable keyword rankings because zero-click AI Overviews answer queries directly; competitors are recommended in ChatGPT and Perplexity while your brand is omitted; AI models misquote your pricing, services, or service areas; buyers shift to multi-constraint conversational prompts; and third-party directories display inconsistent business credentials. When these signals emerge, structured schema graphs and standalone answer blocks are required to restore verified AI citations.
             </p>
           </div>
 
@@ -411,23 +412,36 @@ export default function SeoVsGeoRedFlagsPage() {
               </article>
             ))}
           </div>
-          {/* Mid-Article Diagnostic Callout */}
-          <div className="p-6 rounded-2xl bg-cyan-950/20 border border-cyan-500/30 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div className="space-y-1">
+          {/* Mid-Article Lead Magnet & Diagnostic Callout */}
+          <div className="p-6 sm:p-7 rounded-2xl bg-gradient-to-br from-cyan-950/35 via-slate-950/90 to-purple-950/25 border border-cyan-500/35 space-y-4 shadow-xl">
+            <div className="space-y-1.5">
               <p className="text-xs font-mono uppercase tracking-wider text-aeo-cyan font-semibold">
-                Check Your Live Entity Signals
+                Free Analytical Lead Magnet &amp; Live Audit
               </p>
+              <h3 className="text-lg sm:text-xl font-bold text-white font-soehne-breit">
+                Audit Your Own Site Against All Five GEO vs SEO Red Flags
+              </h3>
               <p className="text-sm text-zinc-200 font-serif leading-relaxed">
-                Seeing one or more of these five red flags on your domain? Test how Google AI Overviews, ChatGPT, and Perplexity read your site right now.
+                Score your structured schema, direct answer blocks, and local entity alignment using our printable PDF checklist, or test your live domain immediately in the AEObility diagnostic engine.
               </p>
             </div>
-            <Link
-              href="/diagnostic"
-              className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-aeo-cyan text-black font-bold text-xs sm:text-sm hover:bg-white transition-colors whitespace-nowrap shrink-0"
-            >
-              <span>run a free AI search diagnostic audit</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
+            <div className="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 pt-1">
+              <a
+                href="/files/5-Point-GEO-vs-SEO-Audit-Checklist_AEObility.pdf"
+                download="5-Point-GEO-vs-SEO-Audit-Checklist_AEObility.pdf"
+                className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-aeo-cyan text-black font-bold text-xs sm:text-sm hover:bg-white transition-colors whitespace-nowrap"
+              >
+                <Download className="w-4 h-4 shrink-0" />
+                <span>Download the Free 5-Point GEO vs SEO Audit Checklist</span>
+              </a>
+              <Link
+                href="/diagnostic"
+                className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-white/5 border border-white/20 text-white font-semibold text-xs sm:text-sm hover:border-aeo-cyan hover:text-aeo-cyan transition-colors whitespace-nowrap"
+              >
+                <span>run a free AI search diagnostic audit</span>
+                <ArrowRight className="w-4 h-4 shrink-0" />
+              </Link>
+            </div>
           </div>
         </section>
 
@@ -543,6 +557,19 @@ export default function SeoVsGeoRedFlagsPage() {
               </p>
             </div>
           </div>
+        </section>
+
+        {/* SECTION 3.5: DIY GEO VS SPECIALIST AGENCY */}
+        <section className="space-y-4 border-t border-white/10 pt-12">
+          <span className="text-xs font-mono uppercase tracking-widest text-aeo-cyan block">
+            Execution Decision Guide
+          </span>
+          <h2 className="text-2xl sm:text-3xl font-bold text-white font-soehne-breit">
+            Can You Do GEO Yourself or Should You Hire a GEO Agency?
+          </h2>
+          <p className="text-sm sm:text-base text-zinc-200 font-serif leading-relaxed p-5 rounded-2xl bg-slate-900/60 border border-white/10 border-l-4 border-l-aeo-cyan">
+            You can execute foundational Generative Engine Optimisation yourself by standardising your business name, address, and phone details across directories, removing vague marketing jargon, and publishing structured 90 to 120 token answer passages on core service pages. Hire a specialist GEO consultancy when your website requires connected Schema.org JSON-LD entity graphs, semantic lattice internal linking, machine-readable brand-facts endpoints, or live citation telemetry across ChatGPT, Perplexity, and Google AI Overviews. Choose fixed-scope engineering sprints with full deliverable ownership rather than open-ended monthly retainers.
+          </p>
         </section>
 
         {/* SECTION 4: FREQUENTLY ASKED QUESTIONS */}
