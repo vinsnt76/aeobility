@@ -9,7 +9,7 @@ import { HUB_SUBNAV_MAPS } from '@/components/navigation/NavData';
 import { ArrowRight } from 'lucide-react';
 
 export const metadata = {
-  title: "AEO Case Studies & Visibility Reports | AEObility",
+  title: "AEO Case Studies & AI Visibility Reports | AEObility",
   description: "Explore real-world case studies demonstrating how structural search optimisation, schema markup, and intent alignment drive organic growth and revenue.",
   alternates: {
     canonical: "https://aeobility.com.au/knowledge-hub/case-studies",

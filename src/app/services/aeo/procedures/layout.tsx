@@ -1,13 +1,13 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Best AEO Strategies: How to Make Your Business AI-Readable | AEObility",
-  description: "Discover the best AEO strategies to make your business AI-readable. Actionable procedures for structured data, atomic answer blocks, entity authority, and RAG retrieval optimisation. Micro-sprints from $495 ex. GST.",
+  title: "Best AEO Strategies for AI-Readable Sites | AEObility",
+  description: "Actionable AEO strategies to make your site AI-readable: structured schema, atomic answer blocks, entity authority, and RAG optimisation.",
   alternates: {
     canonical: "https://aeobility.com.au/services/aeo/procedures",
   },
   openGraph: {
-    title: "Best AEO Strategies: How to Make Your Business AI-Readable | AEObility",
+    title: "Best AEO Strategies for AI-Readable Sites | AEObility",
     description: "Actionable AEO procedures for structured data, atomic answer blocks, entity authority, and RAG retrieval optimisation.",
     url: "https://aeobility.com.au/services/aeo/procedures",
     siteName: "AEObility",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best AEO Strategies: How to Make Your Business AI-Readable | AEObility",
+    title: "Best AEO Strategies for AI-Readable Sites | AEObility",
     description: "Discover the best AEO strategies to make your business AI-readable. Actionable procedures for structured data, atomic answer blocks, entity authority, and RAG retrieval optimisation.",
     images: ["https://aeobility.com.au/images/services/aeo-procedures-and-strategies_AEObility.webp"],
   },

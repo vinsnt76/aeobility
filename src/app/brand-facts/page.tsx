@@ -18,14 +18,14 @@ import { ShieldCheck, Tag, CheckCircle2, BookOpen, Layers, Sparkles, HelpCircle,
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Canonical Brand Facts & Machine Interface Directory | AEObility',
-  description: "AEObility's canonical business knowledge layer, publishing verified first-party business facts, entity graphs, provenance evidence, and machine interface endpoints.",
+  title: 'Canonical Brand Facts & Entity Directory | AEObility',
+  description: "AEObility's canonical knowledge layer publishing verified first-party business facts, entity graphs, provenance evidence, and API endpoints.",
   alternates: {
     canonical: 'https://aeobility.com.au/brand-facts',
   },
   openGraph: {
-    title: 'Canonical Brand Facts & Machine Interface Directory | AEObility',
-    description: "AEObility's canonical business knowledge layer, publishing verified first-party business facts, entity graphs, provenance evidence, and machine interface endpoints.",
+    title: 'Canonical Brand Facts & Entity Directory | AEObility',
+    description: "AEObility's canonical knowledge layer publishing verified first-party business facts, entity graphs, provenance evidence, and API endpoints.",
     url: 'https://aeobility.com.au/brand-facts',
     type: 'website',
   },

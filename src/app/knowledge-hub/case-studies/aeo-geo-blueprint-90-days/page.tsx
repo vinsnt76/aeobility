@@ -9,9 +9,9 @@ import { HUB_SUBNAV_MAPS } from "@/components/navigation/NavData";
 import { BarChart3, FileText, Download, ExternalLink, ArrowLeft } from "lucide-react";
 
 export const metadata = {
-  title: "90-Day AEO & GEO Case Study: Commercial Discovery | AEObility",
+  title: "90-Day AEO & GEO Case Study: Perth Results | AEObility",
   description:
-    "78-day AEO & GEO case study on a fresh domain. Resolving entity ambiguity to achieve Page 1 positions (pos 4–9) across 75k core commercial impressions in Perth and national Australian query sets.",
+    "78-day AEO and GEO case study on a fresh Australian domain achieving Page 1 positions (pos 4-9) across 75k Perth and national impressions.",
   alternates: {
     canonical: "https://aeobility.com.au/knowledge-hub/case-studies/aeo-geo-blueprint-90-days",
   },
@@ -23,7 +23,7 @@ export default function First90DaysCaseStudy() {
     "@type": ["TechArticle", "AnalysisNewsArticle"],
     headline: "From Entity Ambiguity to Commercial Discovery",
     description:
-      "78-day AEO & GEO case study on a fresh domain. Resolving entity ambiguity to achieve Page 1 positions (pos 4–9) across 75k core commercial impressions in Perth and national Australian query sets.",
+      "78-day AEO and GEO case study on a fresh Australian domain achieving Page 1 positions (pos 4-9) across 75k Perth and national impressions.",
     about: [
       {
         "@type": "Thing",

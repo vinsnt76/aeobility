@@ -1,13 +1,13 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Local Business Visibility across Maps & AI Search | AEObility',
+  title: 'Local Business Visibility for Maps & AI | AEObility',
   description: 'Ensure your local service business surfaces instantly in local map packs, AI assistants, and proximity engines. Built for Aussie trades and clinics.',
   alternates: {
     canonical: 'https://aeobility.com.au/services/aeo/local-business',
   },
   openGraph: {
-    title: 'Local Business Visibility across Maps & AI Search | AEObility',
+    title: 'Local Business Visibility for Maps & AI | AEObility',
     description: 'Ensure your local service business surfaces instantly in local map packs, AI assistants, and proximity engines. Built for Aussie trades and clinics.',
     url: 'https://aeobility.com.au/services/aeo/local-business',
     siteName: 'AEObility',
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Local Business Visibility across Maps & AI Search | AEObility',
+    title: 'Local Business Visibility for Maps & AI | AEObility',
     description: 'Ensure your local service business surfaces instantly in local map packs, AI assistants, and proximity engines. Built for Aussie trades and clinics.',
     images: ['https://aeobility.com.au/images/services/aeo-local-business_perth_AEObility.webp'],
   },

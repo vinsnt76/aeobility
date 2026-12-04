@@ -22,7 +22,7 @@ export const roleConfigs: Record<string, RoleConfig> = {
   'freelance-seo-consultant-perth': {
     slug: 'freelance-seo-consultant-perth',
     metadata: {
-      title: 'Freelance SEO & AEO Consultant Perth | Vince Baker | AEObility',
+      title: 'Freelance SEO & AEO Consultant Perth WA | AEObility',
       description: 'Perth freelance SEO and AEO consultant delivering technical audits, JSON-LD schema, and local visibility. Fixed-scope $995 AEO Blueprint, zero lock-in.',
     },
     hero: {
@@ -62,7 +62,7 @@ export const roleConfigs: Record<string, RoleConfig> = {
   'freelance-digital-specialist-perth': {
     slug: 'freelance-digital-specialist-perth',
     metadata: {
-      title: 'Freelance Digital Specialist Perth | Vince Baker',
+      title: 'Freelance Digital Systems Specialist Perth | AEObility',
       description: 'Perth freelance digital specialist building robust web infrastructure, custom automations, and AEO search systems. Book a free consultation call today.',
     },
     hero: {
@@ -75,7 +75,7 @@ export const roleConfigs: Record<string, RoleConfig> = {
   'freelance-ai-consultant-perth': {
     slug: 'freelance-ai-consultant-perth',
     metadata: {
-      title: 'Freelance AI Consultant Perth | Vince Baker',
+      title: 'Freelance AI & AEO Consultant Perth WA | AEObility',
       description: 'Freelance AI and automation consultant in Perth specialising in custom n8n workflows, API integrations, and LLM answer engine search optimisation strategy.',
     },
     hero: {

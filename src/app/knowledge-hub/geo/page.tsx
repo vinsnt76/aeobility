@@ -33,13 +33,13 @@ import { Metadata } from 'next';
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: "GEO vs Local SEO: Generative Engine Optimisation Guide | AEObility",
+    title: "GEO vs Local SEO: AI Search Optimisation Guide | AEObility",
     description: "Compare Generative Engine Optimisation (GEO) with local and geolocation SEO. Learn how schema options differ for SEO and GEO across Google AI and ChatGPT.",
     alternates: {
       canonical: "https://aeobility.com.au/knowledge-hub/geo",
     },
     openGraph: {
-      title: "GEO vs Local SEO: Generative Engine Optimisation Guide | AEObility",
+      title: "GEO vs Local SEO: AI Search Optimisation Guide | AEObility",
       description: "Compare Generative Engine Optimisation (GEO) with local and geolocation SEO. Learn how schema options differ for SEO and GEO across Google AI and ChatGPT.",
       url: "https://aeobility.com.au/knowledge-hub/geo",
       type: "article",

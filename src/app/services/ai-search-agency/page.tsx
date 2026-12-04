@@ -21,13 +21,13 @@ import {
 
 export const metadata: Metadata = {
   title: "AI Search Agency & AEO Consultancy | AEObility Australia",
-  description: "Australia's specialist AI search marketing consultancy. Generative Engine Optimisation, nested JSON-LD schema graph engineering, and brand citation strategy.",
+  description: "Australia's specialist AI search agency delivering Generative Engine Optimisation, nested JSON-LD schema graphs, and citation strategy.",
   alternates: {
     canonical: "https://aeobility.com.au/services/ai-search-agency",
   },
   openGraph: {
     title: "AI Search Agency & AEO Consultancy | AEObility Australia",
-    description: "Australia's specialist AI search marketing consultancy. Generative Engine Optimisation, nested JSON-LD schema graph engineering, and brand citation strategy.",
+    description: "Australia's specialist AI search agency delivering Generative Engine Optimisation, nested JSON-LD schema graphs, and citation strategy.",
     url: "https://aeobility.com.au/services/ai-search-agency",
     siteName: "AEObility",
     locale: "en_AU",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "AI Search Agency & AEO Consultancy | AEObility Australia",
-    description: "Australia's specialist AI search marketing consultancy. Generative Engine Optimisation, nested JSON-LD schema graph engineering, and brand citation strategy.",
+    description: "Australia's specialist AI search agency delivering Generative Engine Optimisation, nested JSON-LD schema graphs, and citation strategy.",
     images: ["https://aeobility.com.au/images/services/ai-search-marketing-strategy_AEObility.webp"],
   },
   keywords: [

@@ -12,7 +12,7 @@ import Footer from '@/components/Footer';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "AEObility Perth | Answer Engine Optimisation & AI SEO Consultancy",
+  title: "AEObility Perth | Answer Engine Optimisation & AI SEO",
   description: "Australia's premier AEO & AI SEO agency. Optimise your brand for ChatGPT, Perplexity & Google AI Overviews. Claim your free AI visibility audit.",
   keywords: [
     "aeo",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     canonical: 'https://aeobility.com.au/',
   },
   openGraph: {
-    title: "AEObility Perth | Answer Engine Optimisation & AI SEO Consultancy",
+    title: "AEObility Perth | Answer Engine Optimisation & AI SEO",
     description: "Australia's premier AEO & AI SEO agency. Optimise your brand for ChatGPT, Perplexity & Google AI Overviews. Claim your free AI visibility audit.",
     url: "https://aeobility.com.au/",
     type: "website",
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AEObility Perth | Answer Engine Optimisation & AI SEO Consultancy",
+    title: "AEObility Perth | Answer Engine Optimisation & AI SEO",
     description: "Australia's premier AEO & AI SEO agency. Optimise your brand for ChatGPT, Perplexity & Google AI Overviews. Claim your free AI visibility audit.",
     images: [
       {
@@ -239,7 +239,7 @@ export default function Home() {
         "@type": "WebPage",
         "@id": "https://aeobility.com.au/#webpage",
         "url": "https://aeobility.com.au/",
-        "name": "AEObility Perth | Answer Engine Optimisation & AI SEO Consultancy",
+        "name": "AEObility Perth | Answer Engine Optimisation & AI SEO",
         "description": "Australia's premier AEO & AI SEO agency. Optimise your brand for ChatGPT, Perplexity & Google AI Overviews. Claim your free AI visibility audit.",
         "isPartOf": {
           "@id": "https://aeobility.com.au/#website"

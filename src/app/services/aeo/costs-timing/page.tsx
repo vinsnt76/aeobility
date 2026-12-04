@@ -30,14 +30,14 @@ import { Metadata } from 'next';
 import { TECHNICAL_SPRINT_CATALOG, PRICING_TIERS, GOVERNANCE_RULES, formatAudCurrency } from '@/lib/pricing';
 
 export const metadata: Metadata = {
-  title: 'AEO Service Costs & Project Timing | AEObility',
-  description: `Explore AEObility's fixed-scope AEO service costs. Review milestones for the ${formatAudCurrency(TECHNICAL_SPRINT_CATALOG['BPSTRAT'].priceExGst, { includeTaxSuffix: false })} Strategic Blueprint and AEO Foundation packages. Custom scope by application.`,
+  title: 'AEO Service Costs, Pricing & Timelines | AEObility',
+  description: `Transparent fixed-scope AEO costs and timelines. Review milestones for the $995 Strategic Blueprint and AEO Foundation sprints in Australia.`,
   alternates: {
     canonical: 'https://aeobility.com.au/services/aeo/costs-timing',
   },
   openGraph: {
-    title: 'AEO Service Costs & Project Timing | AEObility',
-    description: `Explore AEObility's fixed-scope AEO service costs. Review milestones for the ${formatAudCurrency(TECHNICAL_SPRINT_CATALOG['BPSTRAT'].priceExGst, { includeTaxSuffix: false })} Strategic Blueprint and AEO Foundation packages. Custom scope by application.`,
+    title: 'AEO Service Costs, Pricing & Timelines | AEObility',
+    description: `Transparent fixed-scope AEO costs and timelines. Review milestones for the $995 Strategic Blueprint and AEO Foundation sprints in Australia.`,
     url: 'https://aeobility.com.au/services/aeo/costs-timing',
     type: 'website',
   },

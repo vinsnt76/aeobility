@@ -9,7 +9,7 @@ import { HUB_SUBNAV_MAPS } from '@/components/navigation/NavData';
 import { Lock, Sparkles, BookOpen, ArrowRight } from 'lucide-react';
 
 export const metadata = {
-  title: "AI Search & AEO Technical Tutorials | AEObility",
+  title: "AI Search & AEO Implementation Tutorials | AEObility",
   description: "Explore step-by-step technical tutorials on Answer Engine Optimisation (AEO), vector semantic density, entity mapping, and on-page entity density.",
   alternates: {
     canonical: "https://aeobility.com.au/knowledge-hub/tutorials",

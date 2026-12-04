@@ -18,13 +18,13 @@ const SERVICES_PILLS = [
 ];
 
 export const metadata: Metadata = {
-  title: "AEO Services Perth & Australia | Fixed-Scope Sprints | AEObility",
+  title: "AEO Services Perth & Australia | Fixed Scope | AEObility",
   description: "Fixed-scope AEO and GEO services in Perth and across Australia with zero retainer lock-in. Start with a $995 AEO Blueprint or rapid schema sprint.",
   alternates: {
     canonical: "https://aeobility.com.au/services",
   },
   openGraph: {
-    title: "AEO Services Perth & Australia | Fixed-Scope Sprints | AEObility",
+    title: "AEO Services Perth & Australia | Fixed Scope | AEObility",
     description: "Fixed-scope AEO and GEO services in Perth and across Australia with zero retainer lock-in. Start with a $995 AEO Blueprint or rapid schema sprint.",
     url: "https://aeobility.com.au/services",
     siteName: "AEObility",

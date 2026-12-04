@@ -42,8 +42,8 @@ import {
 } from 'lucide-react';
 
 export const metadata = {
-  title: "Competitor Overlap & Semantic Dominance Framework | AEObility",
-  description: "A technical, query-specific diagnostic framework that measures competitor overlap, semantic dominance, and AEO readiness for Perth, Australia and New Zealand businesses.",
+  title: "Competitor Overlap & Semantic Dominance | AEObility",
+  description: "A query-specific diagnostic framework measuring competitor overlap, semantic dominance, and AEO readiness for Perth and Australian brands.",
   alternates: {
     canonical: "https://aeobility.com.au/knowledge-hub/articles/competitor-overlap-semantic-dominance-framework",
   },
@@ -109,7 +109,7 @@ export default function CompetitorOverlapFrameworkArticlePage() {
         "@type": "WebPage",
         "@id": "https://aeobility.com.au/knowledge-hub/articles/competitor-overlap-semantic-dominance-framework#webpage",
         "url": "https://aeobility.com.au/knowledge-hub/articles/competitor-overlap-semantic-dominance-framework",
-        "name": "Competitor Overlap & Semantic Dominance Framework | AEObility",
+        "name": "Competitor Overlap & Semantic Dominance | AEObility",
         "isPartOf": {
           "@id": "https://aeobility.com.au/#website"
         },
@@ -207,7 +207,7 @@ export default function CompetitorOverlapFrameworkArticlePage() {
         "@id": "https://aeobility.com.au/knowledge-hub/articles/competitor-overlap-semantic-dominance-framework#article",
         "headline": "Competitor Overlap & Semantic Dominance Framework",
         "alternativeHeadline": "How AEObility Diagnoses Query-Specific Semantic Dominance Against Your Competitors",
-        "description": "A technical, query-specific diagnostic framework that measures competitor overlap, semantic dominance, and AEO readiness for Perth, Australia and New Zealand businesses.",
+        "description": "A query-specific diagnostic framework measuring competitor overlap, semantic dominance, and AEO readiness for Perth and Australian brands.",
         "articleSection": [
           "Diagnostic Principle",
           "Regional Relevance",

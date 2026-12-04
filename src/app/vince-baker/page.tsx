@@ -4,7 +4,7 @@ import VinceBakerClientPage from './VinceBakerClientPage';
 
 export const metadata: Metadata = {
   title: "Vince Baker | Founder & Technical Director at AEObility",
-  description: "Profile of Vince Baker, Perth-based digital specialist and founder of AEObility, specialising in Answer Engine Optimisation (AEO) and entity schema engineering.",
+  description: "Profile of Vince Baker, Perth digital specialist and AEObility founder specialising in Answer Engine Optimisation (AEO) and entity schema.",
   alternates: {
     canonical: "https://aeobility.com.au/vince-baker",
   },

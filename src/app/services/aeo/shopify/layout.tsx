@@ -1,14 +1,14 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Shopify AEO & AI Search Optimisation | AEObility",
-  description: "Improve how Search, Maps, and AI platforms discover, read and recommend your Shopify store. Product schema, collection structure, and AEO sprints from $495 ex. GST.",
+  title: "Shopify AEO & AI Search Optimisation AU | AEObility",
+  description: "Improve how Search and AI platforms read and recommend your Shopify store with product schema, collection structure, and sprints from $495.",
   alternates: {
     canonical: "https://aeobility.com.au/services/aeo/shopify",
   },
   openGraph: {
-    title: "Shopify AEO & AI Search Optimisation | AEObility",
-    description: "Improve how Search, Maps, and AI platforms discover, read and recommend your Shopify store. Product schema, collection structure, and AEO sprints from $495 ex. GST.",
+    title: "Shopify AEO & AI Search Optimisation AU | AEObility",
+    description: "Improve how Search and AI platforms read and recommend your Shopify store with product schema, collection structure, and sprints from $495.",
     url: "https://aeobility.com.au/services/aeo/shopify",
     type: "website",
     siteName: "AEObility",

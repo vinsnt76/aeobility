@@ -42,14 +42,14 @@ import {
 } from 'lucide-react';
 
 export const metadata = {
-  title: "Telemetry Diagnostic Tool: Technical Architecture Guide | AEObility",
-  description: "An open technical specification of AEObility Architecture v2.6 detailing dual-vector hashing, text-embedding-004 RAG simulations, Subject-Predicate-Object entity triples, and server-side HMAC session security.",
+  title: "Telemetry Diagnostic Engine Architecture | AEObility",
+  description: "Open technical specification of the AEObility Telemetry Engine covering vector hashing, RAG retrieval simulations, SPO triples, and security.",
   alternates: {
     canonical: "https://aeobility.com.au/knowledge-hub/articles/telemetry-diagnostic-architecture",
   },
   openGraph: {
-    title: "Telemetry Diagnostic Tool: Technical Architecture Guide | AEObility",
-    description: "An open technical specification of AEObility Architecture v2.6 detailing dual-vector hashing, text-embedding-004 RAG simulations, Subject-Predicate-Object entity triples, and server-side HMAC session security.",
+    title: "Telemetry Diagnostic Engine Architecture | AEObility",
+    description: "Open technical specification of the AEObility Telemetry Engine covering vector hashing, RAG retrieval simulations, SPO triples, and security.",
     url: "https://aeobility.com.au/knowledge-hub/articles/telemetry-diagnostic-architecture",
     siteName: "AEObility",
     locale: "en_AU",
@@ -65,8 +65,8 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Telemetry Diagnostic Tool: Technical Architecture Guide | AEObility",
-    description: "An open technical specification of AEObility Architecture v2.6 detailing dual-vector hashing, text-embedding-004 RAG simulations, Subject-Predicate-Object entity triples, and server-side HMAC session security.",
+    title: "Telemetry Diagnostic Engine Architecture | AEObility",
+    description: "Open technical specification of the AEObility Telemetry Engine covering vector hashing, RAG retrieval simulations, SPO triples, and security.",
     images: ["https://aeobility.com.au/images/knowledge-hub/telemetry-diagnostic-guide_AEObility.webp"],
   },
 };

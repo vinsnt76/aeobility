@@ -27,13 +27,13 @@ import {
 } from 'lucide-react';
 
 export const metadata = {
-  title: "What Is SEO Optimisation? Guide for Modern Search | AEObility",
+  title: "What Is SEO Optimisation? Modern Search Guide | AEObility",
   description: "Learn what SEO optimisation means today, how lexical retrieval feeds RAG hybrid search, and how Entity SEO bridges traditional search to AEO.",
   alternates: {
     canonical: "https://aeobility.com.au/knowledge-hub/what-is-seo-optimisation",
   },
   openGraph: {
-    title: "What Is SEO Optimisation? Guide for Modern Search | AEObility",
+    title: "What Is SEO Optimisation? Modern Search Guide | AEObility",
     description: "Learn what SEO optimisation means today, how lexical retrieval feeds RAG hybrid search, and how Entity SEO bridges traditional search to AEO.",
     url: "https://aeobility.com.au/knowledge-hub/what-is-seo-optimisation",
     type: "article",

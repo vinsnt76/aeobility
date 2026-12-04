@@ -9,8 +9,8 @@ import { HUB_SUBNAV_MAPS } from '@/components/navigation/NavData';
 import { ArrowRight, FileText } from 'lucide-react';
 
 export const metadata = {
-  title: "AI Search Articles & Technical Guides | AEObility",
-  description: "Read our latest articles on Answer Engine Optimisation (AEO), generative search, and semantic content structuring.",
+  title: "AI Search Articles & AEO Research Guides | AEObility",
+  description: "Read technical articles on Answer Engine Optimisation (AEO), Generative Engine Optimisation (GEO), schema graphs, and AI search retrieval.",
   alternates: {
     canonical: "https://aeobility.com.au/knowledge-hub/articles",
   },
@@ -21,7 +21,7 @@ export default function ArticlesHubPage() {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     "name": "AEObility AI Search Articles & Technical Guides",
-    "description": "Read our latest articles on Answer Engine Optimisation (AEO), generative search, and semantic content structuring.",
+    "description": "Read technical articles on Answer Engine Optimisation (AEO), Generative Engine Optimisation (GEO), schema graphs, and AI search retrieval.",
     "url": "https://aeobility.com.au/knowledge-hub/articles",
     "publisher": {
       "@type": "Organization",

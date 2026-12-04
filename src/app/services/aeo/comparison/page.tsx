@@ -24,14 +24,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: "AEO vs SEO Comparison: Modern AI Search vs Legacy SEO | AEObility",
-  description: "Compare traditional SEO with Answer Engine Optimisation (AEO). Learn how search foundation and machine clarity work together to cite your business in AI search.",
+  title: "AEO vs SEO Comparison: AI Search Strategy | AEObility",
+  description: "Compare traditional SEO with Answer Engine Optimisation (AEO). Learn how search foundations and machine clarity earn AI search citations.",
   alternates: {
     canonical: "https://aeobility.com.au/services/aeo/comparison",
   },
   openGraph: {
-    title: "AEO vs SEO Comparison: Modern AI Search vs Legacy SEO | AEObility",
-    description: "Compare traditional SEO with Answer Engine Optimisation (AEO). Learn how search foundation and machine clarity work together to cite your business in AI search.",
+    title: "AEO vs SEO Comparison: AI Search Strategy | AEObility",
+    description: "Compare traditional SEO with Answer Engine Optimisation (AEO). Learn how search foundations and machine clarity earn AI search citations.",
     url: "https://aeobility.com.au/services/aeo/comparison",
     siteName: "AEObility",
     locale: "en_AU",
@@ -47,8 +47,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AEO vs SEO Comparison: Modern AI Search vs Legacy SEO | AEObility",
-    description: "Compare traditional SEO with Answer Engine Optimisation (AEO). Learn how search foundation and machine clarity work together to cite your business in AI search.",
+    title: "AEO vs SEO Comparison: AI Search Strategy | AEObility",
+    description: "Compare traditional SEO with Answer Engine Optimisation (AEO). Learn how search foundations and machine clarity earn AI search citations.",
     images: ["https://aeobility.com.au/images/services/aeo-vs-seo-comparison_AEObility.webp"],
   },
   keywords: [

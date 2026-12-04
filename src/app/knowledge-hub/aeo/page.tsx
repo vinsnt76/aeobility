@@ -8,7 +8,7 @@ import SubNavPills from '@/components/navigation/SubNavPills';
 import { HUB_SUBNAV_MAPS } from '@/components/navigation/NavData';
 
 export const metadata = {
-  title: "Answer Engine Optimisation Principles & Machine Mechanics | AEObility",
+  title: "AEO Principles & AI Retrieval Mechanics | AEObility",
   description: "Master Answer Engine Optimisation principles with our technical guide covering RAG text chunking patterns, prompt fan-out, and positional bias mitigation.",
   alternates: {
     canonical: "https://aeobility.com.au/knowledge-hub/aeo",

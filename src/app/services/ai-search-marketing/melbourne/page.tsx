@@ -26,14 +26,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: "AI Search Optimisation Melbourne: AEO & AI SEO Services | AEObility",
-  description: "AI search optimisation in Melbourne for businesses that want citations in AI Overviews, ChatGPT, and Perplexity. AEO, AI SEO, and GEO services. Book a free audit.",
+  title: "AI Search Optimisation Melbourne | AEO & GEO | AEObility",
+  description: "AI search optimisation in Melbourne for brands targeting Google AI Overviews and chat answers. AEO and GEO services. Book a free audit.",
   alternates: {
     canonical: "https://aeobility.com.au/services/ai-search-marketing/melbourne",
   },
   openGraph: {
-    title: "AI Search Optimisation Melbourne: AEO & AI SEO Services | AEObility",
-    description: "AI search optimisation in Melbourne for businesses that want citations in AI Overviews, ChatGPT, and Perplexity. AEO, AI SEO, and GEO services. Book a free audit.",
+    title: "AI Search Optimisation Melbourne | AEO & GEO | AEObility",
+    description: "AI search optimisation in Melbourne for brands targeting Google AI Overviews and chat answers. AEO and GEO services. Book a free audit.",
     url: "https://aeobility.com.au/services/ai-search-marketing/melbourne",
     siteName: "AEObility",
     locale: "en_AU",
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Search Optimisation Melbourne: AEO & AI SEO Services | AEObility",
+    title: "AI Search Optimisation Melbourne | AEO & GEO | AEObility",
     description: "AI search optimisation in Melbourne for businesses targeting AI Overviews, ChatGPT, and Perplexity.",
     images: ["https://aeobility.com.au/images/services/ai-search-optimisation-melbourne_AEObility.webp"],
   },

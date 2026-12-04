@@ -34,7 +34,7 @@ import {
 
 export const metadata = {
   title: "Positional Bias in AI SEO & Vector Retrieval | AEObility",
-  description: "Understand positional bias in AI SEO, dense retrieval, and LLM answer engines. Learn how Atomic Answer Blocks eliminate lost-in-the-middle context degradation.",
+  description: "Understand positional bias in AI SEO and dense retrieval. Learn how atomic answer blocks eliminate lost-in-the-middle context degradation.",
   alternates: {
     canonical: "https://aeobility.com.au/knowledge-hub/articles/positional-bias-in-retrieval",
   },

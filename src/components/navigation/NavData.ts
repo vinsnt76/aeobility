@@ -28,7 +28,7 @@ export const NAVIGATION_DATA: NavItemL1[] = [
       {
         "title": "AEO & SEO",
         "href": "/services/aeo",
-        "description": "Structure your business data for direct RAG passage retrieval. Expert AEO services built to capture conversational AI search queries.",
+        "description": "Australia's specialist AEO consultancy for Answer Engine Optimisation and entity schema graph architecture. Fixed-scope sprints from $495.",
         "entityName": "Canonical AEO Hub",
         "isServicePillar": true,
         "isKnowledgeCapsule": false,
@@ -40,7 +40,7 @@ export const NAVIGATION_DATA: NavItemL1[] = [
       {
         "title": "AI Search Marketing",
         "href": "/services/ai-search-marketing",
-        "description": "Deploy optimisation strategies built for generative search engines (Gemini, Perplexity, ChatGPT). Elevate your brand citation index scores.",
+        "description": "AI search marketing in Perth and Australia. Structure brand facts and schema so Google AI, ChatGPT, and Perplexity cite your services.",
         "entityName": "AI Search Marketing",
         "isServicePillar": true,
         "isKnowledgeCapsule": false,
@@ -53,7 +53,7 @@ export const NAVIGATION_DATA: NavItemL1[] = [
       {
         "title": "Local Business GEO",
         "href": "/services/aeo/local-business",
-        "description": "Ensure your local service business surfaces instantly in local map packs, AI assistants, and proximity engines. Built for Aussie trades and clinics.",
+        "description": "Fix inconsistent business facts, missing suburb schema, and location gaps across Google Search, Maps, and AI answers. Sprints from $495.",
         "entityName": "AEO for Local Businesses",
         "isServicePillar": true,
         "isKnowledgeCapsule": false,
@@ -79,7 +79,7 @@ export const NAVIGATION_DATA: NavItemL1[] = [
       {
         "title": "Ecommerce AEO",
         "href": "/services/aeo/shopify",
-        "description": "Optimise your Shopify store for AI search, ChatGPT recommendations, and Google Merchant Center. Structured liquid refactoring and server-side rules.",
+        "description": "Shopify e-commerce Answer Engine Optimisation: refactor Liquid templates, Merchant Center feeds, and product schema graphs. Sprints from $495.",
         "entityName": "AEO for Shopify",
         "isServicePillar": true,
         "isKnowledgeCapsule": false,
@@ -92,7 +92,7 @@ export const NAVIGATION_DATA: NavItemL1[] = [
       {
         "title": "AI Strategy",
         "href": "/services/aeo/procedures",
-        "description": "Discover the best AEO strategies to make your business AI-readable. Actionable procedures for structured data, atomic answer blocks, entity authority, and RAG retrieval optimisation.",
+        "description": "Actionable Answer Engine Optimisation procedures covering atomic answer blocks, nested JSON-LD schema, entity authority, and RAG retrieval.",
         "entityName": "Best AEO Strategies",
         "isServicePillar": true,
         "isKnowledgeCapsule": false,
@@ -111,7 +111,7 @@ export const NAVIGATION_DATA: NavItemL1[] = [
       {
         "title": "AEO Packages",
         "href": "/solutions",
-        "description": "Discover transparent AEO solutions, fixed-scope strategic blueprints, and rapid schema implementation sprints for Australian SMBs with zero contract lock-in.",
+        "description": "Transparent AEO solutions, fixed-scope $995 Blueprints, and rapid schema implementation sprints for Australian SMBs with zero lock-in.",
         "entityName": "AEO Packages",
         "isServicePillar": false,
         "isKnowledgeCapsule": false,
@@ -123,7 +123,7 @@ export const NAVIGATION_DATA: NavItemL1[] = [
       {
         "title": "Strategic Blueprint",
         "href": "/solutions/aeo-blueprint",
-        "description": "Get a complete 90-day AEO execution blueprint for $995 AUD. Full implementation cost offset if AEObility executes setup.",
+        "description": "Get a full technical AEO audit and 90-day roadmap for $995 AUD, with 100% of your Blueprint fee credited toward eligible implementation sprints.",
         "entityName": "Strategic Blueprint",
         "isServicePillar": false,
         "isKnowledgeCapsule": false,
@@ -136,7 +136,7 @@ export const NAVIGATION_DATA: NavItemL1[] = [
       {
         "title": "AEO Sprints",
         "href": "/solutions/aeo-sprint",
-        "description": "Accelerate your machine discovery with productised execution sprints: custom nesting graphs, code refactoring, and atomic block rewrites.",
+        "description": "Focused, fixed-scope implementation for your website, structured data and priority service pages. Micro-Sprints from $495 AUD ex. GST.",
         "entityName": "AEO Sprints",
         "isServicePillar": false,
         "isKnowledgeCapsule": false,
@@ -155,7 +155,7 @@ export const NAVIGATION_DATA: NavItemL1[] = [
       {
         "title": "Articles",
         "href": "/knowledge-hub/articles",
-        "description": "Read our latest articles on Answer Engine Optimisation (AEO), generative search, and semantic content structuring.",
+        "description": "Read technical articles on Answer Engine Optimisation (AEO), Generative Engine Optimisation (GEO), schema graphs, and AI search retrieval.",
         "entityName": "Articles Index",
         "isServicePillar": false,
         "isKnowledgeCapsule": true,
@@ -179,7 +179,7 @@ export const NAVIGATION_DATA: NavItemL1[] = [
       {
         "title": "Case Studies",
         "href": "/knowledge-hub/case-studies",
-        "description": "Read our case studies to see how AEObility helps Australian businesses improve their AI search visibility, traffic, and leads through expert strategies.",
+        "description": "Explore real-world case studies demonstrating how structural search optimisation, schema markup, and intent alignment drive organic growth and revenue.",
         "entityName": "Case Studies",
         "isServicePillar": false,
         "isKnowledgeCapsule": true,
@@ -191,7 +191,7 @@ export const NAVIGATION_DATA: NavItemL1[] = [
       {
         "title": "Tutorials",
         "href": "/knowledge-hub/tutorials",
-        "description": "Explore step-by-step technical tutorials on Answer Engine Optimisation (AEO), vector semantic density, and positional bias mitigation.",
+        "description": "Explore step-by-step technical tutorials on Answer Engine Optimisation (AEO), vector semantic density, entity mapping, and on-page entity density.",
         "entityName": "Technical Tutorials",
         "isServicePillar": false,
         "isKnowledgeCapsule": true,
@@ -216,7 +216,7 @@ export const FOOTER_NAVIGATION: NavItemL2[] = [
   {
     "title": "Privacy Policy",
     "href": "/privacy",
-    "description": "Read the AEObility privacy policy to understand how we securely collect, use, and protect your personal information across our digital platforms.",
+    "description": "Learn how AEObility protects your personal information in accordance with the Australian Privacy Principles (APPs) under the Privacy Act 1988 (Cth).",
     "entityName": "Privacy Policy",
     "isServicePillar": false,
     "isKnowledgeCapsule": false,
@@ -228,7 +228,7 @@ export const FOOTER_NAVIGATION: NavItemL2[] = [
   {
     "title": "Terms of Service",
     "href": "/terms",
-    "description": "Review the terms of service for AEObility. Learn about our service agreements, AI search marketing terms, and standard client policies.",
+    "description": "Review the terms and conditions governing the AEObility website, AI visibility diagnostic tools, fixed-scope sprints, and consultancy services.",
     "entityName": "Terms of Service",
     "isServicePillar": false,
     "isKnowledgeCapsule": false,

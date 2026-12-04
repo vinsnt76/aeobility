@@ -40,7 +40,7 @@ import {
 
 export const metadata: Metadata = {
   title: "Local Business AEO & Local Search Optimisation | AEObility",
-  description: "Fix inconsistent business details, missing suburb schema, and location mapping gaps across Search, Maps, and AI answers. Flat-rate sprints from $495 AUD ex. GST.",
+  description: "Fix inconsistent business facts, missing suburb schema, and location gaps across Google Search, Maps, and AI answers. Sprints from $495.",
   alternates: {
     canonical: "https://aeobility.com.au/services/aeo/local-business",
   },

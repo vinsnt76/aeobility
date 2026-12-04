@@ -26,8 +26,8 @@ import {
 } from 'lucide-react';
 
 export const metadata = {
-  title: "Structured Data & Query Fan-Out: AI SEO Architecture | AEObility",
-  description: "Learn how structured data provides machine-readable entity context during query fan-out in AI SEO and AEO SEO search systems. Technical guide by Vince Baker.",
+  title: "Structured Data & Query Fan-Out for AEO | AEObility",
+  description: "Learn how structured data provides machine-readable entity context during query fan-out across AI search and AEO systems. Guide by Vince Baker.",
   alternates: {
     canonical: "https://aeobility.com.au/knowledge-hub/articles/structured-data-query-fan-out",
   },

@@ -29,7 +29,7 @@ import {
 
 export const metadata: Metadata = {
   title: "Shopify AEO Services & E-Commerce AI Search | AEObility",
-  description: "Shopify e-commerce Answer Engine Optimisation. Refactor Liquid product templates, Google Merchant Center feeds, and collection schema graphs. Sprints from $495 AUD ex. GST.",
+  description: "Shopify e-commerce Answer Engine Optimisation: refactor Liquid templates, Merchant Center feeds, and product schema graphs. Sprints from $495.",
   alternates: {
     canonical: "https://aeobility.com.au/services/aeo/shopify",
   },

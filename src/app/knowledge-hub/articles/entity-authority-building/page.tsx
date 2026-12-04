@@ -25,8 +25,8 @@ import {
 } from 'lucide-react';
 
 export const metadata = {
-  title: "Entity Authority: Why AI Search Ranks Entities, Not Pages | AEObility",
-  description: "Learn why AI search ranks entities over keywords. Build entity authority, strengthen machine legibility, and secure citations with Answer Engine Optimisation.",
+  title: "Entity Authority: Why AI Ranks Entities | AEObility",
+  description: "Learn why AI search ranks verified entities over keywords. Build entity authority, improve machine legibility, and earn AEO citations.",
   alternates: {
     canonical: "https://aeobility.com.au/knowledge-hub/articles/entity-authority-building",
   },

@@ -22,14 +22,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: "AEO Strategies & Execution Procedures | AEObility",
-  description: "Actionable Answer Engine Optimisation procedures: atomic answer block structuring, nested JSON-LD schema, entity authority building, and RAG retrieval optimisation.",
+  title: "AEO Strategies & Execution Procedures AU | AEObility",
+  description: "Actionable Answer Engine Optimisation procedures covering atomic answer blocks, nested JSON-LD schema, entity authority, and RAG retrieval.",
   alternates: {
     canonical: "https://aeobility.com.au/services/aeo/procedures",
   },
   openGraph: {
-    title: "AEO Strategies & Execution Procedures | AEObility",
-    description: "Actionable Answer Engine Optimisation procedures: atomic answer block structuring, nested JSON-LD schema, entity authority building, and RAG retrieval optimisation.",
+    title: "AEO Strategies & Execution Procedures AU | AEObility",
+    description: "Actionable Answer Engine Optimisation procedures covering atomic answer blocks, nested JSON-LD schema, entity authority, and RAG retrieval.",
     url: "https://aeobility.com.au/services/aeo/procedures",
     siteName: "AEObility",
     locale: "en_AU",
@@ -45,8 +45,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AEO Strategies & Execution Procedures | AEObility",
-    description: "Actionable Answer Engine Optimisation procedures: atomic answer block structuring, nested JSON-LD schema, entity authority building, and RAG retrieval optimisation.",
+    title: "AEO Strategies & Execution Procedures AU | AEObility",
+    description: "Actionable Answer Engine Optimisation procedures covering atomic answer blocks, nested JSON-LD schema, entity authority, and RAG retrieval.",
     images: ["https://aeobility.com.au/images/services/aeo-procedures-and-strategies_AEObility.webp"],
   },
   keywords: [

@@ -27,14 +27,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: "AI Search Optimisation Adelaide: AEO & AI SEO Services | AEObility",
-  description: "AI search optimisation in Adelaide for brands targeting AI Overviews and chat answers. AEO, AI SEO, and generative engine optimisation. Book a free consultation.",
+  title: "AI Search Optimisation Adelaide | AEO & GEO | AEObility",
+  description: "AI search optimisation in Adelaide for brands targeting Google AI Overviews, ChatGPT, and Perplexity citations. AEO and GEO. Book a free audit.",
   alternates: {
     canonical: "https://aeobility.com.au/services/ai-search-marketing/adelaide",
   },
   openGraph: {
-    title: "AI Search Optimisation Adelaide: AEO & AI SEO Services | AEObility",
-    description: "AI search optimisation in Adelaide for brands targeting AI Overviews and chat answers. AEO, AI SEO, and generative engine optimisation. Book a free consultation.",
+    title: "AI Search Optimisation Adelaide | AEO & GEO | AEObility",
+    description: "AI search optimisation in Adelaide for brands targeting Google AI Overviews, ChatGPT, and Perplexity citations. AEO and GEO. Book a free audit.",
     url: "https://aeobility.com.au/services/ai-search-marketing/adelaide",
     siteName: "AEObility",
     locale: "en_AU",
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Search Optimisation Adelaide: AEO & AI SEO Services | AEObility",
+    title: "AI Search Optimisation Adelaide | AEO & GEO | AEObility",
     description: "AI search optimisation in Adelaide for brands targeting AI Overviews and chat answers. AEO, AI SEO, and GEO services.",
     images: ["https://aeobility.com.au/images/services/ai-search-optimisation-adelaide_AEObility.webp"],
   },

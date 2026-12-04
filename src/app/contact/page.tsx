@@ -8,7 +8,7 @@ import SubNavPills from '@/components/navigation/SubNavPills';
 import { HUB_SUBNAV_MAPS } from '@/components/navigation/NavData';
 
 export const metadata: Metadata = {
-  title: "Contact & Technical Support | AEObility Perth",
+  title: "Contact & Technical AEO Support | AEObility Perth WA",
   description: "Book a 15-minute clarity call or submit an enquiry for AEO, SEO, and AI search visibility support. Direct founder-led assistance with zero pressure.",
   keywords: [
     "aeo consultant perth",
@@ -30,7 +30,7 @@ export default function ContactPage() {
         "@type": "ContactPage",
         "@id": "https://aeobility.com.au/contact#webpage",
         "url": "https://aeobility.com.au/contact",
-        "name": "Contact & Technical Support | AEObility Perth",
+        "name": "Contact & Technical AEO Support | AEObility Perth WA",
         "description": "Book a 15-minute clarity call or submit an enquiry for AEO, SEO, and AI search visibility support. Direct founder-led assistance with zero pressure.",
         "publisher": {
           "@type": "Organization",

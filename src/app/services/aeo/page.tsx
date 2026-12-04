@@ -33,13 +33,13 @@ import {
 
 export const metadata: Metadata = {
   title: "AI SEO Agency & AEO Services Australia | AEObility",
-  description: "Australia's specialist AI SEO agency for AEO SEO, Answer Engine Optimisation, and structured entity graph architecture. Fixed-scope sprints from $495 AUD ex. GST.",
+  description: "Australia's specialist AEO consultancy for Answer Engine Optimisation and entity schema graph architecture. Fixed-scope sprints from $495.",
   alternates: {
     canonical: "https://aeobility.com.au/services/aeo",
   },
   openGraph: {
     title: "AI SEO Agency & AEO Services Australia | AEObility",
-    description: "Australia's specialist AI SEO agency for AEO SEO, Answer Engine Optimisation, and structured entity graph architecture. Fixed-scope sprints from $495 AUD ex. GST.",
+    description: "Australia's specialist AEO consultancy for Answer Engine Optimisation and entity schema graph architecture. Fixed-scope sprints from $495.",
     url: "https://aeobility.com.au/services/aeo",
     siteName: "AEObility",
     locale: "en_AU",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "AI SEO Agency & AEO Services Australia | AEObility",
-    description: "Australia's specialist AI SEO agency for AEO SEO, Answer Engine Optimisation, and structured entity graph architecture. Fixed-scope sprints from $495 AUD ex. GST.",
+    description: "Australia's specialist AEO consultancy for Answer Engine Optimisation and entity schema graph architecture. Fixed-scope sprints from $495.",
     images: ["https://aeobility.com.au/images/services/canonical-aeo-services-hub_AEObility.webp"],
   },
 };

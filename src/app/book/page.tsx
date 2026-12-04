@@ -26,7 +26,7 @@ import {
 
 export const metadata: Metadata = {
   title: "Book a Clarity Call | 15-Minute AI Search Review | AEObility",
-  description: "Book a complimentary 15-minute clarity call with AEObility lead specialist Vince Baker. Review your AI search visibility, diagnose entity gaps, and get a clear 90-day action plan.",
+  description: "Book a free 15-minute clarity call with AEObility founder Vince Baker to review your AI search visibility, entity gaps, and 90-day roadmap.",
   alternates: {
     canonical: "https://aeobility.com.au/book",
   },

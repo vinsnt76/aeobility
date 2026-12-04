@@ -11,7 +11,7 @@ import GuidesProofLoops from './GuidesProofLoops';
 import GuidesFaqSection from './GuidesFaqSection';
 
 export const metadata = {
-  title: "AEO & AI Search Technical Guides | AEObility",
+  title: "AEO & AI Search Technical Strategy Guides | AEObility",
   description: "Access industry-standard technical guides on Answer Engine Optimisation (AEO), vector search architecture, RAG dilution mitigation, and entity authority.",
   alternates: {
     canonical: "https://aeobility.com.au/knowledge-hub/guides",

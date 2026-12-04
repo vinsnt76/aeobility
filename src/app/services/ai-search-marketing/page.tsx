@@ -31,7 +31,7 @@ import {
 
 export const metadata: Metadata = {
   title: "AI Search Marketing & Strategy: Perth Authority | AEObility",
-  description: "Engineered AI search marketing in Perth. AEObility structures your brand facts so search engines, digital assistants, and AI search platforms understand, cite, and recommend your services. AEO Sprints from $495 AUD ex. GST.",
+  description: "AI search marketing in Perth and Australia. Structure brand facts and schema so Google AI, ChatGPT, and Perplexity cite your services.",
   alternates: {
     canonical: "https://aeobility.com.au/services/ai-search-marketing",
   },

@@ -3,8 +3,8 @@ import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
 
 export const metadata = {
-  title: "Terms & Conditions | AEObility",
-  description: "Terms and conditions governing the use of AEObility website, visibility diagnostic tools, and consultancy services.",
+  title: "Terms & Conditions of Service | AEObility Australia",
+  description: "Review the terms and conditions governing the AEObility website, AI visibility diagnostic tools, fixed-scope sprints, and consultancy services.",
   alternates: {
     canonical: "https://aeobility.com.au/terms",
   },

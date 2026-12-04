@@ -1,8 +1,8 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Strategic Blueprint: $995 Technical Diagnostic & Roadmap | AEObility",
-  description: "Get a comprehensive technical audit and a practical 90-day strategic AEO roadmap. 100% of your $995 Blueprint fee is credited toward eligible implementation sprints.",
+  title: "$995 AEO Blueprint: Technical Audit & Roadmap | AEObility",
+  description: "Get a full technical AEO audit and 90-day roadmap for $995 AUD, with 100% of your Blueprint fee credited toward eligible implementation sprints.",
   alternates: {
     canonical: "https://aeobility.com.au/solutions/aeo-blueprint",
   },

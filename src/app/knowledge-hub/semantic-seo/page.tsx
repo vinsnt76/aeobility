@@ -21,7 +21,7 @@ import {
 
 export const metadata = {
   title: "AI Semantic SEO & AEO SEO Frameworks Australia | AEObility",
-  description: "AI Semantic SEO and AEO SEO frameworks to transition from legacy keyword strings to relational topic graphs. Map RDF triples and build machine-readable entity salience.",
+  description: "Transition from legacy keyword strings to relational topic graphs with AI Semantic SEO. Map RDF triples and build clear entity salience.",
   alternates: {
     canonical: "https://aeobility.com.au/knowledge-hub/semantic-seo",
   },

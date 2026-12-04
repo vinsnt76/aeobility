@@ -9,7 +9,7 @@ import { HUB_SUBNAV_MAPS } from '@/components/navigation/NavData';
 
 export const metadata = {
   title: "AEO vs SEO: The Complete Guide to AI Search | AEObility",
-  description: "Discover the shifting search landscape from lexical retrieval to semantic retrieval and learn how Answer Engine Optimisation (AEO) gets your brand into AI answers.",
+  description: "Compare lexical retrieval with semantic retrieval and learn how Answer Engine Optimisation (AEO) gets your brand cited in AI search answers.",
   alternates: {
     canonical: "https://aeobility.com.au/knowledge-hub/articles/aeo-vs-seo",
   },
@@ -53,7 +53,7 @@ export default function AeoVsSeoArticlePage() {
         "@id": "https://aeobility.com.au/knowledge-hub/articles/aeo-vs-seo#webpage",
         "url": "https://aeobility.com.au/knowledge-hub/articles/aeo-vs-seo",
         "name": "AEO vs SEO: The Complete Guide to AI Search",
-        "description": "Discover the shifting search landscape from lexical retrieval to semantic retrieval and learn how Answer Engine Optimisation (AEO) gets your brand into AI answers.",
+        "description": "Compare lexical retrieval with semantic retrieval and learn how Answer Engine Optimisation (AEO) gets your brand cited in AI search answers.",
         "isPartOf": {
           "@id": "https://aeobility.com.au/#website"
         },
@@ -71,7 +71,7 @@ export default function AeoVsSeoArticlePage() {
           "@id": "https://aeobility.com.au/knowledge-hub/articles/aeo-vs-seo#webpage"
         },
         "headline": "AEO vs SEO: The Complete Guide to AI Search",
-        "description": "Discover the shifting search landscape from lexical retrieval to semantic retrieval and learn how Answer Engine Optimisation (AEO) gets your brand into AI answers.",
+        "description": "Compare lexical retrieval with semantic retrieval and learn how Answer Engine Optimisation (AEO) gets your brand cited in AI search answers.",
         "image": {
           "@type": "ImageObject",
           "url": "https://aeobility.com.au/images/knowledge-hub/traditional-seo-vs-aeo_AEObility.webp"

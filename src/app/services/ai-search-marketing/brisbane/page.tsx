@@ -26,14 +26,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: "AI Search Optimisation Brisbane: AEO & AI SEO Services | AEObility",
-  description: "AI search optimisation in Brisbane for businesses wanting citations in AI Overviews, ChatGPT, and Perplexity. AEO, AI SEO, and GEO services. Free consultation.",
+  title: "AI Search Optimisation Brisbane | AEO & GEO | AEObility",
+  description: "AI search optimisation in Brisbane for brands targeting Google AI Overviews, ChatGPT, and Perplexity citations. AEO and GEO. Book a free audit.",
   alternates: {
     canonical: "https://aeobility.com.au/services/ai-search-marketing/brisbane",
   },
   openGraph: {
-    title: "AI Search Optimisation Brisbane: AEO & AI SEO Services | AEObility",
-    description: "AI search optimisation in Brisbane for businesses wanting citations in AI Overviews, ChatGPT, and Perplexity. AEO, AI SEO, and GEO services. Free consultation.",
+    title: "AI Search Optimisation Brisbane | AEO & GEO | AEObility",
+    description: "AI search optimisation in Brisbane for brands targeting Google AI Overviews, ChatGPT, and Perplexity citations. AEO and GEO. Book a free audit.",
     url: "https://aeobility.com.au/services/ai-search-marketing/brisbane",
     siteName: "AEObility",
     locale: "en_AU",
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Search Optimisation Brisbane: AEO & AI SEO Services | AEObility",
+    title: "AI Search Optimisation Brisbane | AEO & GEO | AEObility",
     description: "AI search optimisation in Brisbane for businesses targeting AI Overviews, ChatGPT, and Perplexity.",
     images: ["https://aeobility.com.au/images/services/ai-search-optimisation-brisbane_AEObility.webp"],
   },

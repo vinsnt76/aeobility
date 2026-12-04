@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: "AEO vs SEO: Choosing the Right Strategy | AEObility",
-  description: "A practical comparison of SEO, AEO, and GEO. Learn how Answer Engine Optimisation complements search foundations and how to choose the right strategy for your business. Micro-sprints from $495 ex. GST.",
+  description: "Compare SEO, AEO, and GEO. Learn how Answer Engine Optimisation complements search foundations with fixed-scope micro-sprints from $495.",
   alternates: {
     canonical: "https://aeobility.com.au/services/aeo/comparison",
   },

@@ -34,7 +34,7 @@ import {
 
 export const metadata = {
   title: "AI SEO & RAG Search Optimisation Australia | AEObility",
-  description: "Master AI SEO and Retrieval-Augmented Generation (RAG) across AI Australia search engines. Learn how vector retrieval and passage chunking drive brand citations.",
+  description: "Understand Retrieval-Augmented Generation (RAG) for Australian AI search. Learn how vector retrieval and passage chunking drive citations.",
   alternates: {
     canonical: "https://aeobility.com.au/knowledge-hub/articles/retrieval-augmented-generation",
   },

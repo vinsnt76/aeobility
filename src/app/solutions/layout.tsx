@@ -1,14 +1,14 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Transparent AEO Solutions, Sprints & Pricing Tier Models | AEObility",
-  description: "Discover transparent AEO solutions, fixed-scope strategic blueprints, and rapid schema implementation sprints for Australian SMBs with zero contract lock-in.",
+  title: "AEO Solutions, Sprints & Fixed Pricing | AEObility",
+  description: "Transparent AEO solutions, fixed-scope $995 Blueprints, and rapid schema implementation sprints for Australian SMBs with zero lock-in.",
   alternates: {
     canonical: "https://aeobility.com.au/solutions",
   },
   openGraph: {
-    title: "Transparent AEO Solutions, Sprints & Pricing Tier Models | AEObility",
-    description: "Discover transparent AEO solutions, fixed-scope strategic blueprints, and rapid schema implementation sprints for Australian SMBs with zero contract lock-in.",
+    title: "AEO Solutions, Sprints & Fixed Pricing | AEObility",
+    description: "Transparent AEO solutions, fixed-scope $995 Blueprints, and rapid schema implementation sprints for Australian SMBs with zero lock-in.",
     url: "https://aeobility.com.au/solutions",
     siteName: "AEObility",
     images: [
@@ -24,8 +24,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Transparent AEO Solutions, Sprints & Pricing Tier Models | AEObility",
-    description: "Discover transparent AEO solutions, fixed-scope strategic blueprints, and rapid schema implementation sprints for Australian SMBs with zero contract lock-in.",
+    title: "AEO Solutions, Sprints & Fixed Pricing | AEObility",
+    description: "Transparent AEO solutions, fixed-scope $995 Blueprints, and rapid schema implementation sprints for Australian SMBs with zero lock-in.",
     images: ["https://aeobility.com.au/images/solutions/aeo-solutions-and-pricing-framework_AEObility.webp"],
   },
   keywords: [

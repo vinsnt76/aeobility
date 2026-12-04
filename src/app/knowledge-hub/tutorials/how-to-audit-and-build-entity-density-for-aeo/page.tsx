@@ -18,7 +18,7 @@ import {
 
 export const metadata: Metadata = {
   title: "How to Build Entity Density for AI Search | AEObility",
-  description: "Stop counting keywords like it's 2015. Here is a 5-step workflow to audit and build 80%+ entity density into your headers and opening copy for ChatGPT, Perplexity, and Google AI Overviews.",
+  description: "Follow this 5-step workflow to audit and build 80%+ entity density into headers and opening copy for ChatGPT, Perplexity, and Google AI.",
   alternates: {
     canonical: "https://aeobility.com.au/knowledge-hub/tutorials/how-to-audit-and-build-entity-density-for-aeo",
   },
