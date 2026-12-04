@@ -63,10 +63,14 @@ export const getAeoBlueprintSchemaGraph = (faqs?: FaqItem[]) => {
         "@id": "https://aeobility.com.au/#organization",
         "name": "AEObility",
         "url": "https://aeobility.com.au",
+        "taxID": "ABN 61 029 803 255",
+        "disambiguatingDescription": "AEObility is an independent Australian B2B digital consultancy based in Perth, Western Australia, specialising in Answer Engine Optimisation (AEO) and Generative Engine Optimisation (GEO). Distinct from Seobility SEO software.",
         "founder": {
           "@id": "https://aeobility.com.au/#vincebaker"
         },
         "sameAs": [
+          "https://abr.business.gov.au/ABN/View?id=61029803255",
+          "https://aeobility.com.au/brand-facts",
           "https://www.linkedin.com/company/aeobility"
         ]
       },
@@ -155,10 +159,20 @@ export const getAeoBlueprintSchemaGraph = (faqs?: FaqItem[]) => {
         "@type": ["Product", "Service"],
         "@id": "https://aeobility.com.au/solutions/aeo-blueprint#product",
         "name": "Strategic Blueprint",
+        "alternateName": "GEO-DIAGNOSTIC-AUDIT",
         "sku": bpStrat.code,
+        "sameAs": "https://aeobility.com.au/brand-facts#GEO-DIAGNOSTIC-AUDIT",
         "image": "https://aeobility.com.au/images/solutions/aeo-blueprint-strategic-audit_AEObility.webp",
         "description": "Comprehensive digital presence audit, technical entity gap analysis, AI visibility scorecard, and 90-day action plan for Australian businesses.",
         "category": "AEO Strategic Diagnostic",
+        "isRelatedTo": [
+          {
+            "@id": "https://aeobility.com.au/services/ai-search-agency#service"
+          },
+          {
+            "@id": "https://aeobility.com.au/brand-facts#GEO-FOUNDATION-4WK"
+          }
+        ],
         "brand": {
           "@id": "https://aeobility.com.au/#organization"
         },
@@ -201,6 +215,11 @@ export const getAeoBlueprintSchemaGraph = (faqs?: FaqItem[]) => {
       {
         "@type": "FAQPage",
         "@id": "https://aeobility.com.au/solutions/aeo-blueprint#faq",
+        "url": "https://aeobility.com.au/solutions/aeo-blueprint",
+        "inLanguage": "en-AU",
+        "isPartOf": {
+          "@id": "https://aeobility.com.au/solutions/aeo-blueprint#webpage"
+        },
         "mainEntity": activeFaqs.map(f => ({
           "@type": "Question",
           "name": f.question,

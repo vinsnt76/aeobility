@@ -260,6 +260,14 @@ export const BRAND_KNOWLEDGE_LATTICE: FactProvenance[] = [
     status: "verified",
     firstPublished: "2026-10-24",
     lastVerified: "2026-10-24"
+  },
+  {
+    statement: "AEObility AI Search Agency packages map canonical service SKUs GEO-DIAGNOSTIC-AUDIT and GEO-FOUNDATION-4WK to fixed-scope commercial deliverables",
+    source: "https://aeobility.com.au/services/ai-search-agency",
+    evidenceType: "FirstPartyPage",
+    status: "verified",
+    firstPublished: "2026-12-04",
+    lastVerified: "2026-12-04"
   }
 ];
 
@@ -346,6 +354,7 @@ export const TECHNICAL_AUDITS: { agentReadiness: TechnicalAuditBenchmark } = {
 // ============================================================================
 export interface PricingConfigItem {
   readonly sku: string;
+  readonly canonicalSku?: string;
   readonly name: string;
   readonly priceAUD: number;
   readonly priceFromAUD?: number;
@@ -353,6 +362,7 @@ export interface PricingConfigItem {
   readonly creditBackEligible?: boolean;
   readonly description?: string;
   readonly deliverables: readonly string[];
+  readonly commercialPaths?: readonly { readonly label: string; readonly href: string }[];
 }
 
 export const PRICING_CONFIG = {
@@ -387,6 +397,7 @@ export const PRICING_CONFIG = {
   },
   StrategicBlueprint: {
     sku: TECHNICAL_SPRINT_CATALOG['BPSTRAT'].code,
+    canonicalSku: 'GEO-DIAGNOSTIC-AUDIT',
     name: TECHNICAL_SPRINT_CATALOG['BPSTRAT'].name,
     priceAUD: TECHNICAL_SPRINT_CATALOG['BPSTRAT'].priceExGst,
     duration: TECHNICAL_SPRINT_CATALOG['BPSTRAT'].deliverySla,
@@ -395,6 +406,10 @@ export const PRICING_CONFIG = {
     deliverables: [
       ...TECHNICAL_SPRINT_CATALOG['BPSTRAT'].deliverables,
       `100% credited back into AEO Foundation if booked within ${GOVERNANCE_RULES.creditWindowDays} days`
+    ],
+    commercialPaths: [
+      { label: 'Strategic Blueprint', href: '/solutions/aeo-blueprint' },
+      { label: 'AI Search Agency', href: '/services/ai-search-agency' }
     ]
   },
   FoundationCore: {
@@ -407,6 +422,10 @@ export const PRICING_CONFIG = {
     deliverables: [
       ...TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-CORE'].deliverables,
       'Complimentary Technical Onboarding ($250 value waived)'
+    ],
+    commercialPaths: [
+      { label: 'AI Search Agency', href: '/services/ai-search-agency' },
+      { label: 'AEO Sprints', href: '/solutions/aeo-sprint' }
     ]
   },
   FoundationImplementationDirect: {
@@ -419,10 +438,14 @@ export const PRICING_CONFIG = {
     deliverables: [
       ...TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-DIRECT'].deliverables,
       'Complimentary Technical Onboarding ($250 value waived)'
+    ],
+    commercialPaths: [
+      { label: 'AEO Sprints', href: '/solutions/aeo-sprint' }
     ]
   },
   FoundationImplementation: {
     sku: TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'].code,
+    canonicalSku: 'GEO-FOUNDATION-4WK',
     name: TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'].name,
     priceFromAUD: TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'].priceExGst,
     priceAUD: TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'].priceExGst,
@@ -432,6 +455,10 @@ export const PRICING_CONFIG = {
       ...TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'].deliverables,
       'Complimentary Technical Onboarding ($250 value waived)',
       `Eligible for 100% Blueprint fee credit reversal within ${GOVERNANCE_RULES.creditWindowDays} days`
+    ],
+    commercialPaths: [
+      { label: 'AI Search Agency', href: '/services/ai-search-agency' },
+      { label: 'Strategic Blueprint', href: '/solutions/aeo-blueprint' }
     ]
   },
   MacroSprints: {
@@ -447,6 +474,9 @@ export const PRICING_CONFIG = {
       'SS3MACRO: Semantic Lattice & Internal Linking (10 days)',
       'SS4MACRO: Brand Facts & External Trust Consensus (10 days)',
       'Complimentary Technical Onboarding ($250 value waived on bundles)'
+    ],
+    commercialPaths: [
+      { label: 'AEO Sprints', href: '/solutions/aeo-sprint' }
     ]
   },
   MicroSprints: {
@@ -461,6 +491,9 @@ export const PRICING_CONFIG = {
       'SS2MICRO: Single-page atomic rewrites & query intent mapping',
       'SS3MICRO: Semantic lattice patches & anchor optimisation',
       'SS4MICRO: Citation cleanup & Brand Facts page creation'
+    ],
+    commercialPaths: [
+      { label: 'AEO Sprints', href: '/solutions/aeo-sprint' }
     ]
   },
   microSprints: {
@@ -907,7 +940,42 @@ export const PUBLIC_SCHEMA_GRAPH = {
         'Generative Engine Optimisation',
         'Entity Resolution',
         'Structured Data & Schema.org'
-      ]
+      ],
+      hasOfferCatalog: {
+        '@type': 'OfferCatalog',
+        '@id': 'https://aeobility.com.au/brand-facts#service-catalog',
+        name: 'AEObility Canonical Commercial Service SKUs',
+        itemListElement: [
+          {
+            '@type': 'Offer',
+            '@id': 'https://aeobility.com.au/brand-facts#GEO-DIAGNOSTIC-AUDIT',
+            sku: 'GEO-DIAGNOSTIC-AUDIT',
+            name: 'Strategic Blueprint & GEO Visibility Diagnostic',
+            url: 'https://aeobility.com.au/solutions/aeo-blueprint',
+            price: '995.00',
+            priceCurrency: 'AUD',
+            availability: 'https://schema.org/InStock',
+            sameAs: [
+              'https://aeobility.com.au/solutions/aeo-blueprint#offer',
+              'https://aeobility.com.au/services/ai-search-agency#GEO-DIAGNOSTIC-AUDIT'
+            ]
+          },
+          {
+            '@type': 'Offer',
+            '@id': 'https://aeobility.com.au/brand-facts#GEO-FOUNDATION-4WK',
+            sku: 'GEO-FOUNDATION-4WK',
+            name: 'AEO Foundation 4-Week Turnkey Implementation',
+            url: 'https://aeobility.com.au/services/ai-search-agency',
+            price: '1990.00',
+            priceCurrency: 'AUD',
+            availability: 'https://schema.org/InStock',
+            sameAs: [
+              'https://aeobility.com.au/services/ai-search-agency#GEO-FOUNDATION-4WK',
+              'https://aeobility.com.au/solutions/aeo-blueprint#product'
+            ]
+          }
+        ]
+      }
     },
     {
       '@type': 'LocalBusiness',

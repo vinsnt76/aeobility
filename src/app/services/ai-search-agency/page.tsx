@@ -60,6 +60,8 @@ export default function AiSearchAgencyPage() {
   const sprintOffers = [
     {
       category: "Diagnostic & Planning",
+      sku: "GEO-DIAGNOSTIC-AUDIT",
+      brandFactsHref: "/brand-facts#GEO-DIAGNOSTIC-AUDIT",
       title: "GEO Visibility Diagnostic",
       price: "$995 AUD",
       priceSub: "ex. GST • Standalone Audit & Strategic Roadmap",
@@ -70,11 +72,13 @@ export default function AiSearchAgencyPage() {
         "Code and schema review identifying broken tags and indexing errors.",
         "100% of $995 AUD fee credited toward AEO Foundation within 60 days."
       ],
-      link: "/diagnostic",
-      ctaLabel: "Book Diagnostic Scan"
+      link: "/solutions/aeo-blueprint",
+      ctaLabel: "Explore Strategic Blueprint"
     },
     {
       category: "Core Setup (Recommended)",
+      sku: "GEO-FOUNDATION-4WK",
+      brandFactsHref: "/brand-facts#GEO-FOUNDATION-4WK",
       title: "AEO Foundation",
       price: "$1,980 AUD",
       priceSub: "/ mo ex. GST • 90-day execution",
@@ -149,6 +153,10 @@ export default function AiSearchAgencyPage() {
         "name": "AEObility AI Search Agency & Consultancy",
         "url": "https://aeobility.com.au/services/ai-search-agency",
         "description": "Australia's specialist AI search marketing consultancy offering Generative Engine Optimisation, schema graph engineering, and brand citation strategy.",
+        "disambiguatingDescription": "AEObility (ABN 61 029 803 255) is an independent Australian AI search agency based in Perth, Western Australia, specialising in Answer Engine Optimisation (AEO) and Generative Engine Optimisation (GEO). Unrelated to Seobility SEO software.",
+        "subjectOf": {
+          "@id": "https://aeobility.com.au/brand-facts#webpage"
+        },
         "provider": {
           "@type": "Organization",
           "@id": "https://aeobility.com.au/#organization",
@@ -164,19 +172,21 @@ export default function AiSearchAgencyPage() {
               "@id": "https://aeobility.com.au/services/ai-search-agency#GEO-DIAGNOSTIC-AUDIT",
               "name": "GEO Visibility Diagnostic",
               "sku": "GEO-DIAGNOSTIC-AUDIT",
+              "sameAs": "https://aeobility.com.au/brand-facts#GEO-DIAGNOSTIC-AUDIT",
               "priceSpecification": {
                 "@type": "PriceSpecification",
                 "price": "995.00",
                 "priceCurrency": "AUD",
                 "valueAddedTaxIncluded": true
               },
-              "url": "https://aeobility.com.au/diagnostic"
+              "url": "https://aeobility.com.au/solutions/aeo-blueprint"
             },
             {
               "@type": "Offer",
-              "@id": "https://aeobility.com.au/services/ai-search-agency#AEO-FOUNDATION-CORE",
+              "@id": "https://aeobility.com.au/services/ai-search-agency#GEO-FOUNDATION-4WK",
               "name": "AEO Foundation",
-              "sku": "AEO-FOUNDATION-CORE",
+              "sku": "GEO-FOUNDATION-4WK",
+              "sameAs": "https://aeobility.com.au/brand-facts#GEO-FOUNDATION-4WK",
               "priceSpecification": {
                 "@type": "PriceSpecification",
                 "price": "1990.00",
@@ -303,10 +313,16 @@ export default function AiSearchAgencyPage() {
                   <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-cyan-400/50 to-transparent pointer-events-none" />
 
                   <div className="space-y-4">
-                    <div className="flex items-center justify-between">
+                    <div className="flex items-center justify-between gap-2 flex-wrap">
                       <span className="text-xs font-mono font-bold text-aeo-cyan bg-cyan-950/60 border border-cyan-500/30 px-2.5 py-1 rounded-md">
                         {offer.category}
                       </span>
+                      <Link
+                        href={offer.brandFactsHref}
+                        className="text-[11px] font-mono text-slate-300 hover:text-aeo-cyan border border-white/10 hover:border-aeo-cyan/40 bg-black/40 px-2.5 py-1 rounded-md transition-colors"
+                      >
+                        SKU: {offer.sku}
+                      </Link>
                     </div>
 
                     <div>
@@ -344,6 +360,29 @@ export default function AiSearchAgencyPage() {
                   </div>
                 </div>
               ))}
+            </div>
+          </section>
+
+          {/* Canonical Brand Knowledge Layer (CBKL) Disambiguation Strip */}
+          <section className="rounded-2xl bg-slate-900/60 border border-white/10 p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="space-y-1">
+              <div className="text-xs font-mono font-semibold text-aeo-cyan uppercase tracking-wider">
+                Canonical Brand Knowledge Layer (CBKL)
+              </div>
+              <p className="text-xs sm:text-sm text-slate-300 font-sans leading-relaxed max-w-2xl">
+                AEObility (ABN 61 029 803 255) is an independent Australian consultancy based in Perth, Western Australia, specialising in Answer Engine Optimisation and Generative Engine Optimisation. Distinct from Seobility SEO software.
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-2 shrink-0 text-xs font-mono">
+              <Link href="/brand-facts#GEO-DIAGNOSTIC-AUDIT" className="px-3 py-2 rounded-lg bg-black/50 border border-cyan-500/30 text-aeo-cyan hover:border-aeo-cyan transition">
+                GEO-DIAGNOSTIC-AUDIT
+              </Link>
+              <Link href="/brand-facts#GEO-FOUNDATION-4WK" className="px-3 py-2 rounded-lg bg-black/50 border border-cyan-500/30 text-aeo-cyan hover:border-aeo-cyan transition">
+                GEO-FOUNDATION-4WK
+              </Link>
+              <Link href="/brand-facts" className="px-3 py-2 rounded-lg bg-white/5 border border-white/15 text-white hover:border-aeo-cyan transition">
+                Brand Facts Directory
+              </Link>
             </div>
           </section>
 

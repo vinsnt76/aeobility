@@ -26,24 +26,34 @@ import {
 
 export const BLUEPRINT_INTERNAL_LINKS = [
   {
+    targetSlug: "/brand-facts#GEO-DIAGNOSTIC-AUDIT",
+    anchorText: "GEO-DIAGNOSTIC-AUDIT canonical SKU registry",
+    entityRelation: "https://schema.org/sameAs"
+  },
+  {
+    targetSlug: "/services/ai-search-agency",
+    anchorText: "AEObility AI Search Agency & AEO Consultancy",
+    entityRelation: "https://schema.org/isRelatedTo"
+  },
+  {
     targetSlug: "/solutions/aeo-sprint",
     anchorText: "focused micro-sprints",
-    entityRelation: "http://schema.org/isRelatedTo"
+    entityRelation: "https://schema.org/isRelatedTo"
   },
   {
     targetSlug: "/services/geo-marketing",
     anchorText: "local business profiles",
-    entityRelation: "http://schema.org/isRelatedTo"
+    entityRelation: "https://schema.org/isRelatedTo"
   },
   {
     targetSlug: "/solutions",
     anchorText: "View current service pricing and scope",
-    entityRelation: "http://schema.org/isRelatedTo"
+    entityRelation: "https://schema.org/isRelatedTo"
   },
   {
     targetSlug: "/knowledge-hub/case-studies/aeo-geo-blueprint-90-days",
     anchorText: "blueprint execution timeline",
-    entityRelation: "http://schema.org/subjectOf"
+    entityRelation: "https://schema.org/subjectOf"
   }
 ];
 
@@ -169,7 +179,7 @@ export default function AEOBlueprintPage() {
           <section id="hero" className="relative pt-6 pb-4 max-w-4xl mx-auto space-y-6 scroll-mt-24 text-center">
             {/* Eyebrow */}
             <p className="text-xs font-mono uppercase tracking-wider text-white/50 font-semibold">
-              STRATEGIC DIAGNOSTIC AUDIT (BPSTRAT)
+              STRATEGIC DIAGNOSTIC AUDIT (BPSTRAT · GEO-DIAGNOSTIC-AUDIT)
             </p>
 
             {/* H1 Storyline with Headline Formula */}
@@ -269,7 +279,7 @@ export default function AEOBlueprintPage() {
             </div>
 
             <p className="text-xs text-zinc-400 font-serif pt-2">
-              Know what needs fixing? Explore our <Link href="/solutions/aeo-sprint" className="text-cyan-400 hover:underline font-medium">focused micro-sprints</Link> from $495 ex. GST or <Link href="/services/geo-marketing" className="text-cyan-400 hover:underline font-medium">local business profiles</Link>.
+              Know what needs fixing? Explore our <Link href="/solutions/aeo-sprint" className="text-cyan-400 hover:underline font-medium">focused micro-sprints</Link> from $495 ex. GST, <Link href="/services/ai-search-agency" className="text-cyan-400 hover:underline font-medium">AI Search Agency consultancy packages</Link>, or <Link href="/services/geo-marketing" className="text-cyan-400 hover:underline font-medium">local business profiles</Link>. Verify canonical SKUs <Link href="/brand-facts#GEO-DIAGNOSTIC-AUDIT" className="text-cyan-300 hover:underline font-mono">GEO-DIAGNOSTIC-AUDIT</Link> and <Link href="/brand-facts#GEO-FOUNDATION-4WK" className="text-cyan-300 hover:underline font-mono">GEO-FOUNDATION-4WK</Link> in the <Link href="/brand-facts" className="text-cyan-400 hover:underline font-medium">AEObility Brand Facts Directory</Link>.
             </p>
           </section>
 

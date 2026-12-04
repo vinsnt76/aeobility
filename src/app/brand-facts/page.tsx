@@ -277,7 +277,7 @@ export default function HumanBrandFactsPage() {
                   Agent Readiness Benchmark Audit
                 </h3>
                 <p className="text-xs sm:text-sm text-zinc-300 font-serif leading-relaxed">
-                  Independent third-party evaluation measuring crawler accessibility, markdown content negotiation, bot authorization, and autonomous agent protocol discovery.
+                  Independent third-party evaluation measuring crawler accessibility, markdown content negotiation, bot authorisation, and autonomous agent protocol discovery.
                 </p>
               </div>
 
@@ -444,8 +444,19 @@ export default function HumanBrandFactsPage() {
                 </thead>
                 <tbody className="divide-y divide-white/5 text-sm">
                   {pricingItems.map((item) => (
-                    <tr key={item.sku} className="hover:bg-white/[0.02] transition-colors">
-                      <td className="p-4 font-mono text-xs text-aeo-cyan">{item.sku}</td>
+                    <tr
+                      key={item.sku}
+                      id={item.canonicalSku || item.sku}
+                      className="hover:bg-white/[0.02] transition-colors scroll-mt-24"
+                    >
+                      <td className="p-4 font-mono text-xs text-aeo-cyan align-top space-y-1.5">
+                        <div className="font-bold">{item.sku}</div>
+                        {item.canonicalSku && (
+                          <div className="inline-block px-2 py-0.5 rounded bg-aeo-cyan/10 border border-aeo-cyan/30 text-[10px] text-aeo-cyan">
+                            {item.canonicalSku}
+                          </div>
+                        )}
+                      </td>
                       <td className="p-4 font-semibold text-white">
                         <div>{item.name}</div>
                         {'description' in item && (
@@ -458,9 +469,23 @@ export default function HumanBrandFactsPage() {
                             <li key={i}>{d}</li>
                           ))}
                         </ul>
+                        {item.commercialPaths && item.commercialPaths.length > 0 && (
+                          <div className="flex flex-wrap gap-2 mt-3 pt-2 border-t border-white/5">
+                            {item.commercialPaths.map((endpoint) => (
+                              <Link
+                                key={endpoint.href}
+                                href={endpoint.href}
+                                className="inline-flex items-center gap-1 text-[11px] font-mono text-aeo-cyan hover:underline"
+                              >
+                                <span>{endpoint.label} ({endpoint.href})</span>
+                                <ArrowRight className="w-3 h-3" />
+                              </Link>
+                            ))}
+                          </div>
+                        )}
                       </td>
-                      <td className="p-4 text-zinc-300 font-mono text-xs">{item.duration}</td>
-                      <td className="p-4 text-right font-bold text-white text-base">
+                      <td className="p-4 text-zinc-300 font-mono text-xs align-top">{item.duration}</td>
+                      <td className="p-4 text-right font-bold text-white text-base align-top">
                         {item.priceFromAUD && item.sku.includes('MICRO')
                           ? `From $${item.priceFromAUD.toLocaleString()}*`
                           : `$${item.priceAUD.toLocaleString()}*`}
