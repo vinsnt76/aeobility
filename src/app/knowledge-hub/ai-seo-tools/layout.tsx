@@ -2,13 +2,13 @@ import { Metadata } from 'next';
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: "Top AI SEO & AEO Tools Comparison (2026) | AEObility",
+    title: "Top AI SEO & AEO Tools (2026) | Software Comparison Hub",
     description: "Compare top-rated AI SEO and AEO tools for citation tracking, FAQ schema extraction, and Google snippet optimisation. Find managed service alternatives.",
     alternates: {
       canonical: "https://aeobility.com.au/knowledge-hub/ai-seo-tools",
     },
     openGraph: {
-      title: "Top AI SEO & AEO Tools Comparison (2026) | AEObility",
+      title: "Top AI SEO & AEO Tools (2026) | Software Comparison Hub",
       description: "Compare top-rated AI SEO and AEO tools for citation tracking, FAQ schema extraction, and Google snippet optimisation. Find managed service alternatives.",
       url: "https://aeobility.com.au/knowledge-hub/ai-seo-tools",
       type: "website",

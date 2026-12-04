@@ -189,10 +189,10 @@ export default function AiSeoToolsPage() {
         "isPartOf": {
           "@id": "https://aeobility.com.au/knowledge-hub/ai-seo-tools"
         },
-        "headline": "Top AI SEO & AEO Tools Comparison (2026) | AEObility",
+        "headline": "Top AI SEO & AEO Tools (2026) | Software Comparison Hub",
         "description": "Compare top-rated AI SEO and AEO tools for citation tracking, FAQ schema extraction, and Google snippet optimisation. Find managed service alternatives.",
         "inLanguage": "en-AU",
-        "dateModified": "2026-10-31",
+        "dateModified": "2026-12-04",
         "about": [
           {
             "@type": "DefinedTerm",
@@ -221,10 +221,10 @@ export default function AiSeoToolsPage() {
         "@type": ["WebPage", "CollectionPage"],
         "@id": "https://aeobility.com.au/knowledge-hub/ai-seo-tools#webpage",
         "url": "https://aeobility.com.au/knowledge-hub/ai-seo-tools",
-        "name": "Top AI SEO & AEO Tools Comparison (2026) | AEObility",
+        "name": "Top AI SEO & AEO Tools (2026) | Software Comparison Hub",
         "description": "Compare top-rated AI SEO and AEO tools for citation tracking, FAQ schema extraction, and Google snippet optimisation. Find managed service alternatives.",
         "inLanguage": "en-AU",
-        "dateModified": "2026-10-31",
+        "dateModified": "2026-12-04",
         "isPartOf": {
           "@id": "https://aeobility.com.au/#website"
         },
@@ -367,20 +367,32 @@ export default function AiSeoToolsPage() {
             <section
               data-entity-id="aeobility:knowledge:ai-seo-tools"
               data-monotopical="true"
-              className="atomic-answer-block rounded-2xl border border-slate-800/80 bg-slate-900/60 p-6 sm:p-8 backdrop-blur-md space-y-3 text-left max-w-3xl mx-auto shadow-lg"
+              className="atomic-answer-block rounded-2xl border border-slate-800/80 bg-slate-900/60 p-6 sm:p-8 backdrop-blur-md space-y-4 text-left max-w-3xl mx-auto shadow-lg"
             >
               <h2 className="font-display text-2xl font-bold text-white">
-                Top-Rated AI SEO &amp; AEO Tools for Snippet and Citation Optimisation
+                Where Can I Find Top-Rated SEO Tools with FAQ, AEO, and Google Snippets?
               </h2>
               <p className="font-sans text-base text-slate-300 leading-relaxed">
-                Top-rated <strong>AI SEO and AEO tools</strong> pair FAQ and Schema.org JSON-LD validation with passage-extraction scoring and live citation tracking across Google AI Overviews, ChatGPT Search, and Perplexity. Use automated tools for baseline syntax checks, then apply structured{' '}
+                You can compare top-rated <strong>AI SEO and AEO tools</strong> with FAQ schema validation, passage-extraction scoring, and Google snippet optimisation right here. The most effective stack pairs a live citation scanner (such as the <strong>AEObility Telemetry Engine</strong>) with a Schema.org JSON-LD validator for <code>FAQPage</code> markup and a dense-retrieval checker for Google AI Overviews, ChatGPT Search, and Perplexity. For complex sites, combine diagnostic software with structured{' '}
                 <Link href="/services/aeo" className="text-aeo-cyan hover:underline font-medium">
                   Answer Engine Optimisation (AEO) services
                 </Link>{' '}
-                (entity graphs, clean answer blocks, and IndexNow) to win snippets and AI citations.
+                to turn baseline scores into verified citations.
               </p>
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 rounded-xl bg-cyan-950/30 border border-cyan-500/30">
+                <p className="text-xs sm:text-sm text-slate-200 font-medium">
+                  Test your FAQ schema, snippet structure, and live AI citation readiness in 30 seconds.
+                </p>
+                <Link
+                  href="/diagnostic"
+                  className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-[#00E5FF] hover:bg-cyan-300 text-slate-950 font-bold text-xs sm:text-sm whitespace-nowrap transition-colors shadow-[0_0_15px_rgba(0,229,255,0.3)]"
+                >
+                  <span>Run Free AI Search Diagnostic</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+              </div>
               <p className="font-mono text-xs text-slate-400 pt-2 border-t border-white/10">
-                Note: AEObility is an independent Perth AEO and GEO consultancy (ABN 61 029 803 255), distinct from the Seobility SaaS tool.
+                Note: AEObility is an independent Perth AEO and GEO consultancy specialising in machine-readable search architecture (ABN 61 029 803 255), distinct from the Seobility SaaS tool.
               </p>
             </section>
 
