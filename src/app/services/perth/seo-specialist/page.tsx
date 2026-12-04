@@ -107,10 +107,24 @@ export default function PerthSeoSpecialistPage() {
           "name": "Vince Baker",
           "alternateName": ["Vincent Anthony Baker", "Vinnie Baker"],
           "jobTitle": "Lead SEO Specialist & Founder",
+          "homeLocation": {
+            "@type": "City",
+            "@id": "https://www.wikidata.org/wiki/Q3183",
+            "name": "Perth, Western Australia",
+            "sameAs": "https://en.wikipedia.org/wiki/Perth"
+          },
+          "workLocation": {
+            "@id": "https://aeobility.com.au/services/perth/seo-specialist#hub"
+          },
+          "worksFor": {
+            "@id": "https://aeobility.com.au/#organization"
+          },
           "url": "https://aeobility.com.au/vince-baker",
           "sameAs": [
             "https://www.linkedin.com/in/vince-baker/",
             "https://github.com/vinsnt76",
+            "https://app.qwoted.com/sources/vince-baker",
+            "https://vinniebakeraeoinsights.substack.com/",
             "https://aeobility.com.au/vince-baker",
             "https://aeobility.com.au/about/freelance-seo-consultant-perth"
           ]

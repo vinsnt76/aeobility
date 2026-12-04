@@ -18,6 +18,7 @@ export interface LocalMetroConfig {
   slug: string;
   wikiUrl: string;
   wikidata?: string;
+  suburbs?: string[];
 }
 
 export const METRO_WIKIDATA_MAP: Record<string, { name: string; wikidata: string }> = {
@@ -38,7 +39,8 @@ export const METRO_CONFIGS: Record<string, LocalMetroConfig> = {
     longitude: 115.8605,
     slug: "perth",
     wikiUrl: "https://en.wikipedia.org/wiki/Perth",
-    wikidata: "https://www.wikidata.org/wiki/Q3183"
+    wikidata: "https://www.wikidata.org/wiki/Q3183",
+    suburbs: ["Joondalup", "Fremantle", "Mandurah", "Subiaco"]
   },
   sydney: {
     city: "Sydney",
@@ -92,6 +94,23 @@ export const getLocalMetroSchemaGraph = (config: LocalMetroConfig, faqs?: FaqIte
     name: config.city,
     wikidata: config.wikidata || config.wikiUrl,
   };
+
+  const areaServedNodes = [
+    {
+      "@type": "City",
+      "@id": cityData.wikidata,
+      "name": `${cityData.name}, ${config.state}`,
+      "sameAs": config.wikiUrl
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": config.stateFull
+    },
+    ...(config.suburbs || []).map((suburb) => ({
+      "@type": "City",
+      "name": suburb
+    }))
+  ];
 
   const graphNodes: Record<string, unknown>[] = [
     {
@@ -147,14 +166,26 @@ export const getLocalMetroSchemaGraph = (config: LocalMetroConfig, faqs?: FaqIte
       "familyName": "Baker",
       "alternateName": ["Vince Baker", "Vinnie Baker"],
       "jobTitle": "Founder & Principal AEO Specialist",
+      "homeLocation": {
+        "@type": "City",
+        "@id": "https://www.wikidata.org/wiki/Q3183",
+        "name": "Perth, Western Australia",
+        "sameAs": "https://en.wikipedia.org/wiki/Perth"
+      },
+      "workLocation": {
+        "@id": `${pageUrl}#professional-service`
+      },
       "worksFor": {
         "@id": "https://aeobility.com.au/#organization"
       },
       "url": "https://aeobility.com.au/vince-baker",
       "sameAs": [
         "https://www.linkedin.com/in/vince-baker/",
+        "https://github.com/vinsnt76",
         "https://app.qwoted.com/sources/vince-baker",
-        "https://github.com/vinsnt76"
+        "https://vinniebakeraeoinsights.substack.com/",
+        "https://aeobility.com.au/vince-baker",
+        "https://aeobility.com.au/about/freelance-seo-consultant-perth"
       ]
     },
     {
@@ -226,7 +257,7 @@ export const getLocalMetroSchemaGraph = (config: LocalMetroConfig, faqs?: FaqIte
       ]
     },
     {
-      "@type": "ProfessionalService",
+      "@type": ["LocalBusiness", "ProfessionalService"],
       "@id": `${pageUrl}#professional-service`,
       "name": `AEObility AI Search Optimisation ${config.city}`,
       "description": `Professional AI search marketing, GEO, and answer engine optimisation services for businesses throughout the ${config.city} metropolitan region.`,
@@ -244,18 +275,13 @@ export const getLocalMetroSchemaGraph = (config: LocalMetroConfig, faqs?: FaqIte
         "latitude": config.latitude,
         "longitude": config.longitude
       },
-      "areaServed": [
-        {
-          "@type": "City",
-          "@id": cityData.wikidata,
-          "name": cityData.name,
-          "sameAs": config.wikiUrl
-        },
-        {
-          "@type": "State",
-          "name": config.stateFull
-        }
-      ],
+      "areaServed": areaServedNodes,
+      "employee": {
+        "@id": "https://aeobility.com.au/#vincebaker"
+      },
+      "founder": {
+        "@id": "https://aeobility.com.au/#vincebaker"
+      },
       "parentOrganization": {
         "@id": "https://aeobility.com.au/#organization"
       },
@@ -272,11 +298,7 @@ export const getLocalMetroSchemaGraph = (config: LocalMetroConfig, faqs?: FaqIte
       "provider": {
         "@id": "https://aeobility.com.au/#organization"
       },
-      "areaServed": {
-        "@type": "City",
-        "@id": cityData.wikidata,
-        "name": cityData.name
-      },
+      "areaServed": areaServedNodes,
       "description": `Bespoke Answer Engine Optimisation (AEO) and Generative Engine Optimisation (GEO) consultancy services for businesses in ${cityData.name}, ${config.stateFull} and nationwide.`,
       "isRelatedTo": {
         "@id": "https://aeobility.com.au/services/aeo#service"
