@@ -114,7 +114,7 @@ export default async function Page({ params }: PageProps) {
         },
         "description": config.metadata.description,
         "url": pageUrl,
-        "telephone": "0480286282", 
+        "telephone": "+61-480-286-282", 
         "priceRange": "$995 AUD fixed-scope Blueprint",
         "offers": {
           "@type": "Offer",
@@ -128,13 +128,13 @@ export default async function Page({ params }: PageProps) {
           "@type": "PostalAddress",
           "addressLocality": "Perth",
           "addressRegion": "WA",
-          "postalCode": "6060",
+          "postalCode": "6000",
           "addressCountry": "AU"
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": "-31.9167",
-          "longitude": "115.8500"
+          "latitude": -31.9505,
+          "longitude": 115.8605
         },
         "areaServed": [
           {
@@ -172,15 +172,18 @@ export default async function Page({ params }: PageProps) {
           "Retrieval-Augmented Generation (RAG)"
         ],
         "sameAs": [
-          "https://www.google.com/maps?cid=aeobility",
+          "https://maps.app.goo.gl/zWC3RxsLV9JMBoGRA",
           "https://www.linkedin.com/company/aeobility",
           "https://github.com/vinsnt76/aeobility",
           "https://www.wikidata.org/wiki/Q3180711",
           "https://vinniebakeraeoinsights.substack.com/",
           "https://aeobility.com.au/brand-facts"
         ],
-        "provider": {
-          "@id": "https://aeobility.com.au/#organization"
+        "parentOrganization": {
+          "@type": "Organization",
+          "@id": "https://aeobility.com.au/#organization",
+          "name": "AEObility",
+          "url": "https://aeobility.com.au"
         },
         "founder": {
           "@id": "https://aeobility.com.au/#vincebaker"

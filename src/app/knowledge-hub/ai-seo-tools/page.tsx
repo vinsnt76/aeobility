@@ -179,7 +179,7 @@ export default function AiSeoToolsPage() {
         ],
         "sameAs": [
           "https://www.wikidata.org/wiki/Q3180711",
-          "https://www.google.com/maps?cid=aeobility",
+          "https://maps.app.goo.gl/zWC3RxsLV9JMBoGRA",
           "https://www.linkedin.com/company/aeobility"
         ]
       },
