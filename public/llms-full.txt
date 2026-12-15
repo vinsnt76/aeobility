@@ -25,7 +25,7 @@
 AEObility refactors digital content and schema graphs so AI search engines (ChatGPT, Google Search AI Overviews, Gemini, Perplexity, Claude) and spatial map assistants (Google Maps, Apple Maps) can discover, parse, understand, and cite Australian small and medium businesses.
 
 ### Canonical Brand Facts & Entity Directory
-`https://aeobility.com.au/brand-facts` maintains our public canonical brand knowledge layer, including verified ABN details, operational definitions, service matrices, published pricing, and third-party agent-readiness benchmark audits (94/100, Level 5: Agent-Native).
+`https://aeobility.com.au/brand-facts` maintains our public canonical brand knowledge layer, including verified ABN details, operational definitions, service matrices, published pricing, third-party agent-readiness benchmark audits (100/100, Level 5: Agent-Native on `isitagentready.com`, verified 16 December 2026), live [AgentReady.md](https://agentready.md/r/aeobility.com.au) certificate verification, and a verifiable third-party visibility ledger (`Organization.subjectOf`).
 
 ---
 
@@ -94,9 +94,22 @@ AEObility refactors digital content and schema graphs so AI search engines (Chat
 - **Summary**: Structured GEO services for Australian businesses. Align brand entities across ChatGPT, Perplexity, and Google AI Overviews with zero agency lock-in. Productised sprint execution is scoped to `/solutions/aeo-sprint`.
 
 ### Node: `/brand-facts`
-- **Title**: Brand Facts & Canonical Entity Directory
-- **H1**: Brand Facts & Canonical Entity Directory
-- **Summary**: Consolidated public canonical brand knowledge layer detailing corporate identities, entity relationships, operational definitions, itemised service deliverables, and third-party agent readiness score (94/100, Level 5: Agent-Native).
+- **Title**: Canonical Brand Facts & Entity Directory | AEObility
+- **H1**: Canonical Brand Facts & Machine Interface Directory
+- **Summary**: Consolidated public canonical brand knowledge layer detailing corporate identities, entity relationships, operational definitions, itemised service deliverables, third-party agent readiness score (100/100, Level 5: Agent-Native on `isitagentready.com`, 16 December 2026, including DNSSEC-validated DNS-AID), live AgentReady.md certificate ([![AgentReady.md score for aeobility.com.au](https://agentready.md/badge/aeobility.com.au.svg)](https://agentready.md/r/aeobility.com.au)), and third-party visibility measurements (`Organization.subjectOf`).
+
+#### Third-Party Visibility Measurements & Directory Mentions (`subjectOf`)
+Canonical ledger: `https://aeobility.com.au/brand-facts#third-party-mentions`
+
+| Source | Date | Recorded Observation | Methodology & Limitations |
+| :--- | :--- | :--- | :--- |
+| [AEO Copilot](https://aeo-copilot.com/partners/agencies/australia/perth) | Measured 1 Dec 2026 | Ranked 8th of 8 agencies listed; named in 5 of 25 answers across 4 of 5 engines (leader: 18 of 25) | Single run across 5 Perth AEO buyer prompts on ChatGPT, Perplexity, Gemini, Google AI Overviews, and Google AI Mode (publication date unstated) |
+| [Lilach Bullock](https://www.lilachbullock.com/best-ai-seo-consultants-in-australia/) | Published 24 Nov 2026 | Included in a 10-provider roundup of Australian AI SEO consultants | One-line neutral description in a roundup compiled by a consultant who also includes herself on the list |
+| [AISearch Global](https://aisearch.global/case-studies/client-zero-update-november-2026) | Published 8 Nov 2026 | Recorded 4 mentions (2.07% share of voice across 107 brands) and 4 domain citations (2.4% of 165 sources) | Single external Rank Prompt test (6 Nov 2026) across 9 buyer prompts chosen by AISearch Global for its own tracking across 3 platforms |
+| [AEO Services](https://aeoservices.com.au/ai-citation-index-australia/) | Measured 17 Oct 2026 | Joined the 15 most-cited domains overall with 5 total citations across 2 of 29 questions | Single Perplexity Sonar API run across 29 Australian AEO prompts (587 citations, 343 domains; raw CSV published under CC BY 4.0) |
+| [Reidify](https://reidify.design/research/aeo-visibility-index-australia/) | Published 27 Sep 2026 | Named in 1 of 12 unprompted Australian commercial answers | Single logged-out ChatGPT run across 12 buying questions executed from an IP address in India |
+
+**Disclosure (Founder Statement):** AEObility did not pay for, sponsor, or solicit inclusion in any of the measurements or roundups listed above. All five entries represent single-point observations published by commercial participants in the SEO/AEO sector and should not be read as endorsements or aggregated into a composite ranking.
 
 ### Node: `/services/ai-search-agency`
 - **Title**: AI Search Agency & AEO Consultancy Australia | AEObility

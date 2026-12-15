@@ -394,6 +394,43 @@ export default function HumanBrandFactsPage() {
               </p>
             </div>
           </div>
+
+          {/* Secondary Independent Verification: AgentReady.md Live Badge */}
+          <div className="bg-zinc-950/90 border border-white/10 rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-xl">
+            <div className="space-y-1.5">
+              <div className="text-[11px] font-mono uppercase tracking-wider text-aeo-cyan font-semibold">
+                Independent AI-Readiness Certificate (AgentReady.md)
+              </div>
+              <p className="text-xs text-zinc-300 font-serif leading-relaxed max-w-2xl">
+                Live cryptographic certificate verifying accessibility, AI discoverability, structured data, semantic HTML, and Markdown token efficiency for <code className="font-mono text-white">aeobility.com.au</code>.
+              </p>
+              <a
+                href="https://agentready.md/r/aeobility.com.au"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-[11px] font-mono text-aeo-cyan hover:underline pt-0.5"
+              >
+                <span>Inspect Full Report (HTML &amp; Markdown)</span>
+                <ExternalLink className="w-3 h-3" />
+              </a>
+            </div>
+            <div className="shrink-0">
+              <a
+                href="https://agentready.md/r/aeobility.com.au"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block rounded-lg focus:outline-none focus:ring-2 focus:ring-aeo-cyan/60"
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="https://agentready.md/badge/aeobility.com.au.svg"
+                  alt="AgentReady.md score for aeobility.com.au"
+                  className="h-8 w-auto"
+                  loading="lazy"
+                />
+              </a>
+            </div>
+          </div>
         </section>
 
 
