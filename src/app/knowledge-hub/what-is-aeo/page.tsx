@@ -233,9 +233,9 @@ export default function WhatIsAeoPage() {
               <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight font-soehne-breit text-white text-left">
                 What is AEO?
               </h1>
-              <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold font-soehne-breit text-gradient-aeo text-left">
+              <p className="text-xl sm:text-2xl md:text-3xl font-extrabold font-soehne-breit text-gradient-aeo text-left">
                 The Complete Guide to Answer Engine Optimisation
-              </h3>
+              </p>
             </div>
 
             {/* 2 points (2px) Gradient Underline */}

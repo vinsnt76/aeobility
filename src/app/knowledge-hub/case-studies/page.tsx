@@ -109,9 +109,9 @@ export default function CaseStudiesHubPage() {
                     <div className="text-[10px] text-aeo-cyan uppercase tracking-widest font-bold">
                       {cs.client}
                     </div>
-                    <h3 className="text-xl font-bold text-white group-hover:text-aeo-cyan transition-colors leading-snug">
+                    <h2 className="text-xl font-bold text-white group-hover:text-aeo-cyan transition-colors leading-snug">
                       {cs.title}
-                    </h3>
+                    </h2>
                     <p className="text-xs sm:text-sm text-white/60 font-light leading-relaxed font-serif">
                       {cs.description}
                     </p>

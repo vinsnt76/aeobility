@@ -232,9 +232,9 @@ export default function AISeachArchitectureArticle() {
                   <Sparkles className="w-3 h-3" />
                   <span>Grounding &amp; Provenance Protocol</span>
                 </div>
-                <h3 className="text-lg sm:text-2xl font-bold text-white font-soehne-breit tracking-tight drop-shadow-md">
+                <h2 className="text-lg sm:text-2xl font-bold text-white font-soehne-breit tracking-tight drop-shadow-md">
                   Stop AI Search Engines From Guessing Your Facts
-                </h3>
+                </h2>
                 <p className="text-xs sm:text-sm text-zinc-200 font-serif line-clamp-2 drop-shadow">
                   Eliminate hallucinated pricing and broken citations with structured semantic propositions.
                 </p>

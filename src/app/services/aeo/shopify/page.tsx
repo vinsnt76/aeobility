@@ -177,7 +177,7 @@ export default function ShopifyAeoPage() {
                   </svg>
                 </div>
                 <div>
-                  <h3 className="text-base font-semibold text-white">Bespoke Engineering Consultancy (Not an App)</h3>
+                  <h2 className="text-base font-semibold text-white">Bespoke Engineering Consultancy (Not an App)</h2>
                   <p className="mt-1 text-sm text-slate-300 leading-relaxed font-light">
                     AEObility provides direct Liquid code refactoring, custom schema architecture, and server-side ingestion rules for Shopify stores. We operate as an independent Australian B2B consultancy, not an automated Shopify App Store plugin or subscription software extension.
                   </p>

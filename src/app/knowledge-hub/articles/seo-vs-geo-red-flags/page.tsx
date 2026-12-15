@@ -518,7 +518,7 @@ export default function SeoVsGeoRedFlagsPage() {
                 <Code className="w-4 h-4" />
                 <span>1. Structured Microdata</span>
               </div>
-              <h4 className="text-sm font-bold text-white">Deploy Connected Schema Graphs</h4>
+              <h3 className="text-sm font-bold text-white">Deploy Connected Schema Graphs</h3>
               <p className="text-xs text-zinc-300 font-serif leading-relaxed">
                 Connect your Organization, LocalBusiness, and Service entities with verified GeoCoordinates and sameAs authority anchors to eliminate brand ambiguity.
               </p>

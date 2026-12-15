@@ -300,7 +300,7 @@ export default function KnowledgeHubPage() {
                     <Compass className="w-4 h-4 text-aeo-cyan" />
                   </div>
                   <div>
-                    <h4 className="text-sm font-bold text-white">Structured Content Templates</h4>
+                    <h3 className="text-sm font-bold text-white">Structured Content Templates</h3>
                     <p className="text-xs text-white/60 font-light leading-relaxed">Frameworks mapping core entity facts to JSON-LD microdata.</p>
                   </div>
                 </div>
@@ -309,7 +309,7 @@ export default function KnowledgeHubPage() {
                     <BookOpenCheck className="w-4 h-4 text-aeo-cyan" />
                   </div>
                   <div>
-                    <h4 className="text-sm font-bold text-white">Prompt Strategy Templates</h4>
+                    <h3 className="text-sm font-bold text-white">Prompt Strategy Templates</h3>
                     <p className="text-xs text-white/60 font-light leading-relaxed">Guidance for reviewing what AI assistants state regarding your services.</p>
                   </div>
                 </div>
@@ -325,7 +325,7 @@ export default function KnowledgeHubPage() {
                 AEO and map visibility are closely tied. Our local search guides provide a clear breakdown of geographical targeting across Australia, map ranking variables, and mobile proximity metrics to ensure your service slots show up first for local enquiries.
               </p>
               <div className="p-6 bg-white/[0.02] border border-white/5 rounded-2xl space-y-3">
-                <h4 className="text-xs font-bold uppercase tracking-wider text-aeo-cyan">Australia Local Targeting</h4>
+                <h3 className="text-xs font-bold uppercase tracking-wider text-aeo-cyan">Australia Local Targeting</h3>
                 <p className="text-xs text-white/60 font-light leading-relaxed">
                   Learn how Google Maps, Apple Maps, and immediate regional voice query systems parse physical coordinates alongside website entity signals. Explore our complete guide on{' '}
                   <Link href="/knowledge-hub/geo" className="text-aeo-cyan hover:underline font-semibold">

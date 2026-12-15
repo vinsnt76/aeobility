@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import Footer from '@/components/Footer';
@@ -486,7 +486,7 @@ export default function RagArticlePage() {
                   <FileText className="w-4 h-4" />
                 </div>
                 <div>
-                  <h3 className="font-bold text-white text-sm mb-0.5">1. Source Content</h3>
+                  <h2 className="font-bold text-white text-sm mb-0.5">1. Source Content</h2>
                   <p className="text-[11px] text-white/60 leading-relaxed font-serif">
                     Raw web pages, schemas, and brand documentation.
                   </p>
@@ -689,7 +689,7 @@ export default function RagArticlePage() {
                     Q
                   </div>
                   <div>
-                    <h4 className="font-bold text-white text-sm mb-1">User Query</h4>
+                    <h3 className="font-bold text-white text-sm mb-1">User Query</h3>
                     <p className="text-xs text-white/70 font-serif">
                       Initial prompt entered into an answer engine (for example: <em>“What is the best AI search optimisation strategy for Perth businesses?”</em>).
                     </p>
@@ -1356,7 +1356,7 @@ export default function RagArticlePage() {
                 </div>
                 <div className="mt-6">
                   <Link 
-                    href="/#audit-form" 
+                    href="/diagnostic" 
                     className="inline-flex items-center justify-center w-full py-3 px-4 rounded-xl bg-aeo-cyan text-black font-bold text-sm hover:bg-white transition-colors"
                   >
                     Get Your Free Visibility Audit - delivered within 24 hours <ArrowRight className="w-4 h-4 ml-2" />

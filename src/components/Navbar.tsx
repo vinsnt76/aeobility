@@ -43,7 +43,7 @@ export default function Navbar({ subnavItems, subnavTitle }: NavbarProps = {}) {
           className="relative z-50 pointer-events-auto max-w-6xl mx-auto rounded-2xl bg-[#111622]/75 backdrop-blur-xl border border-[#1E293B] shadow-[0_12px_32px_rgba(0,0,0,0.55),inset_0_1px_0_0_rgba(255,255,255,0.08)] px-4 sm:px-6 py-2.5 flex items-center justify-between overflow-visible"
         >
           {/* Brand Logo: Geometric Square Icon Badge + Two-Tone Wordmark */}
-          <Link href="/" aria-label="AEObility Home" className="flex items-center gap-2.5 group focus:outline-none">
+          <Link href="/" aria-label="AEObility Home" className="flex items-center justify-center sm:justify-start min-w-[44px] min-h-[44px] sm:min-w-0 sm:min-h-0 gap-2.5 group focus:outline-none">
             <div className="w-8 h-8 rounded-lg bg-[#161B26] border border-slate-700/80 group-hover:border-[#00E5FF]/50 flex items-center justify-center shrink-0 transition-colors">
               <svg className="w-5 h-5" viewBox="0 0 32 32" fill="none" aria-hidden="true">
                 <defs>
@@ -189,7 +189,7 @@ export default function Navbar({ subnavItems, subnavTitle }: NavbarProps = {}) {
                 <Link
                   href={pathname === '/' ? '/solutions' : '/diagnostic'}
                   onClick={() => trackGaEvent(pathname === '/' ? 'nav_solutions_clicked' : 'nav_diagnostic_clicked', { source: 'navbar_mobile' })}
-                  className="block whitespace-nowrap bg-[#141927]/95 hover:bg-[#1B2236] text-white text-xs sm:text-sm font-semibold rounded-full px-3.5 sm:px-4 py-2 transition-all"
+                  className="inline-flex items-center min-h-[40px] whitespace-nowrap bg-[#141927]/95 hover:bg-[#1B2236] text-white text-xs sm:text-sm font-semibold rounded-full px-3.5 sm:px-4 py-2.5 transition-all"
                 >
                   {pathname === '/' ? 'Explore Solutions' : 'Free AI Visibility Scan'}
                 </Link>

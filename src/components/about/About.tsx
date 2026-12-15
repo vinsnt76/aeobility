@@ -53,9 +53,9 @@ const About: React.FC = () => {
           className="flex items-center justify-center md:justify-start mb-10 sm:mb-16"
         >
           <Compass className="w-7 h-7 sm:w-8 sm:h-8 text-aeo-cyan mr-3 shrink-0" />
-          <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold leading-tight text-left">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold leading-tight text-left">
             From Traveller to <span className="text-gradient-aeo font-extrabold">Digital Architect</span>
-          </h3>
+          </h2>
         </motion.div>
 
 

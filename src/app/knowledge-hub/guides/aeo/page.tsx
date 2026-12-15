@@ -790,10 +790,10 @@ export default function AEOGuideWhitepaperPage() {
 
           {/* Section 5 Contextual Micro-FAQs */}
           <div className="p-5 rounded-2xl bg-zinc-950 border border-white/10 space-y-3">
-            <h4 className="text-xs font-mono font-semibold text-aeo-cyan uppercase tracking-wider flex items-center gap-2">
+            <h3 className="text-xs font-mono font-semibold text-aeo-cyan uppercase tracking-wider flex items-center gap-2">
               <HelpCircle className="w-3.5 h-3.5" />
               <span>Section FAQs: Schema &amp; Citations</span>
-            </h4>
+            </h3>
             <div className="grid sm:grid-cols-2 gap-4 text-xs font-serif text-zinc-300">
               <div className="space-y-1">
                 <strong className="text-white block font-sans">Can schema markup make an AI engine cite my website?</strong>
@@ -863,10 +863,10 @@ export default function AEOGuideWhitepaperPage() {
 
           {/* Section 6 Contextual Micro-FAQs */}
           <div className="p-5 rounded-2xl bg-zinc-950 border border-white/10 space-y-3">
-            <h4 className="text-xs font-mono font-semibold text-emerald-400 uppercase tracking-wider flex items-center gap-2">
+            <h3 className="text-xs font-mono font-semibold text-emerald-400 uppercase tracking-wider flex items-center gap-2">
               <HelpCircle className="w-3.5 h-3.5" />
               <span>Section FAQs: Implementation Strategy</span>
-            </h4>
+            </h3>
             <div className="grid sm:grid-cols-2 gap-4 text-xs font-serif text-zinc-300">
               <div className="space-y-1">
                 <strong className="text-white block font-sans">What should a small business improve first?</strong>

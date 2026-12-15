@@ -424,7 +424,7 @@ export default function GEOKnowledgeNodePage() {
               </div>
               <span className="text-white/30 hidden sm:inline">•</span>
               <span className="text-white/60">
-                Authored by <Link href="/brand-facts#vince-baker" className="text-aeo-cyan hover:underline font-medium">Vince Baker</Link>, Principal AEO Architect
+                Authored by <Link href="/vince-baker" className="text-aeo-cyan hover:underline font-medium">Vince Baker</Link>, Principal AEO Architect
               </span>
               <span className="text-white/30 hidden sm:inline">•</span>
               <span className="text-white/60">

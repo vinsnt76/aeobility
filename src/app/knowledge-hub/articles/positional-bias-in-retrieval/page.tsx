@@ -498,10 +498,10 @@ export default function PositionalBiasArticlePage() {
             </div>
 
             <div className="p-6 bg-white/[0.02] border border-white/10 rounded-xl space-y-2">
-              <h4 className="text-sm font-bold text-white flex items-center gap-2">
+              <h3 className="text-sm font-bold text-white flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-aeo-cyan" />
                 <span>The Core Purpose of AEO</span>
-              </h4>
+              </h3>
               <p className="text-xs sm:text-sm text-white/80 leading-relaxed font-serif">
                 <Link href="/knowledge-hub/aeo" className="text-aeo-cyan hover:underline">Answer Engine Optimisation (AEO)</Link> exists to counter these effects. It structures your content so machines can read it, interpret it and use it with greater confidence.
               </p>
@@ -884,7 +884,7 @@ export default function PositionalBiasArticlePage() {
 
             <div className="space-y-4">
               <div className="p-5 bg-white/[0.02] border border-white/5 rounded-xl space-y-2">
-                <h4 className="text-sm font-bold text-white">What is positional bias in retrieval and answer engines?</h4>
+                <h3 className="text-sm font-bold text-white">What is positional bias in retrieval and answer engines?</h3>
                 <p className="text-xs text-white/70 leading-relaxed font-serif">
                   Positional bias is the tendency for retrieval and answer engines to favour information at the beginning or end of a passage, reducing the reliability of middle-placed content.
                 </p>

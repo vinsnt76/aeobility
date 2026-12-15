@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import Footer from '@/components/Footer';
@@ -482,21 +482,21 @@ export default function SemanticSEONodePage() {
             
             <div className="space-y-4 text-sm text-white/80 font-light leading-relaxed">
               <div className="p-4 bg-white/[0.02] border border-white/5 rounded-xl space-y-2">
-                <h4 className="text-xs font-bold text-aeo-cyan uppercase font-mono">1. What AI Does</h4>
+                <h3 className="text-xs font-bold text-aeo-cyan uppercase font-mono">1. What AI Does</h3>
                 <p>
                   Traditional SEO agencies focus heavily on keywords, but AI search models look for contextual entity salience. When Google or OpenAI indexes site data, it builds a complex knowledge graph path connecting your business nodes to specific categories.
                 </p>
               </div>
 
               <div className="p-4 bg-white/[0.02] border border-white/5 rounded-xl space-y-2">
-                <h4 className="text-xs font-bold text-aeo-cyan uppercase font-mono">2. Why It Matters</h4>
+                <h3 className="text-xs font-bold text-aeo-cyan uppercase font-mono">2. Why It Matters</h3>
                 <p>
                   By structuring page data into high-density content lattices using explicit RDF predicate mapping rules, you tell LLMs exactly who you serve and where, allowing them to categorise your brand confidently.
                 </p>
               </div>
 
               <div className="p-4 bg-white/[0.02] border border-white/5 rounded-xl space-y-2">
-                <h4 className="text-xs font-bold text-aeo-cyan uppercase font-mono">3. What Your Business Should Do</h4>
+                <h3 className="text-xs font-bold text-aeo-cyan uppercase font-mono">3. What Your Business Should Do</h3>
                 <p>
                   Transition away from thin keyword pages toward interconnected topic hubs. Ensure every service page defines clear subjects, predicates, and objects.
                 </p>
@@ -540,7 +540,7 @@ export default function SemanticSEONodePage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {microFaqs.map((faq, idx) => (
                 <div key={idx} className="p-5 bg-white/[0.02] border border-white/5 rounded-xl space-y-2 hover:border-aeo-cyan/30 transition-all">
-                  <h4 className="text-sm font-bold text-white leading-snug">{faq.q}</h4>
+                  <h3 className="text-sm font-bold text-white leading-snug">{faq.q}</h3>
                   <p className="text-xs text-white/70 font-light leading-relaxed">{faq.a}</p>
                 </div>
               ))}

@@ -184,16 +184,24 @@ export default function HumanBrandFactsPage() {
 
         {/* 1.5 Provenance Lineage & Entity Graph */}
         <section className="space-y-4">
-          <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-aeo-cyan">
+          <h2 className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-aeo-cyan font-normal">
             <Activity className="w-4 h-4" />
             <span>1.5 Canonical Provenance &amp; Entity Lineage Graph</span>
-          </div>
+          </h2>
           <div className="bg-zinc-950/80 border border-white/10 rounded-2xl p-6 shadow-xl space-y-6">
             <p className="text-xs text-zinc-300 font-serif leading-relaxed">
               Historical and operational entities mapped across the AEObility lineage. Every commercial offering and interactive system is bound to verifiable entity triples and canonical absolute URIs.
             </p>
             <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
-              {PROVENANCE_ENTITIES.map((entity) => (
+              {PROVENANCE_ENTITIES.map((entity) => {
+                const rawPath = entity.canonicalUri.replace('https://aeobility.com.au', '') || '/';
+                const inspectHref =
+                  rawPath === '/#vincebaker'
+                    ? '/vince-baker'
+                    : rawPath.startsWith('/brand-facts#')
+                      ? rawPath
+                      : rawPath.split('#')[0] || '/';
+                return (
                 <div 
                   key={entity.id} 
                   id={entity.canonicalUri.includes('#') ? entity.canonicalUri.split('#')[1] : undefined}
@@ -207,12 +215,13 @@ export default function HumanBrandFactsPage() {
                   </div>
                   <h3 className="text-sm font-bold text-white font-soehne-breit">{entity.name}</h3>
                   <p className="text-xs text-zinc-400 font-serif leading-relaxed line-clamp-2">{entity.description}</p>
-                  <Link href={entity.canonicalUri.replace('https://aeobility.com.au', '') || '/'} className="inline-flex items-center gap-1 text-[11px] font-mono text-aeo-cyan hover:underline pt-1">
+                  <Link href={inspectHref} className="inline-flex items-center gap-1 text-[11px] font-mono text-aeo-cyan hover:underline pt-1">
                     <span>Inspect URI</span>
                     <ArrowRight className="w-3 h-3" />
                   </Link>
                 </div>
-              ))}
+                );
+              })}
             </div>
           </div>
         </section>

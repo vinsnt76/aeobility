@@ -211,7 +211,7 @@ export default function BabyBentoCaseStudyPage() {
 
           {/* Chart 1: Baseline Pressure (Bar Chart) */}
           <div className="p-6 bg-white/[0.01] border border-white/5 rounded-2xl space-y-4">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-white">Full-Year Baseline Pressure (YoY Growth %)</h4>
+            <h3 className="text-xs font-bold uppercase tracking-wider text-white">Full-Year Baseline Pressure (YoY Growth %)</h3>
             <div className="space-y-4 pt-4">
               {/* Discount Growth Bar */}
               <div className="space-y-1">
@@ -304,7 +304,7 @@ export default function BabyBentoCaseStudyPage() {
 
           {/* Chart 2: Search Quality Shift (Line Chart) */}
           <div className="p-6 bg-white/[0.01] border border-white/5 rounded-2xl space-y-4">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-white">Search Quality Shift (Impressions vs CTR)</h4>
+            <h3 className="text-xs font-bold uppercase tracking-wider text-white">Search Quality Shift (Impressions vs CTR)</h3>
             <div className="relative h-48 w-full pt-4">
               <svg className="w-full h-full" viewBox="0 0 400 150">
                 {/* Horizontal gridlines */}
@@ -378,7 +378,7 @@ export default function BabyBentoCaseStudyPage() {
 
           {/* Chart 3: Engagement Depth (Bar Chart) */}
           <div className="p-6 bg-white/[0.01] border border-white/5 rounded-2xl space-y-4">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-white">On-Site User Engagement Depth (Growth %)</h4>
+            <h3 className="text-xs font-bold uppercase tracking-wider text-white">On-Site User Engagement Depth (Growth %)</h3>
             <div className="space-y-4 pt-4">
               {/* Engagement Time Bar */}
               <div className="space-y-1">
@@ -423,7 +423,7 @@ export default function BabyBentoCaseStudyPage() {
 
           {/* Chart 4: H2 Inflection Point (Line Chart) */}
           <div className="p-6 bg-white/[0.01] border border-white/5 rounded-2xl space-y-4">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-white">H2 Commercial Reversal Trend</h4>
+            <h3 className="text-xs font-bold uppercase tracking-wider text-white">H2 Commercial Reversal Trend</h3>
             <div className="relative h-48 w-full pt-4">
               <svg className="w-full h-full" viewBox="0 0 400 150">
                 {/* Horizontal gridlines */}

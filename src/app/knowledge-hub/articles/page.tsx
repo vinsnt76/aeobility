@@ -228,9 +228,9 @@ export default function ArticlesHubPage() {
                     <div className="text-[10px] text-aeo-cyan uppercase tracking-widest font-bold">
                       {article.category}
                     </div>
-                    <h3 className="text-xl font-bold text-white group-hover:text-aeo-cyan transition-colors leading-snug">
+                    <h2 className="text-xl font-bold text-white group-hover:text-aeo-cyan transition-colors leading-snug">
                       {article.title}
-                    </h3>
+                    </h2>
                     <p className="text-xs sm:text-sm text-white/60 font-light leading-relaxed font-serif">
                       {article.description}
                     </p>

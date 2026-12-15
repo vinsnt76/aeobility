@@ -274,7 +274,7 @@ export default function AEOSprintPage() {
           <section id="decision-strip" className="bg-zinc-950/80 border border-white/10 rounded-2xl p-6 space-y-3 scroll-mt-24">
             <div className="flex items-center gap-2">
               <HelpCircle className="w-5 h-5 text-cyan-400" />
-              <h3 className="text-base font-bold text-white font-soehne-breit">Which option fits your priority?</h3>
+              <h2 className="text-base font-bold text-white font-soehne-breit">Which option fits your priority?</h2>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs font-serif pt-1">
               <div className="p-4 bg-black/60 border border-white/10 rounded-xl space-y-1">

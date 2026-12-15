@@ -45,7 +45,7 @@ export function SubNavPills({ sectionTitle, items, isEmbedded = false }: SubNavP
             <Link
               key={itemUrl + idx}
               href={itemUrl}
-              className={`px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-full flex-shrink-0 transition-all duration-200 backdrop-blur-md border ${
+              className={`inline-flex items-center min-h-[40px] sm:min-h-0 px-3.5 py-2 sm:py-1.5 rounded-full flex-shrink-0 transition-all duration-200 backdrop-blur-md border ${
                 isActive
                   ? 'bg-cyan-950/60 text-cyan-200 border-cyan-400 font-semibold shadow-[0_0_12px_rgba(6,182,212,0.25)]'
                   : 'bg-zinc-900/80 text-cyan-300 border-cyan-500/30 hover:bg-zinc-800/90 hover:text-cyan-200 hover:border-cyan-400/60 shadow-sm'
