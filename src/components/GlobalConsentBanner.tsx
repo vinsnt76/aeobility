@@ -92,7 +92,7 @@ export default function GlobalConsentBanner() {
             <ShieldAlert className="w-5 h-5" />
           </div>
           <div className="space-y-1">
-            <h4 className="text-sm font-bold text-white font-soehne-breit">Cookie Preferences</h4>
+            <p className="text-sm font-bold text-white font-soehne-breit">Cookie Preferences</p>
             <p className="text-xs text-white/60 leading-relaxed font-serif">
               We use analytics cookies to understand how you interact with our website, helping us improve your experience.
             </p>
