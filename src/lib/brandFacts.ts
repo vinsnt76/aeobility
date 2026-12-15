@@ -350,6 +350,96 @@ export const TECHNICAL_AUDITS: { agentReadiness: TechnicalAuditBenchmark } = {
 };
 
 // ============================================================================
+// 2.6 THIRD-PARTY VISIBILITY MEASUREMENTS & DIRECTORY MENTIONS
+// ============================================================================
+export interface ThirdPartyVisibilityEntry {
+  sourceName: string;
+  title: string;
+  url: string;
+  schemaType: 'Article' | 'Dataset';
+  datePrefix: 'Measured' | 'Published';
+  dateIso: string;
+  dateDisplay: string;
+  datePublished?: string;
+  observation: string;
+  methodology: string;
+  authorName?: string;
+  creatorName?: string;
+  publisherName?: string;
+  license?: string;
+}
+
+export const THIRD_PARTY_VISIBILITY_LEDGER: ThirdPartyVisibilityEntry[] = [
+  {
+    sourceName: "AEO Copilot",
+    title: "Best AEO Agencies in Perth",
+    url: "https://aeo-copilot.com/partners/agencies/australia/perth",
+    schemaType: "Article",
+    datePrefix: "Measured",
+    dateIso: "2026-12-01",
+    dateDisplay: "1 Dec 2026",
+    observation: "Ranked 8th of 8 agencies listed; named in 5 of 25 answers across 4 of 5 engines (leader: 18 of 25)",
+    methodology: "Single run across 5 Perth AEO buyer prompts on ChatGPT, Perplexity, Gemini, Google AI Overviews, and Google AI Mode (publication date unstated)",
+    publisherName: "AEO Copilot"
+  },
+  {
+    sourceName: "Lilach Bullock",
+    title: "Best AI SEO Consultants in Australia (2026)",
+    url: "https://www.lilachbullock.com/best-ai-seo-consultants-in-australia/",
+    schemaType: "Article",
+    datePrefix: "Published",
+    dateIso: "2026-11-24",
+    dateDisplay: "24 Nov 2026",
+    datePublished: "2026-11-24",
+    observation: "Included in a 10-provider roundup of Australian AI SEO consultants",
+    methodology: "One-line neutral description in a roundup compiled by a consultant who also includes herself on the list",
+    authorName: "Lilach Bullock"
+  },
+  {
+    sourceName: "AISearch Global",
+    title: "Client Zero, Nov 2026: Where We Started, Where We Are",
+    url: "https://aisearch.global/case-studies/client-zero-update-november-2026",
+    schemaType: "Article",
+    datePrefix: "Published",
+    dateIso: "2026-11-08",
+    dateDisplay: "8 Nov 2026",
+    datePublished: "2026-11-08",
+    observation: "Recorded 4 mentions (2.07% share of voice across 107 brands) and 4 domain citations (2.4% of 165 sources)",
+    methodology: "Single external Rank Prompt test (6 Nov 2026) across 9 buyer prompts chosen by AISearch Global for its own tracking across 3 platforms",
+    authorName: "Viveka Mohan Das",
+    publisherName: "AISearch Global"
+  },
+  {
+    sourceName: "AEO Services",
+    title: "AI Citation Index Australia, October 2026",
+    url: "https://aeoservices.com.au/ai-citation-index-australia/",
+    schemaType: "Dataset",
+    datePrefix: "Measured",
+    dateIso: "2026-10-17",
+    dateDisplay: "17 Oct 2026",
+    datePublished: "2026-10-17",
+    observation: "Joined the 15 most-cited domains overall with 5 total citations across 2 of 29 questions",
+    methodology: "Single Perplexity Sonar API run across 29 Australian AEO prompts (587 citations, 343 domains; raw CSV published under CC BY 4.0)",
+    publisherName: "AEO Services",
+    license: "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    sourceName: "Reidify",
+    title: "Australia AEO Visibility Index: Who AI Names",
+    url: "https://reidify.design/research/aeo-visibility-index-australia/",
+    schemaType: "Dataset",
+    datePrefix: "Published",
+    dateIso: "2026-09-27",
+    dateDisplay: "27 Sep 2026",
+    datePublished: "2026-09-27",
+    observation: "Named in 1 of 12 unprompted Australian commercial answers",
+    methodology: "Single logged-out ChatGPT run across 12 buying questions executed from an IP address in India",
+    creatorName: "Rish Sadh",
+    publisherName: "Reidify"
+  }
+];
+
+// ============================================================================
 // 3. COMMERCIAL FACTS (Products, SKUs, and Pricing Frameworks)
 // ============================================================================
 export interface PricingConfigItem {
@@ -941,6 +1031,38 @@ export const PUBLIC_SCHEMA_GRAPH = {
         'Entity Resolution',
         'Structured Data & Schema.org'
       ],
+      subjectOf: THIRD_PARTY_VISIBILITY_LEDGER.map((entry) => ({
+        '@type': entry.schemaType,
+        name: entry.title,
+        url: entry.url,
+        ...(entry.schemaType === 'Dataset' ? { description: `${entry.observation}. ${entry.methodology}.` } : {}),
+        ...(entry.datePublished ? { datePublished: entry.datePublished } : {}),
+        ...(entry.license ? { license: entry.license } : {}),
+        ...(entry.authorName
+          ? {
+              author: {
+                '@type': 'Person',
+                name: entry.authorName
+              }
+            }
+          : {}),
+        ...(entry.creatorName
+          ? {
+              creator: {
+                '@type': 'Person',
+                name: entry.creatorName
+              }
+            }
+          : {}),
+        ...(entry.publisherName
+          ? {
+              publisher: {
+                '@type': 'Organization',
+                name: entry.publisherName
+              }
+            }
+          : {})
+      })),
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
         '@id': 'https://aeobility.com.au/brand-facts#service-catalog',

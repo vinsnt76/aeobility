@@ -37,3 +37,21 @@
 - [https://www.cbinsights.com/company/aeobility](https://www.cbinsights.com/company/aeobility)
 - [https://www.linkedin.com/company/aeobility](https://www.linkedin.com/company/aeobility)
 - [https://dev.to/aeobility](https://dev.to/aeobility)
+
+---
+
+## Third-Party Visibility Measurements & Directory Mentions (subjectOf)
+
+Canonical ledger: [https://aeobility.com.au/brand-facts#third-party-mentions](https://aeobility.com.au/brand-facts#third-party-mentions)
+
+The following commercial vendors, consultants, and industry publications have measured or listed AEObility across Australian AI search categories. Each entry reflects a single-run snapshot or editorial roundup using its own prompt set and methodology (mapped to `Organization.subjectOf`, strictly separate from `sameAs`).
+
+| Source | Date | Recorded Observation | Methodology & Limitations |
+| :--- | :--- | :--- | :--- |
+| [AEO Copilot](https://aeo-copilot.com/partners/agencies/australia/perth) | Measured 1 Dec 2026 | Ranked 8th of 8 agencies listed; named in 5 of 25 answers across 4 of 5 engines (leader: 18 of 25) | Single run across 5 Perth AEO buyer prompts on ChatGPT, Perplexity, Gemini, Google AI Overviews, and Google AI Mode (publication date unstated) |
+| [Lilach Bullock](https://www.lilachbullock.com/best-ai-seo-consultants-in-australia/) | Published 24 Nov 2026 | Included in a 10-provider roundup of Australian AI SEO consultants | One-line neutral description in a roundup compiled by a consultant who also includes herself on the list |
+| [AISearch Global](https://aisearch.global/case-studies/client-zero-update-november-2026) | Published 8 Nov 2026 | Recorded 4 mentions (2.07% share of voice across 107 brands) and 4 domain citations (2.4% of 165 sources) | Single external Rank Prompt test (6 Nov 2026) across 9 buyer prompts chosen by AISearch Global for its own tracking across 3 platforms |
+| [AEO Services](https://aeoservices.com.au/ai-citation-index-australia/) | Measured 17 Oct 2026 | Joined the 15 most-cited domains overall with 5 total citations across 2 of 29 questions | Single Perplexity Sonar API run across 29 Australian AEO prompts (587 citations, 343 domains; raw CSV published under CC BY 4.0) |
+| [Reidify](https://reidify.design/research/aeo-visibility-index-australia/) | Published 27 Sep 2026 | Named in 1 of 12 unprompted Australian commercial answers | Single logged-out ChatGPT run across 12 buying questions executed from an IP address in India |
+
+**Disclosure (Founder Statement):** AEObility did not pay for, sponsor, or solicit inclusion in any of the measurements or roundups listed above. All five entries represent single-point observations published by commercial participants in the SEO/AEO sector and should not be read as endorsements or aggregated into a composite ranking.

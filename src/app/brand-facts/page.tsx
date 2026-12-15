@@ -12,7 +12,8 @@ import {
   BRAND_KNOWLEDGE_LATTICE,
   PUBLIC_SCHEMA_GRAPH,
   PROVENANCE_ENTITIES,
-  TECHNICAL_AUDITS
+  TECHNICAL_AUDITS,
+  THIRD_PARTY_VISIBILITY_LEDGER
 } from '@/lib/brandFacts';
 import { ShieldCheck, Tag, CheckCircle2, BookOpen, Layers, Sparkles, HelpCircle, Cpu, Database, Search, Bot, Activity, ArrowRight, Award, ExternalLink, Check } from 'lucide-react';
 import Link from 'next/link';
@@ -539,6 +540,71 @@ export default function HumanBrandFactsPage() {
                   ))}
                 </tbody>
               </table>
+            </div>
+          </div>
+        </section>
+
+        {/* 5.5 Third-Party Visibility Measurements & Directory Mentions */}
+        <section
+          id="third-party-mentions"
+          aria-labelledby="mentions-heading"
+          className="space-y-4 scroll-mt-24"
+        >
+          <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-aeo-cyan">
+            <Award className="w-4 h-4" />
+            <span>5.5 Third-Party Visibility Ledger</span>
+          </div>
+          <h2 id="mentions-heading" className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
+            Third-Party Visibility Measurements &amp; Directory Mentions
+          </h2>
+          <p className="text-xs sm:text-sm text-zinc-300 font-serif leading-relaxed max-w-3xl">
+            The following commercial vendors, consultants, and industry publications have measured or listed AEObility across Australian AI search categories. Each entry reflects a single-run snapshot or editorial roundup using its own prompt set and methodology.
+          </p>
+
+          <div className="border border-white/10 rounded-2xl overflow-hidden bg-zinc-950/80 shadow-xl">
+            <div className="overflow-x-auto">
+              <table className="w-full text-left border-collapse">
+                <thead>
+                  <tr className="bg-white/5 border-b border-white/10 text-xs font-semibold text-zinc-400 uppercase font-mono">
+                    <th scope="col" className="p-4">Source</th>
+                    <th scope="col" className="p-4">Date</th>
+                    <th scope="col" className="p-4">Recorded Observation</th>
+                    <th scope="col" className="p-4">Methodology &amp; Limitations</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-white/5 text-sm">
+                  {THIRD_PARTY_VISIBILITY_LEDGER.map((entry) => (
+                    <tr key={entry.url} className="hover:bg-white/[0.02] transition-colors">
+                      <td className="p-4 align-top font-mono text-xs whitespace-nowrap">
+                        <a
+                          href={entry.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-aeo-cyan hover:underline font-semibold inline-flex items-center gap-1"
+                        >
+                          <span>{entry.sourceName}</span>
+                          <ExternalLink className="w-3 h-3 shrink-0" />
+                        </a>
+                      </td>
+                      <td className="p-4 align-top font-mono text-xs text-zinc-300 whitespace-nowrap">
+                        {entry.datePrefix}{' '}
+                        <time dateTime={entry.dateIso} className="text-white font-semibold">
+                          {entry.dateDisplay}
+                        </time>
+                      </td>
+                      <td className="p-4 align-top text-xs text-zinc-200 font-serif leading-relaxed">
+                        {entry.observation}
+                      </td>
+                      <td className="p-4 align-top text-xs text-zinc-400 font-serif leading-relaxed">
+                        {entry.methodology}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <div className="bg-white/[0.02] p-4 border-t border-white/10 text-xs sm:text-sm text-zinc-300 font-serif leading-relaxed">
+              <strong className="text-white font-sans">Disclosure (Founder Statement):</strong> AEObility did not pay for, sponsor, or solicit inclusion in any of the measurements or roundups listed above. All five entries represent single-point observations published by commercial participants in the SEO/AEO sector and should not be read as endorsements or aggregated into a composite ranking.
             </div>
           </div>
         </section>
