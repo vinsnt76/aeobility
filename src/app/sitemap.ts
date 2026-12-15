@@ -1,386 +1,126 @@
 import { MetadataRoute } from 'next';
+import { execSync } from 'node:child_process';
+import fs from 'node:fs';
+import path from 'node:path';
+
+type ChangeFreq = NonNullable<MetadataRoute.Sitemap[number]['changeFrequency']>;
+
+interface SitemapRouteConfig {
+  route: string;
+  changeFrequency: ChangeFreq;
+  priority: number;
+  extraFiles?: string[];
+}
+
+const FALLBACK_LAST_MOD = '2026-12-16T00:00:00.000Z';
+
+function getRouteLastModified(route: string, extraFiles: string[] = []): string {
+  const candidates: string[] = [];
+
+  if (route === '') {
+    candidates.push('src/app/page.tsx', 'src/components/Hero.tsx', 'src/components/Footer.tsx');
+  } else if (route.startsWith('/about/freelance-')) {
+    candidates.push('src/app/about/[slug]/page.tsx', 'src/app/about/[slug]/layout.tsx');
+  } else {
+    const clean = route.replace(/^\//, '');
+    candidates.push(`src/app/${clean}/page.tsx`, `src/app/${clean}/layout.tsx`);
+  }
+
+  candidates.push(...extraFiles);
+
+  const existing = candidates.filter((rel) => fs.existsSync(path.join(process.cwd(), rel)));
+  if (existing.length === 0) {
+    return FALLBACK_LAST_MOD;
+  }
+
+  try {
+    const quoted = existing.map((f) => `"${f}"`).join(' ');
+    const iso = execSync(`git log -1 --format=%cI -- ${quoted}`, {
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+    }).trim();
+    if (iso && !Number.isNaN(Date.parse(iso))) {
+      return new Date(iso).toISOString();
+    }
+  } catch {
+    // Graceful fallback when .git history is unavailable in shallow build environments
+  }
+
+  return FALLBACK_LAST_MOD;
+}
+
+const ROUTES: SitemapRouteConfig[] = [
+  { route: '', changeFrequency: 'weekly', priority: 1.0 },
+  { route: '/diagnostic', changeFrequency: 'weekly', priority: 0.9 },
+  { route: '/brand-facts', changeFrequency: 'weekly', priority: 0.85, extraFiles: ['src/lib/brandFacts.ts'] },
+  { route: '/services', changeFrequency: 'weekly', priority: 0.9 },
+  { route: '/services/aeo', changeFrequency: 'weekly', priority: 0.8 },
+  { route: '/services/ai-search-marketing', changeFrequency: 'weekly', priority: 0.8 },
+  { route: '/services/ai-search-marketing/perth', changeFrequency: 'weekly', priority: 0.7, extraFiles: ['src/lib/schema/localMetroAeo.ts'] },
+  { route: '/services/ai-search-marketing/melbourne', changeFrequency: 'weekly', priority: 0.7, extraFiles: ['src/lib/schema/localMetroAeo.ts'] },
+  { route: '/services/ai-search-marketing/sydney', changeFrequency: 'weekly', priority: 0.7, extraFiles: ['src/lib/schema/localMetroAeo.ts'] },
+  { route: '/services/ai-search-marketing/adelaide', changeFrequency: 'weekly', priority: 0.7, extraFiles: ['src/lib/schema/localMetroAeo.ts'] },
+  { route: '/services/ai-search-marketing/brisbane', changeFrequency: 'weekly', priority: 0.7, extraFiles: ['src/lib/schema/localMetroAeo.ts'] },
+  { route: '/services/geo-marketing', changeFrequency: 'weekly', priority: 0.8, extraFiles: ['src/lib/schema/geoMarketing.ts'] },
+  { route: '/services/perth/seo-specialist', changeFrequency: 'weekly', priority: 0.85 },
+  { route: '/services/ai-search-agency', changeFrequency: 'weekly', priority: 0.85 },
+  { route: '/knowledge-hub/ai-seo-tools', changeFrequency: 'weekly', priority: 0.85 },
+  { route: '/knowledge-hub/what-is-aeo', changeFrequency: 'weekly', priority: 0.85 },
+  { route: '/services/aeo/definition', changeFrequency: 'weekly', priority: 0.85 },
+  { route: '/services/aeo/comparison', changeFrequency: 'weekly', priority: 0.7 },
+  { route: '/services/aeo/procedures', changeFrequency: 'weekly', priority: 0.7 },
+  { route: '/services/aeo/constraints', changeFrequency: 'weekly', priority: 0.7 },
+  { route: '/services/aeo/costs-timing', changeFrequency: 'weekly', priority: 0.7 },
+  { route: '/services/aeo/shopify', changeFrequency: 'weekly', priority: 0.7 },
+  { route: '/services/aeo/local-business', changeFrequency: 'weekly', priority: 0.7 },
+  { route: '/solutions', changeFrequency: 'weekly', priority: 0.8 },
+  { route: '/solutions/aeo-blueprint', changeFrequency: 'weekly', priority: 0.8, extraFiles: ['src/lib/schema/aeoBlueprint.ts'] },
+  { route: '/solutions/aeo-sprint', changeFrequency: 'weekly', priority: 0.8 },
+  { route: '/knowledge-hub', changeFrequency: 'weekly', priority: 0.8 },
+  { route: '/knowledge-hub/semantic-seo', changeFrequency: 'weekly', priority: 0.7 },
+  { route: '/knowledge-hub/what-is-seo-optimisation', changeFrequency: 'weekly', priority: 0.8 },
+  { route: '/knowledge-hub/geo', changeFrequency: 'weekly', priority: 0.7 },
+  { route: '/knowledge-hub/aeo', changeFrequency: 'weekly', priority: 0.8 },
+  { route: '/knowledge-hub/articles', changeFrequency: 'weekly', priority: 0.8 },
+  { route: '/knowledge-hub/guides', changeFrequency: 'weekly', priority: 0.8 },
+  { route: '/knowledge-hub/guides/aeo', changeFrequency: 'weekly', priority: 0.7 },
+  { route: '/knowledge-hub/tutorials', changeFrequency: 'weekly', priority: 0.8 },
+  { route: '/knowledge-hub/tutorials/how-to-audit-and-build-entity-density-for-aeo', changeFrequency: 'weekly', priority: 0.85 },
+  { route: '/knowledge-hub/articles/optimising-for-different-ai-search-engines', changeFrequency: 'weekly', priority: 0.85 },
+  { route: '/knowledge-hub/articles/competitor-overlap-semantic-dominance-framework', changeFrequency: 'weekly', priority: 0.8 },
+  { route: '/knowledge-hub/articles/positional-bias-in-retrieval', changeFrequency: 'weekly', priority: 0.8 },
+  { route: '/knowledge-hub/articles/entity-authority-building', changeFrequency: 'weekly', priority: 0.8 },
+  { route: '/knowledge-hub/articles/aeo-vs-seo', changeFrequency: 'weekly', priority: 0.7 },
+  { route: '/knowledge-hub/articles/retrieval-augmented-generation', changeFrequency: 'weekly', priority: 0.8 },
+  { route: '/knowledge-hub/articles/structured-data-query-fan-out', changeFrequency: 'weekly', priority: 0.8 },
+  { route: '/knowledge-hub/articles/telemetry-diagnostic-architecture', changeFrequency: 'weekly', priority: 0.8 },
+  { route: '/knowledge-hub/articles/how-to-fix-ai-brand-hallucinations-and-evidence-gaps', changeFrequency: 'weekly', priority: 0.85 },
+  { route: '/knowledge-hub/articles/machine-legibility-data-provenance', changeFrequency: 'weekly', priority: 0.85 },
+  { route: '/knowledge-hub/articles/seo-vs-geo-red-flags', changeFrequency: 'weekly', priority: 0.85 },
+  { route: '/knowledge-hub/articles/google-ai-search', changeFrequency: 'weekly', priority: 0.85 },
+  { route: '/knowledge-hub/case-studies', changeFrequency: 'weekly', priority: 0.8 },
+  { route: '/knowledge-hub/case-studies/baby-bento', changeFrequency: 'weekly', priority: 0.8 },
+  { route: '/knowledge-hub/case-studies/aeo-geo-blueprint-90-days', changeFrequency: 'weekly', priority: 0.8 },
+  { route: '/about', changeFrequency: 'monthly', priority: 0.6 },
+  { route: '/about/freelance-digital-specialist-perth', changeFrequency: 'monthly', priority: 0.8 },
+  { route: '/about/freelance-seo-consultant-perth', changeFrequency: 'monthly', priority: 0.8 },
+  { route: '/about/freelance-google-ads-consultant-perth', changeFrequency: 'monthly', priority: 0.8 },
+  { route: '/about/freelance-ai-consultant-perth', changeFrequency: 'monthly', priority: 0.8 },
+  { route: '/contact', changeFrequency: 'monthly', priority: 0.5 },
+  { route: '/book', changeFrequency: 'monthly', priority: 0.6 },
+  { route: '/vince-baker', changeFrequency: 'monthly', priority: 0.6 },
+  { route: '/privacy', changeFrequency: 'yearly', priority: 0.3 },
+  { route: '/terms', changeFrequency: 'yearly', priority: 0.3 },
+  { route: '/docs/api', changeFrequency: 'monthly', priority: 0.7 },
+];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://aeobility.com.au";
-  
-  // Stable build-time dates per route tier (updated only when content changes)
-  const coreLastMod = "2026-11-05T00:00:00.000Z";
-  const serviceLastMod = "2026-11-05T00:00:00.000Z";
-  const articleLastMod = "2026-11-05T00:00:00.000Z";
-  const staticLastMod = "2026-11-05T00:00:00.000Z";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://aeobility.com.au';
 
-  return [
-    {
-      url: baseUrl,
-      lastModified: coreLastMod,
-      changeFrequency: "weekly",
-      priority: 1.0,
-    },
-    {
-      url: `${baseUrl}/diagnostic`,
-      lastModified: coreLastMod,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/brand-facts`,
-      lastModified: coreLastMod,
-      changeFrequency: "weekly",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/services`,
-      lastModified: serviceLastMod,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/services/aeo`,
-      lastModified: serviceLastMod,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/services/ai-search-marketing`,
-      lastModified: serviceLastMod,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/services/ai-search-marketing/perth`,
-      lastModified: serviceLastMod,
-      changeFrequency: "weekly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/services/ai-search-marketing/melbourne`,
-      lastModified: serviceLastMod,
-      changeFrequency: "weekly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/services/ai-search-marketing/sydney`,
-      lastModified: serviceLastMod,
-      changeFrequency: "weekly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/services/ai-search-marketing/adelaide`,
-      lastModified: serviceLastMod,
-      changeFrequency: "weekly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/services/ai-search-marketing/brisbane`,
-      lastModified: serviceLastMod,
-      changeFrequency: "weekly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/services/geo-marketing`,
-      lastModified: serviceLastMod,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/services/perth/seo-specialist`,
-      lastModified: serviceLastMod,
-      changeFrequency: "weekly",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/services/ai-search-agency`,
-      lastModified: serviceLastMod,
-      changeFrequency: "weekly",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/ai-seo-tools`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/what-is-aeo`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/services/aeo/definition`,
-      lastModified: serviceLastMod,
-      changeFrequency: "weekly",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/services/aeo/comparison`,
-      lastModified: serviceLastMod,
-      changeFrequency: "weekly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/services/aeo/procedures`,
-      lastModified: serviceLastMod,
-      changeFrequency: "weekly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/services/aeo/constraints`,
-      lastModified: serviceLastMod,
-      changeFrequency: "weekly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/services/aeo/costs-timing`,
-      lastModified: serviceLastMod,
-      changeFrequency: "weekly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/services/aeo/shopify`,
-      lastModified: serviceLastMod,
-      changeFrequency: "weekly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/services/aeo/local-business`,
-      lastModified: serviceLastMod,
-      changeFrequency: "weekly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/solutions`,
-      lastModified: serviceLastMod,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/solutions/aeo-blueprint`,
-      lastModified: serviceLastMod,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/solutions/aeo-sprint`,
-      lastModified: serviceLastMod,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/semantic-seo`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/what-is-seo-optimisation`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/geo`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/aeo`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/articles`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/guides`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/guides/aeo`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/tutorials`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/tutorials/how-to-audit-and-build-entity-density-for-aeo`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/articles/optimising-for-different-ai-search-engines`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/articles/competitor-overlap-semantic-dominance-framework`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/articles/positional-bias-in-retrieval`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/articles/entity-authority-building`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/articles/aeo-vs-seo`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/articles/retrieval-augmented-generation`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/articles/structured-data-query-fan-out`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/articles/telemetry-diagnostic-architecture`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/articles/how-to-fix-ai-brand-hallucinations-and-evidence-gaps`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/articles/machine-legibility-data-provenance`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/articles/seo-vs-geo-red-flags`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/articles/google-ai-search`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/case-studies`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/case-studies/baby-bento`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/knowledge-hub/case-studies/aeo-geo-blueprint-90-days`,
-      lastModified: articleLastMod,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/about`,
-      lastModified: staticLastMod,
-      changeFrequency: "monthly",
-      priority: 0.6,
-    },
-    {
-      url: `${baseUrl}/about/freelance-digital-specialist-perth`,
-      lastModified: staticLastMod,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/about/freelance-seo-consultant-perth`,
-      lastModified: staticLastMod,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/about/freelance-google-ads-consultant-perth`,
-      lastModified: staticLastMod,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/about/freelance-ai-consultant-perth`,
-      lastModified: staticLastMod,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/contact`,
-      lastModified: staticLastMod,
-      changeFrequency: "monthly",
-      priority: 0.5,
-    },
-    {
-      url: `${baseUrl}/book`,
-      lastModified: staticLastMod,
-      changeFrequency: "monthly",
-      priority: 0.6,
-    },
-    {
-      url: `${baseUrl}/vince-baker`,
-      lastModified: staticLastMod,
-      changeFrequency: "monthly",
-      priority: 0.6,
-    },
-    {
-      url: `${baseUrl}/privacy`,
-      lastModified: staticLastMod,
-      changeFrequency: "yearly",
-      priority: 0.3,
-    },
-    {
-      url: `${baseUrl}/terms`,
-      lastModified: staticLastMod,
-      changeFrequency: "yearly",
-      priority: 0.3,
-    },
-    {
-      url: `${baseUrl}/docs/api`,
-      lastModified: staticLastMod,
-      changeFrequency: "monthly",
-      priority: 0.7,
-    },
-  ];
+  return ROUTES.map(({ route, changeFrequency, priority, extraFiles }) => ({
+    url: `${baseUrl}${route}`,
+    lastModified: getRouteLastModified(route, extraFiles),
+    changeFrequency,
+    priority,
+  }));
 }
