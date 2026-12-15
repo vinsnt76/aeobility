@@ -4,9 +4,18 @@ const nextConfig: NextConfig = {
   // Generate browser source maps in production builds for Lighthouse and DevTools debugging
   productionBrowserSourceMaps: true,
   compress: true,
-  // 1. Inject Global CORS Headers for all external AI Agents
+  // 1. Inject Global Security & CORS Headers for all browsers and external AI Agents
   async headers() {
     return [
+      {
+        source: "/:path*",
+        headers: [
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=(), interest-cohort=()" },
+        ],
+      },
       {
         source: "/api/:path*",
         headers: [

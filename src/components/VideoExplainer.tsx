@@ -53,6 +53,10 @@ export default function VideoExplainer({
               <img
                 src="/images/brand/aeobility-ai-search-optimisation-video.webp"
                 alt="AEObility AI Search Optimisation video overview showing how Australian businesses structure data for Google, Maps, ChatGPT, and Gemini."
+                width={1200}
+                height={675}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
               <figcaption className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col justify-between p-6 sm:p-8 pointer-events-none">
