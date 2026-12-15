@@ -531,4 +531,61 @@ body {
   }
 }
 
+/* Semantic low-overhead homepage architecture brief */
+.aeo-brief {
+  background: #08090c;
+  border-top: 1px solid #1e293b;
+  padding: 4.5rem 1.5rem;
+  color: #cbd5e1;
+}
+
+.aeo-brief-inner {
+  max-width: 72rem;
+  margin: 0 auto;
+}
+
+.aeo-brief h2 {
+  color: #ffffff;
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: 1rem;
+}
+
+.aeo-brief > div > p {
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 72ch;
+  margin-bottom: 2rem;
+}
+
+.aeo-brief-dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.aeo-brief-dl > div {
+  background: #111622;
+  border: 1px solid #1e293b;
+  border-radius: 1rem;
+  padding: 1.25rem 1.5rem;
+}
+
+.aeo-brief-dl dt {
+  color: #00e5ff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.aeo-brief-dl dd {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: #cbd5e1;
+}
+
+
 

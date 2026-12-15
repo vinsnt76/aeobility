@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, Compass, Milestone, Layers, ShieldCheck, Rocket } from 'lucide-react';
+import { ArrowRight, Compass, Milestone, Layers } from 'lucide-react';
 import Link from 'next/link';
 
 function CheckBadge() {
@@ -36,22 +36,17 @@ export default function BlueprintSection() {
   ];
 
   return (
-    <section id="blueprint" aria-labelledby="roadmap-title" className="py-20 md:py-24 relative overflow-hidden bg-[#08090C] text-white border-t border-[#1E293B]">
-      {/* Background gradients */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[900px] h-[400px] rounded-full bg-gradient-to-r from-aeo-purple/20 to-aeo-cyan/20 glow-blur opacity-30 pointer-events-none" />
-
-      <div className="max-w-6xl mx-auto px-6 relative z-10 space-y-12">
+    <section id="blueprint" aria-labelledby="roadmap-title" className="py-20 md:py-24 bg-[#08090C] text-white border-t border-[#1E293B]">
+      <div className="max-w-6xl mx-auto px-6 space-y-12">
         {/* Section Header */}
         <header className="space-y-4 max-w-3xl">
           <div className="flex flex-wrap items-center gap-2">
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#111622] border border-[#1E293B] font-mono text-xs uppercase tracking-wider text-[#00E5FF] font-medium">
-              <Rocket className="w-3.5 h-3.5 text-[#00E5FF]" />
-              <span>90-Day Sprint Architecture</span>
-            </div>
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#111622] border border-[#1E293B] font-mono text-xs uppercase tracking-wider text-slate-300 font-bold">
-              <ShieldCheck className="w-3.5 h-3.5 text-[#00E5FF]" />
-              <span>Post-Diagnostic Execution</span>
-            </div>
+            <span className="px-3 py-1 rounded-full bg-[#111622] border border-[#1E293B] font-mono text-xs uppercase tracking-wider text-[#00E5FF] font-medium">
+              90-Day Sprint Architecture
+            </span>
+            <span className="px-3 py-1 rounded-full bg-[#111622] border border-[#1E293B] font-mono text-xs uppercase tracking-wider text-slate-300 font-bold">
+              Post-Diagnostic Execution
+            </span>
           </div>
 
           <h2 id="roadmap-title" className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white leading-tight">

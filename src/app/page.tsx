@@ -327,6 +327,54 @@ export default function Home() {
         <USPGrid />
         <HowItWorks />
         <BlueprintSection />
+        <section id="aeo-architecture" aria-labelledby="aeo-architecture-heading" className="aeo-brief">
+          <div className="aeo-brief-inner">
+            <h2 id="aeo-architecture-heading">
+              How AEObility Structures Australian Businesses for AI Search Retrieval
+            </h2>
+            <p>
+              AEObility (ABN 61 029 803 255) is an independent Answer Engine Optimisation (AEO) and Generative Engine Optimisation (GEO) consultancy based in Perth, Western Australia. We engineer machine-readable websites and verified business knowledge layers so ChatGPT Search, Perplexity, Gemini, Claude, and Google AI Overviews retrieve accurate facts, resolve your canonical brand entity, and recommend your services across Perth, Western Australia, and national markets without hallucination or retainer lock-in.
+            </p>
+            <dl className="aeo-brief-dl">
+              <div>
+                <dt>1. Canonical Entity Grounding</dt>
+                <dd>
+                  We bind your trading name, Australian Business Number (ABN), physical service coordinates, leadership credentials, and official sameAs profiles into a single unambiguous identity. This prevents AI assistants from confusing your business with similarly named interstate or overseas entities.
+                </dd>
+              </div>
+              <div>
+                <dt>2. Connected JSON-LD Knowledge Graphs</dt>
+                <dd>
+                  Rather than injecting isolated plugin snippets, we deploy fully linked Schema.org graphs using absolute canonical @id URIs across LocalBusiness, ProfessionalService, Service, Offer, Person, and FAQPage nodes. Every commercial offering connects directly to its provider, service area, and verifiable proof.
+                </dd>
+              </div>
+              <div>
+                <dt>3. Atomic Passage Architecture</dt>
+                <dd>
+                  Retrieval-Augmented Generation (RAG) pipelines extract compact 90 to 120 token passages directly beneath exact-match headings. We refactor priority service pages and technical guides into self-contained, declarative answer blocks that answer commercial buyer queries cleanly on first retrieval.
+                </dd>
+              </div>
+              <div>
+                <dt>4. Local Perth &amp; National Signal Reconciliation</dt>
+                <dd>
+                  AI answer engines cross-check your website against Google Business Profile, Apple Business Connect, Bing Places, and Australian business directories. We eliminate conflicting addresses, outdated service descriptions, and missing suburb coverage across Perth, Joondalup, Fremantle, Mandurah, Subiaco, and Australia-wide corridors.
+                </dd>
+              </div>
+              <div>
+                <dt>5. Agent-Native Discovery &amp; Protocol Readiness</dt>
+                <dd>
+                  Beyond HTML markup, we configure modern machine-discovery standards including llms.txt, Markdown content negotiation, DNSSEC-validated DNS-AID records, and canonical Brand Facts directories. AEObility maintains a verified 100/100 Level 5 Agent-Native benchmark score as live proof of our engineering standard.
+                </dd>
+              </div>
+              <div>
+                <dt>6. Transparent Fixed-Scope Sprint Delivery</dt>
+                <dd>
+                  Every engagement follows a deterministic fixed scope with 100% client IP ownership and zero open-ended monthly retainers. Clients begin with a $995 AUD Strategic Blueprint delivered on a 5-business-day SLA, with 100% of the audit fee credited toward AEO Foundation implementation within 60 days.
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </section>
         <HomepageFaqSection />
         <HomepageContactForm />
       </main>

@@ -1,6 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
-import { ArrowRight, Sparkles, Rocket, Compass, Clock, Boxes, ShieldCheck } from 'lucide-react';
+import { ArrowRight, ShieldCheck } from 'lucide-react';
 import { PackageSelectLink } from '@/components/sections/PackageSelectLink';
 import { PRICING_TIERS, TECHNICAL_SPRINT_CATALOG, formatAudCurrency } from '@/lib/pricing';
 
@@ -30,17 +30,13 @@ export function CoreEngagementsGrid() {
   const tier3 = PRICING_TIERS.find((t) => t.id === 'macro-sprints') || PRICING_TIERS[2];
 
   return (
-    <section aria-labelledby="packages-title" className="w-full bg-[#08090C] py-16 md:py-20 border-t border-[#1E293B] relative overflow-hidden">
-      {/* Subtle Background Glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] rounded-full bg-radial from-aeo-cyan/10 via-aeo-purple/5 to-transparent glow-blur pointer-events-none" />
-
-      <div className="max-w-7xl mx-auto px-6 relative z-10">
+    <section aria-labelledby="packages-title" className="w-full bg-[#08090C] py-16 md:py-20 border-t border-[#1E293B]">
+      <div className="max-w-7xl mx-auto px-6">
         {/* Section Header */}
         <header className="text-left mb-12 space-y-3">
-          <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#111622] border border-[#1E293B] font-mono text-xs uppercase tracking-wider text-[#00E5FF] font-medium">
-            <Sparkles className="w-3.5 h-3.5 text-[#00E5FF] animate-pulse" />
-            <span>Zero Retainer Lock-In</span>
-          </div>
+          <p className="inline-block px-3.5 py-1 rounded-full bg-[#111622] border border-[#1E293B] font-mono text-xs uppercase tracking-wider text-[#00E5FF] font-medium">
+            Zero Retainer Lock-In
+          </p>
           <h2 id="packages-title" className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white leading-tight">
             Fixed-Scope Sprints.
           </h2>
@@ -62,13 +58,11 @@ export function CoreEngagementsGrid() {
                 {/* Card Header: Eyebrow + 5-DAY SLA Badge, Title & Pricing Block */}
                 <header className="space-y-4">
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#00E5FF]/10 border border-[#00E5FF]/30 text-[11px] font-mono font-bold text-[#00E5FF] uppercase tracking-wider">
-                      <Compass className="w-3.5 h-3.5" />
-                      <span>DIAGNOSTIC &amp; PLANNING</span>
-                    </div>
-                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#08090C] border border-[#00E5FF]/40 text-[11px] font-mono font-bold text-[#00E5FF] uppercase tracking-wider">
-                      <Clock className="w-3 h-3 text-[#00E5FF]" />
-                      <span>5-DAY SLA</span>
+                    <span className="px-3 py-1 rounded-full bg-[#00E5FF]/10 border border-[#00E5FF]/30 text-[11px] font-mono font-bold text-[#00E5FF] uppercase tracking-wider">
+                      DIAGNOSTIC &amp; PLANNING
+                    </span>
+                    <span className="px-3 py-1 rounded-full bg-[#08090C] border border-[#00E5FF]/40 text-[11px] font-mono font-bold text-[#00E5FF] uppercase tracking-wider">
+                      5-DAY SLA
                     </span>
                   </div>
 
@@ -155,10 +149,9 @@ export function CoreEngagementsGrid() {
             <article className="bg-[#0D1117] border border-[#1E293B] rounded-2xl p-6 transition-all duration-300 space-y-4">
               <header className="space-y-2.5">
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-slate-800/80 border border-slate-700 text-[11px] font-mono font-semibold text-slate-300 uppercase tracking-wider">
-                    <Boxes className="w-3 h-3 text-slate-300" />
-                    <span>Core Implementation</span>
-                  </div>
+                  <span className="px-2.5 py-0.5 rounded-full bg-slate-800/80 border border-slate-700 text-[11px] font-mono font-semibold text-slate-300 uppercase tracking-wider">
+                    Core Implementation
+                  </span>
                   <span className="font-mono text-xs text-slate-400 uppercase tracking-wider">
                     90-DAY EXECUTION
                   </span>
@@ -215,10 +208,9 @@ export function CoreEngagementsGrid() {
             <article className="bg-[#0D1117] border border-[#1E293B] rounded-2xl p-6 transition-all duration-300 space-y-4">
               <header className="space-y-2.5">
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-slate-800/80 border border-slate-700 text-[11px] font-mono font-semibold text-slate-300 uppercase tracking-wider">
-                    <Rocket className="w-3 h-3 text-slate-300" />
-                    <span>Modular Execution</span>
-                  </div>
+                  <span className="px-2.5 py-0.5 rounded-full bg-slate-800/80 border border-slate-700 text-[11px] font-mono font-semibold text-slate-300 uppercase tracking-wider">
+                    Modular Execution
+                  </span>
                   <span className="bg-[#F59E0B]/10 text-[#F59E0B] border border-[#F59E0B]/30 text-xs font-semibold px-2.5 py-0.5 rounded-full font-mono uppercase tracking-wider">
                     10-DAY CYCLES
                   </span>
