@@ -34,8 +34,14 @@ export default function Breadcrumbs() {
     return overrideMap[part] || part.toLowerCase();
   };
 
-  const breadcrumbs = pathParts.map((part, index) => {
-    const href = '/' + pathParts.slice(0, index + 1).join('/');
+  const hrefOverrideMap: Record<string, string> = {
+    '/services/perth': '/services/ai-search-marketing/perth',
+    '/docs': '/docs/api',
+  };
+
+  const rawBreadcrumbs = pathParts.map((part, index) => {
+    const rawHref = '/' + pathParts.slice(0, index + 1).join('/');
+    const href = hrefOverrideMap[rawHref] || rawHref;
     const isLast = index === pathParts.length - 1;
     return {
       label: formatLabel(part),
@@ -43,6 +49,11 @@ export default function Breadcrumbs() {
       isLast
     };
   });
+
+  // Drop intermediate virtual segments that resolve to the same canonical URL as the current page
+  const breadcrumbs = rawBreadcrumbs.filter(
+    (crumb, index) => crumb.isLast || crumb.href !== rawBreadcrumbs[rawBreadcrumbs.length - 1]?.href || index === rawBreadcrumbs.length - 1
+  );
 
   // Generate BreadcrumbList JSON-LD Schema
   const schemaListItems = [
