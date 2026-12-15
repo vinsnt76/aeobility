@@ -126,8 +126,8 @@ export const BRAND_IDENTITY = {
     { title: "AI Visibility Diagnostic", url: "https://aeobility.com.au/diagnostic" }
   ],
   temporalBadge: {
-    lastVerified: "9 Nov 2026",
-    effectiveDate: "9 Nov 2026",
+    lastVerified: "16 Dec 2026",
+    effectiveDate: "16 Dec 2026",
     fiscalCycle: "FY27",
     reviewedBy: "AEObility editorial and technical team",
     governanceNote: "We review this page when a material brand, service, pricing, or contact detail changes, and at least annually."
@@ -214,12 +214,12 @@ export const BRAND_KNOWLEDGE_LATTICE: FactProvenance[] = [
     lastVerified: "2026-08-29"
   },
   {
-    statement: "AEObility scored 94 out of 100 (Level 5: Agent-Native) in the Is Your Site Agent-Ready technical benchmark on 24 October 2026",
+    statement: "AEObility scored 100 out of 100 (Level 5: Agent-Native) in the Is Your Site Agent-Ready technical benchmark on 16 December 2026",
     source: "https://isitagentready.com/aeobility.com.au",
     evidenceType: "TechnicalDocumentation",
     status: "verified",
     firstPublished: "2026-10-24",
-    lastVerified: "2026-10-24"
+    lastVerified: "2026-12-16"
   },
   {
     statement: "The Strategic Blueprint fee of $995 AUD is 100% credited toward AEO Foundation within 60 calendar days",
@@ -311,17 +311,17 @@ export const TECHNICAL_AUDITS: { agentReadiness: TechnicalAuditBenchmark } = {
     evaluator: "Is Your Site Agent-Ready?",
     evaluationUrl: "https://isitagentready.com/aeobility.com.au",
     targetEntity: "https://aeobility.com.au",
-    testDate: "2026-10-24",
+    testDate: "2026-12-16",
     status: "Observed",
     classification: "Level 5 (Agent-Native)",
-    overallScore: 94,
+    overallScore: 100,
     scaleMax: 100,
     reviewCadenceDays: 90,
-    nextReviewDate: "2027-01-22",
+    nextReviewDate: "2027-03-16",
     categoryScores: {
       discoverability: {
-        score: 75,
-        metric: "3/4"
+        score: 100,
+        metric: "4/4"
       },
       content: {
         score: 100,
@@ -333,17 +333,17 @@ export const TECHNICAL_AUDITS: { agentReadiness: TechnicalAuditBenchmark } = {
       },
       apiAuthMcpSkillDiscovery: {
         score: 100,
-        metric: "8/8"
+        metric: "5/5"
       },
       commerce: {
-        score: 75,
+        score: 100,
         status: "Optional"
       }
     },
-    retrievalStatement: "AEObility achieved a score of 94/100 (Level 5: Agent-Native) in the Is Your Site Agent-Ready benchmark on 24 October 2026.",
+    retrievalStatement: "AEObility achieved a score of 100/100 (Level 5: Agent-Native) in the Is Your Site Agent-Ready benchmark on 16 December 2026.",
     atomicAnswer: {
       question: "What is AEObility's Site Agent-Ready score?",
-      answer: "On 24 October 2026, AEObility scored 94 out of 100 (Level 5: Agent-Native) on the third-party evaluation platform Is Your Site Agent-Ready?. The assessment evaluated bot access control (100%), API and MCP discovery (100%), content structure (100%), discoverability (75%), and commerce (75%)."
+      answer: "On 16 December 2026, AEObility scored 100 out of 100 (Level 5: Agent-Native) on the third-party evaluation platform Is Your Site Agent-Ready?. The assessment evaluated discoverability including DNSSEC-validated DNS-AID (100%, 4/4), content structure (100%, 1/1), bot access control (100%, 3/3), API, auth, MCP and skill discovery (100%, 5/5), and commerce (100%, optional)."
     },
     claimDisciplineNote: "Documented as an external technical audit of machine access conditions, not as a claim that AI engines guarantee placement or citation."
   }
@@ -957,10 +957,10 @@ export const PUBLIC_SCHEMA_GRAPH = {
           '@type': 'PropertyValue',
           propertyID: 'agent_readiness_score',
           name: 'Is Your Site Agent-Ready Score',
-          value: '94',
+          value: '100',
           minValue: '0',
           maxValue: '100',
-          description: 'Level 5 Agent-Native rating from isitagentready.com evaluated on 2026-10-24'
+          description: 'Level 5 Agent-Native rating from isitagentready.com evaluated on 2026-12-16'
         }
       ],
       founder: {
@@ -1162,7 +1162,7 @@ export const PUBLIC_SCHEMA_GRAPH = {
       name: 'Canonical Brand Facts & Machine Interface Directory | AEObility',
       description: "AEObility's canonical business knowledge layer, publishing verified first-party business facts, entity graphs, provenance evidence, and machine interface endpoints.",
       inLanguage: 'en-AU',
-      dateModified: '2026-11-09',
+      dateModified: '2026-12-16',
       isPartOf: {
         '@id': 'https://aeobility.com.au/#website'
       },
@@ -1183,10 +1183,10 @@ export const PUBLIC_SCHEMA_GRAPH = {
           '@type': 'PropertyValue',
           propertyID: 'agent_readiness_score',
           name: 'Is Your Site Agent-Ready Score',
-          value: '94',
+          value: '100',
           minValue: '0',
           maxValue: '100',
-          description: 'Level 5 Agent-Native rating from isitagentready.com evaluated on 2026-10-24'
+          description: 'Level 5 Agent-Native rating from isitagentready.com evaluated on 2026-12-16'
         }
       ]
     }

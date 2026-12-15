@@ -40,6 +40,15 @@
 
 ---
 
+## Agent Readiness Benchmark (Third-Party Technical Audit)
+- **Evaluator**: Is Your Site Agent-Ready? ([https://isitagentready.com/aeobility.com.au](https://isitagentready.com/aeobility.com.au))
+- **Evaluation Date**: 16 December 2026 (next 90-day review: 16 March 2027)
+- **Overall Score**: 100/100 (Level 5: Agent-Native)
+- **Category Breakdown**: Discoverability 100% (4/4, including DNSSEC-validated DNS-AID), Content Structure 100% (1/1), Bot Access Control 100% (3/3), API/Auth/MCP & Skill Discovery 100% (5/5), Commerce 100% (Optional)
+- **Scope Boundary**: Documented as an external technical audit of machine access conditions, not as a claim that AI engines guarantee placement or citation.
+
+---
+
 ## Third-Party Visibility Measurements & Directory Mentions (subjectOf)
 
 Canonical ledger: [https://aeobility.com.au/brand-facts#third-party-mentions](https://aeobility.com.au/brand-facts#third-party-mentions)

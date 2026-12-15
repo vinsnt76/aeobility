@@ -103,9 +103,9 @@ export default function Hero() {
                       LIVE AI VISIBILITY CHECK
                     </span>
                   </div>
-                  <h3 className="text-xl sm:text-2xl font-bold text-white tracking-tight leading-snug">
+                  <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight leading-snug">
                     See how AI models read your business
-                  </h3>
+                  </h2>
                 </div>
 
                 <form onSubmit={handleHeroScanSubmit} className="space-y-4">

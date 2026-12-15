@@ -124,7 +124,7 @@ export default function Footer() {
 
         {/* Quick Links Column */}
         <nav aria-label="Services &amp; Blueprint navigation" className="md:col-span-2 space-y-4">
-          <h4 className="text-xs font-bold uppercase tracking-wider text-white">Services &amp; Blueprint</h4>
+          <h2 className="text-xs font-bold uppercase tracking-wider text-white">Services &amp; Blueprint</h2>
           <ul className="space-y-2 text-xs font-medium">
             <li>
               <Link href="/services/aeo" className="hover:text-white transition-colors">
@@ -171,7 +171,7 @@ export default function Footer() {
 
         {/* Helpful Info Column */}
         <nav aria-label="Helpful info navigation" className="md:col-span-2 space-y-4">
-          <h4 className="text-xs font-bold uppercase tracking-wider text-white">Helpful Info</h4>
+          <h2 className="text-xs font-bold uppercase tracking-wider text-white">Helpful Info</h2>
           <ul className="space-y-2 text-xs font-medium">
             <li>
               <Link href="/knowledge-hub/articles" className="hover:text-white transition-colors">
@@ -223,7 +223,7 @@ export default function Footer() {
 
         {/* Newsletter Signup Column */}
         <aside aria-label="Newsletter Subscription" className="md:col-span-4 space-y-4">
-          <h4 className="text-xs font-bold uppercase tracking-wider text-white">Stay Ahead</h4>
+          <h2 className="text-xs font-bold uppercase tracking-wider text-white">Stay Ahead</h2>
           <p className="text-xs text-white/40 leading-relaxed font-light font-serif">
             Subscribe to receive actionable AEO insights, entity mapping updates, and visibility recommendations.
           </p>
