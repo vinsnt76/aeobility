@@ -1,0 +1,17 @@
+Engine,Turn 1 Recs,Raw Turn 2 Count,"Unrecommended ""Phantoms""",Valid Exact-Name Survivors,Exact Retention %,Normalized Canonical Survivors,Normalized Retention %,Normalized Attrition %
+ChatGPT,210,54,0,54,25.7%,58,27.6%,72.4%
+Gemini,178,42,0,42,23.6%,47,26.4%,73.6%
+Perplexity,320,28,0,28,8.8%,29,9.1%,90.9%
+Copilot,200,111,24,111,55.5%,114,57.0%,43.0%
+Total / Weighted,908,235,24,235,25.9%,248,27.3%,72.7%
+,,,,,,,,
+,,,,,,,,
+Key Attrition Summary,Rate,,,,,,,
+Prior Reported Attrition (Executive Summary),44.5%,,,,,,,
+True Normalized Attrition (Turn 1 ∩ Turn 2),72.7%,,,,,,,
+True Exact-Name Attrition,74.1%,,,,,,,
+,,,,,,,,
+Methodological Corrections for Publication,Definition & Governance Rule,,,,,,,
+Reconciliation Statement (Retrieval Persistence),"Defines Retrieval Persistence using normalized set-intersection matching (Turn 1 ∩ Turn 2), discarding 24 unrecommended phantom survivor entries to establish the true 72.7% normalized attrition rate (27.3% persistence; 248/908 entities).",,,,,,,
+Exact-Name vs. Normalized Matching,"Exact-name matching yields 25.9% retention (235/908; 74.1% attrition) due to naming variations (e.g., StudioHawk vs. StudioHawk Sydney). Canonical alias mapping recovers +13 valid matches (+1.4 pp).",,,,,,,
+Sponsor Retrieval Distinction (AEObility),"Across the 11 prompt chains featuring AEObility, instances where engines correctly identified AEObility as a Perth-based entity during non-WA searches (e.g., Adelaide AIB-SEO-021, Melbourne AIB-SEO-007) are classified as National Entity Recognition, distinct from Geographic Relevance Failures.",,,,,,,

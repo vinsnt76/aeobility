@@ -146,6 +146,11 @@ Canonical ledger: `https://aeobility.com.au/brand-facts#third-party-mentions`
 - **H1**: Why Query Fan-Out Bypasses Your Pillar Pages (And How to Fix the Retrieval Architecture)
 - **Summary**: Comprehensive 8-step field-journal guide explaining Google AI Search, AI Overviews, and AI Mode retrieval mechanics. Details how background query fan-out decomposes complex prompts into secondary subtopics, causing positional bias and context dilution on traditional 4,000-word guides. Features real-world Australian trade case study on buffalo grass bindii removal, a 4-step implementation playbook, Pew Research Center organic click benchmarks, and an explicit limits framework.
 
+### Original Research Node: `/research/digital-pr-vs-passage-retrieval-australia`
+- **Title**: The Provenance Gap: AI Agency Benchmark 2026 | AEObility
+- **H1**: The Provenance Gap: Testing AI Recommendations Across Australia's Digital Agency Market
+- **Summary**: 120-run, four-engine Cohort 3 benchmark (ChatGPT, Gemini, Perplexity, Copilot) evaluating geographic relevance, multi-turn retrieval persistence, and first-party entity verification across Australian agency discovery. Headline metrics: 10.0% overall pass rate (12/120), 72.7% normalised Turn 2 attrition (248/908 surviving entities), 93.3% chain-level geographic leakage (28/30 chains), and 62.1% unverified training priors at Turn 3 (90/145 entities). Open dataset published under CC BY 4.0.
+
 ### Node: `/knowledge-hub/articles/seo-vs-geo-red-flags`
 - **Title**: 5 Critical Signals Your Business Needs GEO (Not Just Traditional SEO)
 - **Summary**: Technical analysis of five operational indicators showing when a business requires Generative Engine Optimisation (GEO) instead of legacy keyword SEO.

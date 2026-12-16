@@ -33,6 +33,18 @@ export default function ArticlesHubPage() {
 
   const articles = [
     {
+      title: "The Provenance Gap: Testing AI Recommendations Across Australia's Digital Agency Market",
+      category: "Original Research / Cohort 3 Benchmark (2026)",
+      description: "A 120-run, four-engine study of geographic relevance, 72.7% normalised retrieval attrition, and first-party entity verification across ChatGPT, Gemini, Perplexity, and Copilot.",
+      href: "/research/digital-pr-vs-passage-retrieval-australia",
+      image: "/images/knowledge-hub/machine-legibility-data-provenance_AEObility.webp",
+      alt: "The Provenance Gap: 120-run Australian AI agency retrieval benchmark measuring geographic relevance, multi-turn persistence, and first-party entity verification by AEObility.",
+      metrics: [
+        { label: "Type", value: "Benchmark Paper" },
+        { label: "Sample", value: "120 Runs" }
+      ]
+    },
+    {
       title: "Google AI Search: Grounded Synthesis Guide",
       category: "AEO Strategy & Retrieval Architecture",
       description: "Understand how Google AI Search operates: query fan-out, RAG grounding, and multi-turn AI Mode. Practical guide for maintaining search visibility.",

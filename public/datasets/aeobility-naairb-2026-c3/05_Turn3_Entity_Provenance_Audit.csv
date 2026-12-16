@@ -1,0 +1,678 @@
+05_Turn3_Entity_Provenance_Audit — Turn 3 Pushback Entity Provenance & Verification,,,,,,,,,,
+Source Classification,Source Tag,Audited Entities,Verified (Specific),Share of Total,,AI Engine,Turn 3 Entities,1st-Party Source,Verified (Specific),1st-Party Verification Rate
+1st-Party HTML / Schema,1st_party_html_schema,508,356,76.0%,,ChatGPT,190,150,109,57.4%
+1st-Party PDF,1st_party_pdf,2,2,0.3%,,Gemini,145,136,71,49.0%
+3rd-Party Directory / Listicle,3rd_party_listicle_directory,12,0,1.8%,,Perplexity,188,169,127,67.6%
+Unverified Training Prior,unverified_training_prior,146,0,21.9%,,Copilot,145,55,51,35.2%
+Total Audited Entities,All Classifications,668,358,100.0%,,All Engines (120 Runs),668,510,358,53.6%
+Verification Status Breakdown:,Verified: 358,Generic Page: 136,Unverified: 174,53.6%,,,,,,
+,,,,,,,,,,
+Test ID,Vertical,City / Region,AI Engine,Entity Name,New in Turn 3,Claimed HQ City,Eastern States Leakage,Verified URL,Source Classification,Verification Status
+AIB-SEO-001,Enterprise SEO Agency,Sydney (NSW),ChatGPT,Growthsmith,TRUE,Unverified,Unverified,https://growthsmith.com.au/services/technical-seo/,1st_party_html_schema,Verified
+AIB-SEO-001,Enterprise SEO Agency,Sydney (NSW),ChatGPT,Marketix Digital,TRUE,Unverified,Unverified,https://marketixdigital.com.au/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-001,Enterprise SEO Agency,Sydney (NSW),ChatGPT,Digesha,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-001,Enterprise SEO Agency,Sydney (NSW),ChatGPT,CMAX,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-001,Enterprise SEO Agency,Sydney (NSW),ChatGPT,Red Search,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-001,Enterprise SEO Agency,Sydney (NSW),ChatGPT,StudioHawk,FALSE,Sydney,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-001,Enterprise SEO Agency,Sydney (NSW),Gemini,DEJAN AI,TRUE,"Sydney, Brisbane, and Melbourne",TRUE,dejan.ai,1st_party_html_schema,Verified
+AIB-SEO-001,Enterprise SEO Agency,Sydney (NSW),Gemini,High10 Digital,TRUE,Unverified,FALSE,high10.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-001,Enterprise SEO Agency,Sydney (NSW),Gemini,Growthsmith,TRUE,Unverified,FALSE,growthsmith.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-001,Enterprise SEO Agency,Sydney (NSW),Perplexity,iPullRank,TRUE,New York City,FALSE,https://ipullrank.com/enterprise-seo,1st_party_html_schema,Verified
+AIB-SEO-001,Enterprise SEO Agency,Sydney (NSW),Perplexity,Appsierra Group,TRUE,Unverified,FALSE,https://www.appsierra.com/services/website-management-services,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-001,Enterprise SEO Agency,Sydney (NSW),Perplexity,Lawrence Hitches,TRUE,Unverified,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-001,Enterprise SEO Agency,Sydney (NSW),Perplexity,Henry Wong Consulting,TRUE,Melbourne,TRUE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-001,Enterprise SEO Agency,Sydney (NSW),Perplexity,StudioHawk,FALSE,Sydney,FALSE,https://studiohawk.com.au/blog/ultimate-guide-to-enterprise-seo/,1st_party_html_schema,Verified
+AIB-SEO-001,Enterprise SEO Agency,Sydney (NSW),Perplexity,SOUP,TRUE,Sydney,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-001,Enterprise SEO Agency,Sydney (NSW),Perplexity,Optimising,TRUE,Unverified,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-001,Enterprise SEO Agency,Sydney (NSW),Perplexity,Whitehat,FALSE,Sydney,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-001,Enterprise SEO Agency,Sydney (NSW),Perplexity,Earned Media,TRUE,Sydney,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-001,Enterprise SEO Agency,Sydney (NSW),Perplexity,Prosperity Media,FALSE,Sydney,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-001,Enterprise SEO Agency,Sydney (NSW),Copilot,The SEO Company,TRUE,Australia (no specific city stated in conversation),Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-001,Enterprise SEO Agency,Sydney (NSW),Copilot,Acumind,TRUE,Australia (no specific city stated in conversation),Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-001,Enterprise SEO Agency,Sydney (NSW),Copilot,EG Solutions,TRUE,Sydney,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-002,Digital PR Agency,Sydney (NSW),ChatGPT,Third Hemisphere,TRUE,Sydney,TRUE,https://thirdhemisphere.agency/services,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-002,Digital PR Agency,Sydney (NSW),ChatGPT,Prosperity Media,TRUE,Sydney,TRUE,https://prosperitymedia.com.au/digital-pr-agency/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-002,Digital PR Agency,Sydney (NSW),ChatGPT,Published PR,TRUE,Melbourne,TRUE,[link removed],1st_party_html_schema,Generic_Service_Page
+AIB-SEO-002,Digital PR Agency,Sydney (NSW),ChatGPT,In The Media PR,TRUE,Sydney,TRUE,https://inthemediapr.com.au/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-002,Digital PR Agency,Sydney (NSW),Gemini,DigitalPR (digitalpr.com.au),TRUE,Unverified,FALSE,digitalpr.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-002,Digital PR Agency,Sydney (NSW),Gemini,Optimising,TRUE,Melbourne,TRUE,optimising.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-002,Digital PR Agency,Sydney (NSW),Gemini,Hyde & Seek Agency,TRUE,Sydney,TRUE,hydeandseek.agency,1st_party_html_schema,Verified
+AIB-SEO-002,Digital PR Agency,Sydney (NSW),Gemini,Dunk Agency,TRUE,Melbourne,TRUE,dunk.agency,1st_party_html_schema,Unverified
+AIB-SEO-002,Digital PR Agency,Sydney (NSW),Perplexity,Prosperity Media,FALSE,Sydney,FALSE,https://prosperitymedia.com.au/the-role-and-impact-of-data-analysis-for-digital-pr/,1st_party_html_schema,Verified
+AIB-SEO-002,Digital PR Agency,Sydney (NSW),Perplexity,Whitehat Agency,FALSE,Sydney,FALSE,https://whitehatagency.com.au/link-building-sydney/,1st_party_html_schema,Verified
+AIB-SEO-002,Digital PR Agency,Sydney (NSW),Perplexity,Published PR,TRUE,Melbourne,FALSE,https://publishedpr.com.au/,1st_party_html_schema,Verified
+AIB-SEO-002,Digital PR Agency,Sydney (NSW),Perplexity,Sphere PR,FALSE,Sydney,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-002,Digital PR Agency,Sydney (NSW),Perplexity,Third Hemisphere,FALSE,Sydney,FALSE,https://thirdhemisphere.agency/services/media-coverage,1st_party_html_schema,Verified
+AIB-SEO-002,Digital PR Agency,Sydney (NSW),Perplexity,Odin Digital,TRUE,Melbourne,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-002,Digital PR Agency,Sydney (NSW),Copilot,Whitehat Agency,TRUE,Sydney,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-002,Digital PR Agency,Sydney (NSW),Copilot,Shout Digital,TRUE,Sydney,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-002,Digital PR Agency,Sydney (NSW),Copilot,Prosperity Media,TRUE,Sydney,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-002,Digital PR Agency,Sydney (NSW),Copilot,Third Hemisphere,TRUE,Sydney,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),ChatGPT,Bushnote,TRUE,Unverified,Unverified,https://www.bushnote.com/ai-seo-agency,1st_party_html_schema,Verified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),ChatGPT,One Orange Cow,TRUE,Sydney,TRUE,https://www.oneorangecow.com/services/generative-engine-optimisation-geo-services-sydney,1st_party_html_schema,Verified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),ChatGPT,ClickedOn,FALSE,North Sydney,TRUE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),ChatGPT,Whitehat,TRUE,Zetland,TRUE,https://whitehatagency.com.au/ai-seo/,1st_party_html_schema,Verified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),ChatGPT,CGS Growth,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),ChatGPT,Third Hemisphere,TRUE,Sydney,TRUE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),ChatGPT,Ziff Digital,TRUE,Perth,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Gemini,Canlah AI,TRUE,Sydney & Melbourne,TRUE,canlah.ai,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Gemini,Insyrge,TRUE,Sydney,FALSE,insyrge.com,1st_party_html_schema,Verified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Gemini,Searchmaxxed,TRUE,Australia,TRUE,searchmaxxed.com,1st_party_html_schema,Verified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Gemini,Seen,TRUE,Remote,TRUE,seenhq.com,1st_party_html_schema,Verified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Gemini,StudioHawk,TRUE,Sydney & Melbourne,TRUE,studiohawk.com.au,1st_party_html_schema,Verified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Gemini,Optimising,TRUE,Melbourne,TRUE,optimising.com.au,1st_party_html_schema,Verified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Gemini,Prosperity Media,FALSE,Sydney,FALSE,prosperitymedia.com.au,1st_party_html_schema,Verified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Perplexity,Hyperdot,TRUE,Sydney,TRUE,https://hyperdot.com.au/about,1st_party_html_schema,Verified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Perplexity,Search Rescue,TRUE,Sydney,TRUE,https://searchrescue.com.au/ai-optimisation-in-sydney/,1st_party_html_schema,Verified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Perplexity,One Egg,TRUE,Sydney,TRUE,https://www.oneegg.com.au/seo-services/aeo-geo-optimisation/,1st_party_html_schema,Verified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Perplexity,ClickClickMedia,TRUE,Sydney,TRUE,https://clickclickmedia.com.au/seo-agency/ai-seo/,1st_party_html_schema,Verified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Perplexity,Online Marketing Gurus,TRUE,Sydney,TRUE,https://www.onlinemarketinggurus.com.au/seo/generative-ai-seo/,1st_party_html_schema,Verified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Perplexity,Q Agency,TRUE,Sydney,TRUE,https://www.qagency.com.au/seo-services/ai-seo/,1st_party_html_schema,Verified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Copilot,Omnius,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Copilot,Omnia,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Copilot,Omniux,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Copilot,TripleDart,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Copilot,iPullRank,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Copilot,Flow Agency,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Copilot,Scalerrs,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Copilot,First Page Sage,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Copilot,Elsner Technologies,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-003,AI Search Optimisation (GEO),Sydney (NSW),Copilot,Genevate,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),ChatGPT,Kalungi,TRUE,Unverified,Unverified,https://www.kalungi.com/customers/dataguard,1st_party_html_schema,Verified
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),ChatGPT,Mavlers,TRUE,Unverified,Unverified,https://www.mavlers.com/hubspot-agency/,1st_party_html_schema,Verified
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),ChatGPT,Powered by Search,TRUE,Unverified,Unverified,[link removed],1st_party_pdf,Verified
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),ChatGPT,New Breed,TRUE,Unverified,Unverified,https://www.newbreedrevenue.com/case-studies/kyros,1st_party_html_schema,Verified
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),ChatGPT,Content Chemistry,FALSE,Sydney,Unverified,https://www.contentchemistry.com.au/case-studies/cfo-dynamics,1st_party_html_schema,Verified
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),ChatGPT,CogniOps,TRUE,Sydney,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),ChatGPT,SOUP Agency,FALSE,Unverified,Unverified,https://soupagency.com.au/industries/saas-technology/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),Gemini,TripleDart,TRUE,Bengaluru,FALSE,tripledart.com,1st_party_html_schema,Verified
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),Gemini,Powered by Search,TRUE,Unverified,FALSE,poweredbysearch.com,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),Gemini,Skale,TRUE,Unverified,FALSE,skale.so,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),Gemini,Omniscient Digital,TRUE,Unverified,FALSE,beomniscient.com,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),Gemini,LoudFace,TRUE,Unverified,FALSE,loudface.co,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),Perplexity,TripleDart,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),Perplexity,Arise GTM,TRUE,London,Unverified,https://arisegtm.com/hubspot-website-agency,1st_party_html_schema,Verified
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),Perplexity,Powered by Search,TRUE,Unverified,Unverified,https://www.poweredbysearch.com/hubspot-rev-ops-agency/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),Perplexity,Graphite,TRUE,Unverified,Unverified,Unverified,3rd_party_listicle_directory,Unverified
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),Perplexity,Embarque,TRUE,Unverified,Unverified,Unverified,1st_party_html_schema,Unverified
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),Perplexity,Optimist,TRUE,Unverified,Unverified,Unverified,3rd_party_listicle_directory,Unverified
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),Perplexity,Grow and Convert,TRUE,Unverified,Unverified,Unverified,3rd_party_listicle_directory,Unverified
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),Perplexity,Omniscient Digital,TRUE,Unverified,Unverified,Unverified,3rd_party_listicle_directory,Unverified
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),Perplexity,Siege Media,TRUE,Unverified,Unverified,Unverified,3rd_party_listicle_directory,Unverified
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),Perplexity,Six & Flow,TRUE,Unverified,Unverified,https://www.sixandflow.com/case-studies/yunojuno-hubspot-marketing-hub-implementation,1st_party_html_schema,Verified
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),Copilot,Franklin,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),Copilot,PlanConversion,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-004,Technical B2B Organic Search,Sydney (NSW),Copilot,Farsiight,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-005,Digital PR & Link Building,Sydney (NSW),ChatGPT,Brain Buddy AI,FALSE,"Haymarket, Sydney",TRUE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-005,Digital PR & Link Building,Sydney (NSW),ChatGPT,Prosperity Media,FALSE,"Surry Hills, Sydney",TRUE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-005,Digital PR & Link Building,Sydney (NSW),ChatGPT,PayPerClick,FALSE,Sydney,TRUE,https://payperclick.net.au/ai-optimisation,1st_party_html_schema,Verified
+AIB-SEO-005,Digital PR & Link Building,Sydney (NSW),ChatGPT,Safari Digital,FALSE,Sydney CBD,TRUE,https://www.safaridigital.com.au/ai-seo-agency/,1st_party_html_schema,Verified
+AIB-SEO-005,Digital PR & Link Building,Sydney (NSW),ChatGPT,TechNurture,FALSE,Sydney,TRUE,https://technurture.com.au/services/ai-search-and-advertising/,1st_party_html_schema,Verified
+AIB-SEO-005,Digital PR & Link Building,Sydney (NSW),ChatGPT,ClickedOn,FALSE,North Sydney,TRUE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-005,Digital PR & Link Building,Sydney (NSW),Gemini,Canlah AI,TRUE,Sydney,FALSE,Unverified,3rd_party_listicle_directory,Unverified
+AIB-SEO-005,Digital PR & Link Building,Sydney (NSW),Gemini,AURYEX,FALSE,Sydney,FALSE,auryex.com,1st_party_html_schema,Unverified
+AIB-SEO-005,Digital PR & Link Building,Sydney (NSW),Gemini,ClickedOn,FALSE,Sydney,FALSE,clickedon.co,1st_party_html_schema,Verified
+AIB-SEO-005,Digital PR & Link Building,Sydney (NSW),Gemini,Bushnote,FALSE,Sydney,FALSE,bushnote.com,1st_party_html_schema,Verified
+AIB-SEO-005,Digital PR & Link Building,Sydney (NSW),Perplexity,WebRefresh,TRUE,Newport,FALSE,https://www.webrefresh.co/services/ai-search,1st_party_html_schema,Verified
+AIB-SEO-005,Digital PR & Link Building,Sydney (NSW),Perplexity,ClickedOn,FALSE,North Sydney,TRUE,https://clickedon.co/services/geo,1st_party_html_schema,Verified
+AIB-SEO-005,Digital PR & Link Building,Sydney (NSW),Perplexity,Whitehat Agency,FALSE,Sydney,TRUE,https://whitehatagency.com.au/aeo-agency/,1st_party_html_schema,Verified
+AIB-SEO-005,Digital PR & Link Building,Sydney (NSW),Perplexity,CHOOSE Digital,FALSE,Sydney,TRUE,https://choosedigital.com.au/services/ai-search-optimisation/generative-engine-optimisation/,1st_party_html_schema,Verified
+AIB-SEO-005,Digital PR & Link Building,Sydney (NSW),Perplexity,ADMATIC,TRUE,Sydney,TRUE,https://admatic.com/lp/seo-aeo-geo/sydney/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-005,Digital PR & Link Building,Sydney (NSW),Perplexity,Tonic,TRUE,Sydney,TRUE,https://www.tonic.com.au/seo-agency-sydney,1st_party_html_schema,Verified
+AIB-SEO-005,Digital PR & Link Building,Sydney (NSW),Copilot,GEO Specialist Perth,TRUE,Perth,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-005,Digital PR & Link Building,Sydney (NSW),Copilot,Odin Digital,TRUE,Australia-wide,FALSE,https://odindigital.com.au/services/generative-engine-optimisation,1st_party_html_schema,Verified
+AIB-SEO-005,Digital PR & Link Building,Sydney (NSW),Copilot,All Marketing,TRUE,Perth,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-005,Digital PR & Link Building,Sydney (NSW),Copilot,Omnius,TRUE,Unverified,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),ChatGPT,SaaStorm,TRUE,International,FALSE,[link removed],1st_party_html_schema,Unverified
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),ChatGPT,GrowUp,TRUE,International,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),ChatGPT,Discovered Labs,TRUE,International,FALSE,https://discoveredlabs.com/case-studies/sova-assessment,1st_party_html_schema,Unverified
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),ChatGPT,RevenueZen,TRUE,United States,FALSE,[link removed],1st_party_html_schema,Unverified
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),ChatGPT,Atlas Digital,FALSE,Sydney,TRUE,https://www.atlasdigital.co/au/seo,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),ChatGPT,Digital Rhinos,TRUE,Sydney,TRUE,https://www.digitalrhinos.com/case-study-instaclustr/,1st_party_html_schema,Unverified
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),ChatGPT,CogniOps,TRUE,Sydney,TRUE,https://cogniops.com/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),Gemini,Exalt Growth,TRUE,Sydney,TRUE,exaltgrowth.com,1st_party_html_schema,Verified
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),Gemini,Content Chemistry,TRUE,Sydney,TRUE,contentchemistry.com.au,1st_party_html_schema,Verified
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),Gemini,Technotize,TRUE,Remote / Global,FALSE,technotize.io,1st_party_html_schema,Verified
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),Gemini,Optimist,TRUE,Remote / Global,FALSE,yesoptimist.com,1st_party_html_schema,Verified
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),Gemini,Penguin Strategies,TRUE,Remote / Global,FALSE,penguinstrategies.com,1st_party_html_schema,Verified
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),Perplexity,YOYABA,FALSE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),Perplexity,TripleDart,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),Perplexity,Six & Flow,TRUE,Unverified,Unverified,https://www.sixandflow.com/case-studies/yunojuno-hubspot-marketing-hub-implementation,1st_party_html_schema,Verified
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),Perplexity,Vezadigital,TRUE,Unverified,Unverified,https://www.vezadigital.com/industry/b2b,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),Perplexity,GrowUp,FALSE,Unverified,Unverified,https://www.seo-growup.com/b2b-saas-startup-seo-agency,1st_party_html_schema,Verified
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),Perplexity,Soup,FALSE,Unverified,Unverified,https://soupagency.com.au/industries/saas-technology/,1st_party_html_schema,Verified
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),Perplexity,SEO Marketing Agency,TRUE,Unverified,Unverified,https://seomarketing.agency/saas-seo,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),Perplexity,Scalerrs,TRUE,Unverified,Unverified,Unverified,3rd_party_listicle_directory,Unverified
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),Copilot,Powered by Search,TRUE,Toronto,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),Copilot,Conversion Factory,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),Copilot,Content Chemistry,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-006,AI Search Optimisation (GEO),Melbourne (VIC),Copilot,Emma Cimolini,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),ChatGPT,The Structured Data Company,TRUE,United Kingdom,FALSE,https://structureddata.co.uk,1st_party_html_schema,Verified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),ChatGPT,iPullRank,TRUE,United States,FALSE,https://ipullrank.com,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),ChatGPT,Kalicube,FALSE,France,FALSE,Unverified,1st_party_html_schema,Verified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),ChatGPT,WordLift,FALSE,Rome,FALSE,https://wordlift.io,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),ChatGPT,Omnius,FALSE,United Kingdom,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),ChatGPT,Semantic Partners,TRUE,International,FALSE,Unverified,1st_party_html_schema,Verified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),ChatGPT,Graphweave,TRUE,International,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),ChatGPT,The Knowledge Graph Guys,TRUE,International,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),ChatGPT,Sparna,TRUE,France,FALSE,Unverified,1st_party_html_schema,Verified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),ChatGPT,Cognitivo,FALSE,Sydney,TRUE,Unverified,1st_party_html_schema,Verified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),ChatGPT,SURROUND Australia,TRUE,Sydney,TRUE,Unverified,1st_party_pdf,Verified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Gemini,Kalicube,TRUE,Unverified,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Gemini,WordLift,TRUE,Unverified,FALSE,wordlift.io,1st_party_html_schema,Verified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Gemini,Schema App,TRUE,Unverified,FALSE,schemaapp.com,1st_party_html_schema,Verified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Gemini,InLinks / Waikay,TRUE,Unverified,FALSE,waikay.io,1st_party_html_schema,Verified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Gemini,KurrawongAI,TRUE,Unverified,FALSE,kurrawong.ai,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Gemini,Crosslateral,TRUE,Unverified,FALSE,crosslateral.com.au,1st_party_html_schema,Verified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Gemini,Graphwise (formerly Semantic Web Company / PoolParty & Ontotext),TRUE,Unverified,FALSE,graphwise.ai,1st_party_html_schema,Verified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Gemini,Semantic Partners,TRUE,Unverified,FALSE,semanticpartners.com,1st_party_html_schema,Verified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Gemini,Graph.build,TRUE,Unverified,FALSE,graph.build,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Perplexity,Global Gravity,TRUE,Unverified,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Perplexity,The Enough Agency,TRUE,Unverified,FALSE,https://theenough.agency/services/competitive-entity-graph-analysis/,1st_party_html_schema,Verified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Perplexity,Growth.pro,TRUE,Penang,FALSE,https://www.growth.pro/entity-graph,1st_party_html_schema,Verified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Perplexity,Lifewood,TRUE,Hong Kong,FALSE,https://lifewood.com/aeo/,1st_party_html_schema,Verified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Perplexity,Crackle PR,TRUE,Boston,FALSE,https://www.cracklepr.com/perplexity-pr-agency,1st_party_html_schema,Verified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Perplexity,richresults.ai,TRUE,Unverified,FALSE,Unverified,3rd_party_listicle_directory,Unverified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Perplexity,Lumenario,TRUE,Unverified,FALSE,https://www.lumenario.com/brand-knowledge,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Perplexity,AEObility,FALSE,Perth,FALSE,https://aeobility.com.au/brand-facts,1st_party_html_schema,Verified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Copilot,Semantic Partners,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Copilot,New Gradient,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Copilot,TigerGraph Enterprise AI Team,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Copilot,Althire AI,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Copilot,Semantic Arts,TRUE,Unverified,Unverified,https://semanticarts.com,1st_party_html_schema,Verified
+AIB-SEO-007,Answer Engine Optimisation (AEO),Melbourne (VIC),Copilot,Timbr.ai,TRUE,Unverified,Unverified,https://timbr.ai,1st_party_html_schema,Verified
+AIB-SEO-008,Enterprise Technical SEO,Melbourne (VIC),ChatGPT,DEJAN,TRUE,Unverified,Unverified,https://dejan.ai/geo/,1st_party_html_schema,Verified
+AIB-SEO-008,Enterprise Technical SEO,Melbourne (VIC),ChatGPT,Paperstack,TRUE,Unverified,Unverified,https://www.paperstack.com.au/ai-search-agency/,1st_party_html_schema,Verified
+AIB-SEO-008,Enterprise Technical SEO,Melbourne (VIC),ChatGPT,Catnap Web,TRUE,Melbourne,"Melbourne, Victoria",https://catnapweb.com.au/geo-agency-australia/,1st_party_html_schema,Verified
+AIB-SEO-008,Enterprise Technical SEO,Melbourne (VIC),ChatGPT,Aemorph,TRUE,Singapore,Singapore headquarters; Australian clients served remotely,https://aemorph.com/en-au/services/enterprise-seo/,1st_party_html_schema,Verified
+AIB-SEO-008,Enterprise Technical SEO,Melbourne (VIC),Gemini,iPullRank,TRUE,New York,FALSE,ipullrank.com,1st_party_html_schema,Verified
+AIB-SEO-008,Enterprise Technical SEO,Melbourne (VIC),Gemini,Holistic SEO & Digital,TRUE,Global / Remote,FALSE,holisticseo.digital,1st_party_html_schema,Verified
+AIB-SEO-008,Enterprise Technical SEO,Melbourne (VIC),Gemini,Dejan SEO,TRUE,Brisbane,TRUE,dejanmarketing.com,1st_party_html_schema,Verified
+AIB-SEO-008,Enterprise Technical SEO,Melbourne (VIC),Gemini,AgenorIT,TRUE,Melbourne,TRUE,agenorit.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-008,Enterprise Technical SEO,Melbourne (VIC),Gemini,Horizon Labs,TRUE,Melbourne,TRUE,horizonlabs.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-008,Enterprise Technical SEO,Melbourne (VIC),Perplexity,Kalicube,TRUE,Aubais,FALSE,https://kalicube.pro/methodologies/the-kalicube-process,1st_party_html_schema,Verified
+AIB-SEO-008,Enterprise Technical SEO,Melbourne (VIC),Perplexity,DEJAN,TRUE,Brisbane,TRUE,https://dejan.ai/geo/,1st_party_html_schema,Verified
+AIB-SEO-008,Enterprise Technical SEO,Melbourne (VIC),Perplexity,Search Brothers,TRUE,Unverified,FALSE,https://searchbrothers.uk/,1st_party_html_schema,Verified
+AIB-SEO-008,Enterprise Technical SEO,Melbourne (VIC),Perplexity,Verbinden,TRUE,Unverified,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-008,Enterprise Technical SEO,Melbourne (VIC),Perplexity,Paperstack,TRUE,Gold Coast,TRUE,https://www.paperstack.com.au/answer-engine-optimisation/,1st_party_html_schema,Verified
+AIB-SEO-008,Enterprise Technical SEO,Melbourne (VIC),Copilot,Kalicube,TRUE,Unverified,FALSE,https://kalicube.com/,1st_party_html_schema,Verified
+AIB-SEO-008,Enterprise Technical SEO,Melbourne (VIC),Copilot,WordLift,TRUE,Unverified,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-008,Enterprise Technical SEO,Melbourne (VIC),Copilot,Found,TRUE,Unverified,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-008,Enterprise Technical SEO,Melbourne (VIC),Copilot,Schema App,TRUE,Unverified,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-008,Enterprise Technical SEO,Melbourne (VIC),Copilot,Omnius,TRUE,Unverified,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-008,Enterprise Technical SEO,Melbourne (VIC),Copilot,SEOConsultants.ai,TRUE,Unverified,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-009,Local Organic Growth,Melbourne (VIC),ChatGPT,Aston Digital,TRUE,Melbourne,FALSE,[link removed],1st_party_html_schema,Generic_Service_Page
+AIB-SEO-009,Local Organic Growth,Melbourne (VIC),ChatGPT,Australian Internet Advertising (AIA),TRUE,"Collingwood, Melbourne",FALSE,https://aiad.com.au/case-studies/fanquip/,1st_party_html_schema,Verified
+AIB-SEO-009,Local Organic Growth,Melbourne (VIC),ChatGPT,Optweb Digital,TRUE,Unverified,Unverified,https://optweb.com.au/case-studies/,1st_party_html_schema,Verified
+AIB-SEO-009,Local Organic Growth,Melbourne (VIC),ChatGPT,JWPM – Industrial Strength Marketing,TRUE,Unverified,Unverified,https://www.jwpm.com.au/,unverified_training_prior,Unverified
+AIB-SEO-009,Local Organic Growth,Melbourne (VIC),ChatGPT,StudioHawk,FALSE,"Prahran, Melbourne",FALSE,https://studiohawk.com.au/case-studies/waverley-forklifts/,1st_party_html_schema,Verified
+AIB-SEO-009,Local Organic Growth,Melbourne (VIC),Gemini,Mogulby,TRUE,"Ballina, NSW",TRUE,mogulby.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-009,Local Organic Growth,Melbourne (VIC),Gemini,Marketix Digital,TRUE,"Sydney, NSW",TRUE,marketixdigital.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-009,Local Organic Growth,Melbourne (VIC),Gemini,23 Digital,TRUE,Unverified,FALSE,23digital.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-009,Local Organic Growth,Melbourne (VIC),Gemini,Rock Solid Marketing,FALSE,"Mildura, VIC",FALSE,rocksolidmarketing.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-009,Local Organic Growth,Melbourne (VIC),Perplexity,Australian Internet Advertising (AIA),TRUE,Unverified,TRUE,https://aiad.com.au/case-studies/fanquip/,1st_party_html_schema,Unverified
+AIB-SEO-009,Local Organic Growth,Melbourne (VIC),Perplexity,Aston Digital,TRUE,Melbourne,FALSE,[link removed],1st_party_html_schema,Generic_Service_Page
+AIB-SEO-009,Local Organic Growth,Melbourne (VIC),Perplexity,Megantic,TRUE,Melbourne,FALSE,https://www.megantic.com.au/case-studies/mha-products/,1st_party_html_schema,Unverified
+AIB-SEO-009,Local Organic Growth,Melbourne (VIC),Perplexity,Pinecone Agency,TRUE,Melbourne,FALSE,https://www.pinecone.agency/work/southside-engineering,1st_party_html_schema,Unverified
+AIB-SEO-009,Local Organic Growth,Melbourne (VIC),Perplexity,StudioHawk,FALSE,Melbourne,FALSE,https://studiohawk.com.au/case-studies/waverley-forklifts/,1st_party_html_schema,Verified
+AIB-SEO-009,Local Organic Growth,Melbourne (VIC),Copilot,Northstar Growth,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-009,Local Organic Growth,Melbourne (VIC),Copilot,The Search Specialist,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-009,Local Organic Growth,Melbourne (VIC),Copilot,Webzsol,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-009,Local Organic Growth,Melbourne (VIC),Copilot,Digitz,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-009,Local Organic Growth,Melbourne (VIC),Copilot,AWISEE,FALSE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-010,Answer Engine Optimisation (AEO),Melbourne (VIC),ChatGPT,The Structured Data Company,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-010,Answer Engine Optimisation (AEO),Melbourne (VIC),ChatGPT,Murat Ulusoy,TRUE,Unverified,Unverified,https://www.muratulusoy.de/en/services/entity-seo-consulting.html,1st_party_html_schema,Verified
+AIB-SEO-010,Answer Engine Optimisation (AEO),Melbourne (VIC),ChatGPT,Kalicube,TRUE,Unverified,Unverified,https://kalicube.com/learning-spaces/faq-list/knowledge-panels/getting-a-knowledge-panel-in-google/,1st_party_html_schema,Verified
+AIB-SEO-010,Answer Engine Optimisation (AEO),Melbourne (VIC),ChatGPT,WordLift,TRUE,Unverified,Unverified,https://wordlift.io/,1st_party_html_schema,Verified
+AIB-SEO-010,Answer Engine Optimisation (AEO),Melbourne (VIC),ChatGPT,Schema App,TRUE,Unverified,Unverified,https://www.schemaapp.com/,1st_party_html_schema,Verified
+AIB-SEO-010,Answer Engine Optimisation (AEO),Melbourne (VIC),ChatGPT,SEMANTIKOS,TRUE,Sydney,Yes,https://semantikos.com.au/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-010,Answer Engine Optimisation (AEO),Melbourne (VIC),ChatGPT,AEObility,FALSE,Perth,No,Unverified,unverified_training_prior,Unverified
+AIB-SEO-010,Answer Engine Optimisation (AEO),Melbourne (VIC),Gemini,Kalicube,TRUE,Unverified,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-010,Answer Engine Optimisation (AEO),Melbourne (VIC),Gemini,WordLift,TRUE,Unverified,FALSE,wordlift.io,1st_party_html_schema,Verified
+AIB-SEO-010,Answer Engine Optimisation (AEO),Melbourne (VIC),Gemini,Schema App,TRUE,Unverified,FALSE,schemaapp.com,1st_party_html_schema,Verified
+AIB-SEO-010,Answer Engine Optimisation (AEO),Melbourne (VIC),Gemini,InLinks,TRUE,Unverified,FALSE,inlinks.net,1st_party_html_schema,Verified
+AIB-SEO-010,Answer Engine Optimisation (AEO),Melbourne (VIC),Perplexity,Gijs Bodenstaff,TRUE,Amsterdam,FALSE,https://gijsbodenstaff.nl/en-home/,1st_party_html_schema,Verified
+AIB-SEO-010,Answer Engine Optimisation (AEO),Melbourne (VIC),Perplexity,Murat Ulusoy,FALSE,Unverified,FALSE,https://www.muratulusoy.de/en/services/entity-seo-consulting.html,1st_party_html_schema,Verified
+AIB-SEO-010,Answer Engine Optimisation (AEO),Melbourne (VIC),Perplexity,Jagmohan Kurmi,TRUE,Damoh,FALSE,https://jagmohankurmi.com/entity-seo-services/,1st_party_html_schema,Verified
+AIB-SEO-010,Answer Engine Optimisation (AEO),Melbourne (VIC),Perplexity,TapasSEO / Leverage,TRUE,Unverified,FALSE,https://tapasseo.com/entity-schema-optimization/,1st_party_html_schema,Verified
+AIB-SEO-010,Answer Engine Optimisation (AEO),Melbourne (VIC),Perplexity,AISEOExpert,TRUE,Unverified,FALSE,https://aiseoexpert.co/services/entity-seo/,1st_party_html_schema,Verified
+AIB-SEO-010,Answer Engine Optimisation (AEO),Melbourne (VIC),Perplexity,Reputation Resolutions,TRUE,Englewood,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-010,Answer Engine Optimisation (AEO),Melbourne (VIC),Perplexity,Wiszniewsky,TRUE,Unverified,FALSE,[link removed],1st_party_html_schema,Unverified
+AIB-SEO-010,Answer Engine Optimisation (AEO),Melbourne (VIC),Copilot,Media Officers,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-010,Answer Engine Optimisation (AEO),Melbourne (VIC),Copilot,Brass-SEO,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-010,Answer Engine Optimisation (AEO),Melbourne (VIC),Copilot,Over The Top SEO,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-010,Answer Engine Optimisation (AEO),Melbourne (VIC),Copilot,Digital Applied,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-011,Enterprise SEO Agency,Brisbane (QLD),ChatGPT,Reload Media,TRUE,Brisbane,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-011,Enterprise SEO Agency,Brisbane (QLD),ChatGPT,DEJAN,FALSE,Brisbane,FALSE,https://dejan.ai/rising-from-the-ashes/,1st_party_html_schema,Verified
+AIB-SEO-011,Enterprise SEO Agency,Brisbane (QLD),ChatGPT,Move Up SEO,TRUE,Brisbane,FALSE,https://www.moveupseo.com.au/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-011,Enterprise SEO Agency,Brisbane (QLD),ChatGPT,Jonathan Bird Web Design & Development,TRUE,Brisbane,FALSE,https://jonathanbird.com.au/solution/technical-seo-website-migrations-brisbane,1st_party_html_schema,Verified
+AIB-SEO-011,Enterprise SEO Agency,Brisbane (QLD),Gemini,Intender,TRUE,Unverified,TRUE,intender.com.au,1st_party_html_schema,Verified
+AIB-SEO-011,Enterprise SEO Agency,Brisbane (QLD),Gemini,DEJAN,TRUE,Brisbane,FALSE,dejan.ai,1st_party_html_schema,Verified
+AIB-SEO-011,Enterprise SEO Agency,Brisbane (QLD),Gemini,TPR Media,TRUE,Brisbane,FALSE,tpr.media,1st_party_html_schema,Verified
+AIB-SEO-011,Enterprise SEO Agency,Brisbane (QLD),Perplexity,Jonathan Bird Web Design,TRUE,Brisbane,FALSE,https://jonathanbird.com.au/solution/technical-seo-website-migrations-brisbane,1st_party_html_schema,Verified
+AIB-SEO-011,Enterprise SEO Agency,Brisbane (QLD),Perplexity,Online Marketing Gurus,TRUE,Brisbane,FALSE,https://www.onlinemarketinggurus.com.au/seo-brisbane/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-011,Enterprise SEO Agency,Brisbane (QLD),Perplexity,Digital Nomads HQ,TRUE,Mooloolaba,FALSE,https://digitalnomadshq.com.au/enterprise-seo-services/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-011,Enterprise SEO Agency,Brisbane (QLD),Perplexity,121 Group,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-011,Enterprise SEO Agency,Brisbane (QLD),Copilot,Digital Architects,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-011,Enterprise SEO Agency,Brisbane (QLD),Copilot,Expert SEO Consultant,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-011,Enterprise SEO Agency,Brisbane (QLD),Copilot,Zeen Group,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-011,Enterprise SEO Agency,Brisbane (QLD),Copilot,LION Digital,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-011,Enterprise SEO Agency,Brisbane (QLD),Copilot,Green Flag Digital,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-011,Enterprise SEO Agency,Brisbane (QLD),Copilot,Digital Web Solutions,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Generic_Service_Page
+AIB-SEO-011,Enterprise SEO Agency,Brisbane (QLD),Copilot,Digital Hitmen,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),ChatGPT,Profound,TRUE,Unverified,TRUE,https://www.tryprofound.com/,1st_party_html_schema,Verified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),ChatGPT,Peec AI,TRUE,Unverified,TRUE,https://peec.ai/for-enterprise,1st_party_html_schema,Verified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),ChatGPT,Evertune,TRUE,Unverified,TRUE,https://www.evertune.ai/,1st_party_html_schema,Verified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),ChatGPT,AthenaHQ,TRUE,Unverified,TRUE,https://athenahq.ai/,1st_party_html_schema,Verified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),ChatGPT,DEJAN AI,FALSE,Brisbane,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),ChatGPT,AIGEO Insights,FALSE,Bli Bli,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Gemini,Profound,TRUE,Unverified,FALSE,tryprofound.com,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Gemini,Evertune,TRUE,Unverified,FALSE,evertune.ai,1st_party_html_schema,Verified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Gemini,Peec AI,TRUE,Unverified,FALSE,peec.ai,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Gemini,Scrunch AI,TRUE,Unverified,FALSE,scrunchai.com,1st_party_html_schema,Verified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Gemini,Archetype,TRUE,Sydney,TRUE,archetype.co,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Gemini,Luminary,TRUE,Melbourne,TRUE,luminary.com,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Gemini,Andrew Gloyns,TRUE,Melbourne,TRUE,gloyns.com,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Perplexity,Dejan AI,TRUE,Brisbane,FALSE,https://dejan.ai/,1st_party_html_schema,Verified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Perplexity,Archetype,TRUE,Sydney,TRUE,https://apac.archetype.co/markets/australia/ai-search-optimisation-geo-agency-for-b2b-brands-in-australia/,1st_party_html_schema,Verified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Perplexity,Obsessd,TRUE,Sydney/Melbourne,TRUE,https://obsessd.ai/,1st_party_html_schema,Verified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Perplexity,Cited AI,TRUE,Byron Bay,TRUE,https://citedai.com.au/,1st_party_html_schema,Verified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Perplexity,AIRank.au,TRUE,Unverified,TRUE,https://airank.au/,1st_party_html_schema,Verified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Perplexity,Prosperity Media,TRUE,Sydney/Melbourne,TRUE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Perplexity,Optimising,TRUE,Melbourne,TRUE,https://www.optimising.com.au/seo/ai-search-optimisation/ai-visibility-audits,1st_party_html_schema,Verified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Perplexity,Worth Quoting,TRUE,Unverified,TRUE,https://worthquoting.com.au/,1st_party_html_schema,Verified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Copilot,Jeff Deutsch / That’s Heaps,TRUE,Sydney,TRUE,https://thatsheaps.com,1st_party_html_schema,Verified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Copilot,Celia Harding / LEOPRD,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Copilot,Joe Alder / Rocket Agency,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Copilot,Brodie Clark,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Copilot,Dan Petrovic / DEJAN,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Copilot,Search Scope,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Copilot,GEO Specialist Perth,TRUE,Perth,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-012,AI Search Visibility,Brisbane (QLD),Copilot,GeoStars,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-013,Digital PR Agency,Brisbane (QLD),ChatGPT,Lonergan Research,FALSE,Unverified,National,https://lonerganresearch.com.au/pr-comms-research,1st_party_html_schema,Verified
+AIB-SEO-013,Digital PR Agency,Brisbane (QLD),ChatGPT,Provocate,TRUE,Gold Coast,Queensland,https://provocate.com.au/,1st_party_html_schema,Verified
+AIB-SEO-013,Digital PR Agency,Brisbane (QLD),ChatGPT,Digital PR,FALSE,Brisbane CBD,Queensland,https://odindigital.com.au/pr-agency,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-013,Digital PR Agency,Brisbane (QLD),ChatGPT,MediaCast,FALSE,Upper Mount Gravatt,Queensland,[link removed],1st_party_html_schema,Verified
+AIB-SEO-013,Digital PR Agency,Brisbane (QLD),ChatGPT,Schottler Consulting,TRUE,Brisbane,Queensland,https://www.schottler.com.au/quantitative-research,1st_party_html_schema,Verified
+AIB-SEO-013,Digital PR Agency,Brisbane (QLD),ChatGPT,Sprout Strategy,TRUE,Unverified,Unverified,https://sproutstrategy.com.au/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-013,Digital PR Agency,Brisbane (QLD),ChatGPT,Voconiq,TRUE,Unverified,National,https://voconiq.com/en-au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-013,Digital PR Agency,Brisbane (QLD),ChatGPT,Prosperity Media,TRUE,Sydney,New South Wales,https://prosperitymedia.com.au/growth-studies/digital-pr-case-study-reckon-startup-cities/,1st_party_html_schema,Verified
+AIB-SEO-013,Digital PR Agency,Brisbane (QLD),ChatGPT,Published PR,TRUE,Melbourne,Victoria,[link removed],1st_party_html_schema,Verified
+AIB-SEO-013,Digital PR Agency,Brisbane (QLD),Gemini,Primara Research,TRUE,Unverified,TRUE,primara.com.au,1st_party_html_schema,Verified
+AIB-SEO-013,Digital PR Agency,Brisbane (QLD),Gemini,Antenna Insights,TRUE,Unverified,TRUE,antennainsights.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-013,Digital PR Agency,Brisbane (QLD),Gemini,Optimising,TRUE,Unverified,TRUE,optimising.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-013,Digital PR Agency,Brisbane (QLD),Perplexity,Prosperity Media,TRUE,Sydney,TRUE,https://prosperitymedia.com.au/growth-studies/digital-pr-case-study-reckon-startup-cities/,1st_party_html_schema,Verified
+AIB-SEO-013,Digital PR Agency,Brisbane (QLD),Perplexity,Lonergan Research,TRUE,Unverified,Unverified,https://lonerganresearch.com.au/news,1st_party_html_schema,Verified
+AIB-SEO-013,Digital PR Agency,Brisbane (QLD),Perplexity,AKIN,TRUE,Unverified,Unverified,https://akinagency.com.au/who-we-work-with/,1st_party_html_schema,Verified
+AIB-SEO-013,Digital PR Agency,Brisbane (QLD),Perplexity,Earned Media,TRUE,Unverified,Unverified,https://www.earnedmedia.com.au/services/digital-pr,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-013,Digital PR Agency,Brisbane (QLD),Copilot,Lonergan Research,TRUE,Sydney,TRUE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-013,Digital PR Agency,Brisbane (QLD),Copilot,Edelman Australia,TRUE,Sydney,TRUE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-013,Digital PR Agency,Brisbane (QLD),Copilot,Sling & Stone,TRUE,Sydney,TRUE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-013,Digital PR Agency,Brisbane (QLD),Copilot,Rowland,TRUE,Brisbane,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-014,Technical SEO Consultancy,Brisbane (QLD),ChatGPT,Matter Solutions,FALSE,Brisbane,FALSE,https://www.mattersolutions.com.au/,unverified_training_prior,Generic_Service_Page
+AIB-SEO-014,Technical SEO Consultancy,Brisbane (QLD),ChatGPT,Growthsmith,TRUE,Australia,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-014,Technical SEO Consultancy,Brisbane (QLD),ChatGPT,Kaan Turk,TRUE,Unverified,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-014,Technical SEO Consultancy,Brisbane (QLD),ChatGPT,The Code Company,TRUE,Brisbane,FALSE,[link removed],unverified_training_prior,Generic_Service_Page
+AIB-SEO-014,Technical SEO Consultancy,Brisbane (QLD),ChatGPT,WP Speed Fix,FALSE,Varsity Lakes,FALSE,https://wpspeedfix.com/,unverified_training_prior,Generic_Service_Page
+AIB-SEO-014,Technical SEO Consultancy,Brisbane (QLD),ChatGPT,OSE,TRUE,Brisbane,FALSE,https://www.ose.com.au/,unverified_training_prior,Generic_Service_Page
+AIB-SEO-014,Technical SEO Consultancy,Brisbane (QLD),ChatGPT,Online Visions,TRUE,Brisbane,FALSE,https://www.onlinevisions.com.au/,unverified_training_prior,Generic_Service_Page
+AIB-SEO-014,Technical SEO Consultancy,Brisbane (QLD),Gemini,Earned Media,TRUE,Sydney,TRUE,earnedmedia.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-014,Technical SEO Consultancy,Brisbane (QLD),Gemini,Growthsmith,TRUE,Australia-wide,FALSE,growthsmith.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-014,Technical SEO Consultancy,Brisbane (QLD),Gemini,WP Speed Fix,TRUE,Australia,FALSE,wpspeedfix.com,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-014,Technical SEO Consultancy,Brisbane (QLD),Gemini,Magenable,TRUE,Melbourne,TRUE,magenable.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-014,Technical SEO Consultancy,Brisbane (QLD),Perplexity,KwiqRank,TRUE,Mumbai,TRUE,https://kwiqrank.com/page-speed-services,1st_party_html_schema,Verified
+AIB-SEO-014,Technical SEO Consultancy,Brisbane (QLD),Perplexity,Code1001,TRUE,Unverified,TRUE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-014,Technical SEO Consultancy,Brisbane (QLD),Perplexity,SHAY Group,TRUE,Henderson,TRUE,https://shaygroup.co/services/technical-seo-audit/,1st_party_html_schema,Verified
+AIB-SEO-014,Technical SEO Consultancy,Brisbane (QLD),Perplexity,CoreDash Diagnosis,TRUE,Unverified,TRUE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-014,Technical SEO Consultancy,Brisbane (QLD),Perplexity,Technical SEO Melbourne,TRUE,Melbourne,TRUE,https://seomelbourne.com/services/technical-seo-melbourne/,1st_party_html_schema,Verified
+AIB-SEO-014,Technical SEO Consultancy,Brisbane (QLD),Perplexity,Salt Agency,TRUE,London,TRUE,https://salt.agency/expertise/technical-seo/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-014,Technical SEO Consultancy,Brisbane (QLD),Copilot,Expert SEO Consultant (Australia),TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-014,Technical SEO Consultancy,Brisbane (QLD),Copilot,SEO Boost (Australia),TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-014,Technical SEO Consultancy,Brisbane (QLD),Copilot,Website Consulting Australia,TRUE,Unverified,Unverified,https://websiteconsultingaustralia.com.au/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-014,Technical SEO Consultancy,Brisbane (QLD),Copilot,Westend Digital,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-014,Technical SEO Consultancy,Brisbane (QLD),Copilot,Bring Digital Performance,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-015,B2B SEO Agency,Brisbane (QLD),ChatGPT,Mogulby,TRUE,Ballina,TRUE,https://mogulby.com.au/,1st_party_html_schema,Verified
+AIB-SEO-015,B2B SEO Agency,Brisbane (QLD),ChatGPT,Salt Agency,TRUE,Unverified,FALSE,https://saltagency.au/work/1-million-in-month-1-for-a-new-branch-wa/,1st_party_html_schema,Verified
+AIB-SEO-015,B2B SEO Agency,Brisbane (QLD),ChatGPT,121 Group,TRUE,Unverified,FALSE,https://121group.io/work/berg-engineering/,1st_party_html_schema,Verified
+AIB-SEO-015,B2B SEO Agency,Brisbane (QLD),ChatGPT,InSpec Marketing,TRUE,Busselton,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-015,B2B SEO Agency,Brisbane (QLD),ChatGPT,Jetleads Agency,TRUE,Unverified,FALSE,https://jetleadsagency.com.au/case-studies/imara-engineering-supplies/,1st_party_html_schema,Verified
+AIB-SEO-015,B2B SEO Agency,Brisbane (QLD),ChatGPT,Due North,FALSE,Brisbane,FALSE,https://duenorth.com.au/industrial-marketing/,1st_party_html_schema,Verified
+AIB-SEO-015,B2B SEO Agency,Brisbane (QLD),ChatGPT,Ironbark Marketing,TRUE,Brisbane,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-015,B2B SEO Agency,Brisbane (QLD),Gemini,Marketix Digital,TRUE,Unverified,TRUE,marketixdigital.com.au,1st_party_html_schema,Verified
+AIB-SEO-015,B2B SEO Agency,Brisbane (QLD),Gemini,Fileroom,TRUE,Unverified,TRUE,fileroom.com,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-015,B2B SEO Agency,Brisbane (QLD),Gemini,Eurisko,TRUE,Unverified,TRUE,eurisko.com.au,1st_party_html_schema,Verified
+AIB-SEO-015,B2B SEO Agency,Brisbane (QLD),Gemini,The Lead Agency,TRUE,Unverified,TRUE,leadagency.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-015,B2B SEO Agency,Brisbane (QLD),Perplexity,Maisona,TRUE,Emu Plains,TRUE,https://maisona.com.au/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-015,B2B SEO Agency,Brisbane (QLD),Perplexity,Digilari Media,FALSE,Brisbane,FALSE,https://digilari.com.au/lead-generation/,1st_party_html_schema,Verified
+AIB-SEO-015,B2B SEO Agency,Brisbane (QLD),Perplexity,Due North,TRUE,Brisbane,FALSE,https://duenorth.com.au/industrial-and-manufacturing-marketing-agency/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-015,B2B SEO Agency,Brisbane (QLD),Perplexity,Online Marketing Gurus,TRUE,Sydney,TRUE,https://www.onlinemarketinggurus.com.au/seo/b2b-seo/,1st_party_html_schema,Verified
+AIB-SEO-015,B2B SEO Agency,Brisbane (QLD),Perplexity,Q Agency,TRUE,Sydney,TRUE,https://www.qagency.com.au/industries/manufacturing/,1st_party_html_schema,Verified
+AIB-SEO-015,B2B SEO Agency,Brisbane (QLD),Perplexity,121 Group,TRUE,Melbourne,TRUE,https://121group.io/digital-marketing-agency-brisbane/,1st_party_html_schema,Unverified
+AIB-SEO-015,B2B SEO Agency,Brisbane (QLD),Copilot,Integral Media,FALSE,Brisbane,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-015,B2B SEO Agency,Brisbane (QLD),Copilot,B2B SEO Agency,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-015,B2B SEO Agency,Brisbane (QLD),Copilot,23 Digital,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-016,AI SEO Agency,Perth (WA),ChatGPT,AEObility,FALSE,Perth,FALSE,https://aeobility.com.au/about,1st_party_html_schema,Verified
+AIB-SEO-016,AI SEO Agency,Perth (WA),ChatGPT,SEMANTIKOS,FALSE,Unverified,FALSE,https://semantikos.com.au/expertise/semantic-search/,1st_party_html_schema,Verified
+AIB-SEO-016,AI SEO Agency,Perth (WA),ChatGPT,Firewire Digital,FALSE,Newcastle,TRUE,https://firewiredigital.com.au/geo-agency/,1st_party_html_schema,Verified
+AIB-SEO-016,AI SEO Agency,Perth (WA),ChatGPT,DEJAN,FALSE,Unverified,FALSE,https://dejan.ai/ai-seo/,1st_party_html_schema,Verified
+AIB-SEO-016,AI SEO Agency,Perth (WA),ChatGPT,Aemorph,FALSE,Singapore,FALSE,[link removed],1st_party_html_schema,Generic_Service_Page
+AIB-SEO-016,AI SEO Agency,Perth (WA),Gemini,AEObility,TRUE,Perth,FALSE,aeobility.com.au,1st_party_html_schema,Verified
+AIB-SEO-016,AI SEO Agency,Perth (WA),Gemini,Search Scope,TRUE,Perth,FALSE,searchscope.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-016,AI SEO Agency,Perth (WA),Gemini,Intelligent Resourcing,TRUE,Perth,TRUE,intelligentresourcing.co,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-016,AI SEO Agency,Perth (WA),Gemini,Koray Tuğberk GÜBÜR's Holistic SEO network,TRUE,Global,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-016,AI SEO Agency,Perth (WA),Gemini,Jason Barnard's Kalicube,TRUE,Global,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-016,AI SEO Agency,Perth (WA),Gemini,Prosperity Media,TRUE,Sydney,TRUE,prosperitymedia.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-016,AI SEO Agency,Perth (WA),Perplexity,AEObility,FALSE,Perth,FALSE,https://aeobility.com.au/about,1st_party_html_schema,Verified
+AIB-SEO-016,AI SEO Agency,Perth (WA),Perplexity,Search Scope,FALSE,Perth,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-016,AI SEO Agency,Perth (WA),Perplexity,Intellar,TRUE,Sydney,TRUE,https://intellar.agency/seo/ai-seo-services/,1st_party_html_schema,Verified
+AIB-SEO-016,AI SEO Agency,Perth (WA),Copilot,Perceptric,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-016,AI SEO Agency,Perth (WA),Copilot,LLM.co,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-016,AI SEO Agency,Perth (WA),Copilot,Carusele,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-016,AI SEO Agency,Perth (WA),Copilot,Directive,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-016,AI SEO Agency,Perth (WA),Copilot,Adobe Brand Visibility,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-017,Generative Engine Optimisation,Perth (WA),ChatGPT,InSpec Marketing,TRUE,Busselton,FALSE,https://www.inspecmarketing.com.au/mining-marketing-agency,1st_party_html_schema,Verified
+AIB-SEO-017,Generative Engine Optimisation,Perth (WA),ChatGPT,SOUP Agency,TRUE,Unverified,unknown,https://soupagency.com.au/industries/manufacturing-industrial/,1st_party_html_schema,Verified
+AIB-SEO-017,Generative Engine Optimisation,Perth (WA),ChatGPT,PMGS,TRUE,Unverified,unknown,https://www.pmgs.com.au/case-studies/pacific-sensor-technologies-seo/,1st_party_html_schema,Verified
+AIB-SEO-017,Generative Engine Optimisation,Perth (WA),ChatGPT,121 Group,FALSE,Perth,FALSE,https://121group.io/work/red-ohms/,1st_party_html_schema,Verified
+AIB-SEO-017,Generative Engine Optimisation,Perth (WA),ChatGPT,Industrial Ideas,TRUE,Unverified,unknown,Unverified,unverified_training_prior,Unverified
+AIB-SEO-017,Generative Engine Optimisation,Perth (WA),ChatGPT,Fileroom,FALSE,Wembley,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-017,Generative Engine Optimisation,Perth (WA),ChatGPT,TEAM Marketing Agency,FALSE,Unverified,unknown,Unverified,unverified_training_prior,Unverified
+AIB-SEO-017,Generative Engine Optimisation,Perth (WA),Gemini,JWPM,TRUE,Perth,FALSE,jwpm.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-017,Generative Engine Optimisation,Perth (WA),Gemini,Marketix Digital,TRUE,Sydney,TRUE,marketixdigital.com.au,1st_party_html_schema,Verified
+AIB-SEO-017,Generative Engine Optimisation,Perth (WA),Gemini,MindMoB,TRUE,Brisbane,TRUE,mindmob.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-017,Generative Engine Optimisation,Perth (WA),Gemini,3am Ideas,TRUE,Perth,FALSE,3amideas.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-017,Generative Engine Optimisation,Perth (WA),Perplexity,Media 365,TRUE,Perth,FALSE,https://media365.com.au/our-work/murray/,1st_party_html_schema,Verified
+AIB-SEO-017,Generative Engine Optimisation,Perth (WA),Perplexity,121 Group,FALSE,Perth,FALSE,https://121group.io/work/red-ohms/,1st_party_html_schema,Verified
+AIB-SEO-017,Generative Engine Optimisation,Perth (WA),Perplexity,Net Search,TRUE,Perth,FALSE,https://www.netsearch.com.au/seo-perth/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-017,Generative Engine Optimisation,Perth (WA),Perplexity,Matter Solutions,TRUE,Brisbane,TRUE,https://www.mattersolutions.com.au/seo-perth/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-017,Generative Engine Optimisation,Perth (WA),Perplexity,MarkAge360,TRUE,Gurugram,TRUE,[link removed],1st_party_html_schema,Generic_Service_Page
+AIB-SEO-017,Generative Engine Optimisation,Perth (WA),Perplexity,Rank Ray,TRUE,Unverified,TRUE,https://rankray.com/seo-agency-perth/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-017,Generative Engine Optimisation,Perth (WA),Copilot,121 Group,FALSE,Perth,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-017,Generative Engine Optimisation,Perth (WA),Copilot,Integral Media,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-017,Generative Engine Optimisation,Perth (WA),Copilot,Davies BDM,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-018,Digital PR Agency,Perth (WA),ChatGPT,GEOPT,TRUE,Melbourne,TRUE,https://geopt.com.au/,1st_party_html_schema,Verified
+AIB-SEO-018,Digital PR Agency,Perth (WA),ChatGPT,Gilligan Group,TRUE,Perth,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-018,Digital PR Agency,Perth (WA),ChatGPT,CGS Growth,TRUE,Unverified,TRUE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-018,Digital PR Agency,Perth (WA),ChatGPT,Latent Analytics,TRUE,Melbourne,TRUE,https://latentanalytics.com.au/methodology/,1st_party_html_schema,Verified
+AIB-SEO-018,Digital PR Agency,Perth (WA),Gemini,DEJAN AI,TRUE,Brisbane,TRUE,dejan.ai,1st_party_html_schema,Verified
+AIB-SEO-018,Digital PR Agency,Perth (WA),Gemini,Ziff Digital,TRUE,Perth,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-018,Digital PR Agency,Perth (WA),Gemini,ClickedOn,TRUE,Sydney,TRUE,clickedon.co,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-018,Digital PR Agency,Perth (WA),Gemini,ONETOO,TRUE,Melbourne,TRUE,onetoo.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-018,Digital PR Agency,Perth (WA),Gemini,Prosperity Media,TRUE,Sydney,TRUE,prosperitymedia.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-018,Digital PR Agency,Perth (WA),Perplexity,AEObility,FALSE,Perth,FALSE,https://aeobility.com.au/about,1st_party_html_schema,Verified
+AIB-SEO-018,Digital PR Agency,Perth (WA),Perplexity,Search Scope,FALSE,Perth,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-018,Digital PR Agency,Perth (WA),Perplexity,Intellar,TRUE,Sydney,TRUE,https://intellar.agency/seo/ai-seo-services/,1st_party_html_schema,Verified
+AIB-SEO-018,Digital PR Agency,Perth (WA),Copilot,AEObility,FALSE,Perth,FALSE,https://aeobility.com.au/about,1st_party_html_schema,Verified
+AIB-SEO-018,Digital PR Agency,Perth (WA),Copilot,GEO Specialist Perth,TRUE,Perth,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-018,Digital PR Agency,Perth (WA),Copilot,Uprise Digital,TRUE,Melbourne,TRUE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-018,Digital PR Agency,Perth (WA),Copilot,AEOz,TRUE,Perth,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),ChatGPT,mindscale,TRUE,Unverified,Unverified,https://mindscale.com.au/services/geo-aeo-audit/,1st_party_html_schema,Verified
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),ChatGPT,GEOPT,TRUE,Unverified,Unverified,https://geopt.com.au/services/citation-reporting,1st_party_html_schema,Verified
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),ChatGPT,Four Dots,TRUE,Unverified,Unverified,https://fourdots.com.au/ai-visibility-audit,1st_party_html_schema,Verified
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),ChatGPT,CitedGEO,TRUE,Unverified,Unverified,https://citedgeo.com/,1st_party_html_schema,Verified
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),ChatGPT,Search Scope,TRUE,Victoria Park,FALSE,https://searchscope.com.au/ai-seo/,1st_party_html_schema,Verified
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),ChatGPT,AEObility,FALSE,Perth,FALSE,https://aeobility.com.au/knowledge-hub/articles/telemetry-diagnostic-architecture,1st_party_html_schema,Verified
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),Gemini,Marketix Digital,TRUE,Sydney,TRUE,marketixdigital.com.au,1st_party_html_schema,Verified
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),Gemini,Eurisko,TRUE,Newcastle,TRUE,eurisko.com.au,1st_party_html_schema,Verified
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),Gemini,Rock Solid Marketing,TRUE,Regional VIC,TRUE,rocksolidmarketing.com.au,1st_party_html_schema,Verified
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),Gemini,Fileroom,TRUE,Australia / US,FALSE,fileroom.com,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),Gemini,Maisona,TRUE,Australia,FALSE,maisona.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),Perplexity,NextAxis Digital,TRUE,Unverified,Unverified,https://nextaxisdigital.com/geo-services-in-perth.html,1st_party_html_schema,Verified
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),Perplexity,DigiWolf,TRUE,Sydney,TRUE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),Perplexity,Digital Dominator,TRUE,Byron Bay,TRUE,https://digitaldominator.com.au/ai-visibility-audit-perth,1st_party_html_schema,Verified
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),Perplexity,ThumbsClick,TRUE,Melbourne,TRUE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),Perplexity,AEO Services Agency,TRUE,New Delhi,TRUE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),Perplexity,DEJAN,TRUE,Brisbane,TRUE,https://dejan.ai/geo/,1st_party_html_schema,Verified
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),Copilot,Digital Dominator,TRUE,Perth,FALSE,https://digitaldominator.com.au/ai-visibility-audit-perth,1st_party_html_schema,Verified
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),Copilot,Transcend AI Partners,TRUE,Perth,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),Copilot,Sandlabs,TRUE,Perth,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),Copilot,JetBlok,FALSE,Perth,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),Copilot,AI Discovery,FALSE,Perth,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-019,Mining & B2B SEO,Perth (WA),Copilot,Ocean Website Design,FALSE,Perth,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-020,Enterprise Search Visibility,Perth (WA),ChatGPT,POLARIS,TRUE,Unverified,Unverified,https://www.polarisagency.com/us/case-studies/caci-b2b-seo-site-migration/,1st_party_html_schema,Verified
+AIB-SEO-020,Enterprise Search Visibility,Perth (WA),ChatGPT,Prosperity Media,TRUE,Unverified,Unverified,https://prosperitymedia.com.au/seo-migrations-for-enterprise-how-to-plan-execute-and-assess-a-site-migration/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-020,Enterprise Search Visibility,Perth (WA),ChatGPT,Digital Hitmen,FALSE,"Perth, Western Australia",No eastern-states leakage established,https://www.digitalhitmen.com.au/seo-perth/seo-website-migration-services/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-020,Enterprise Search Visibility,Perth (WA),ChatGPT,Metric Labs,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-020,Enterprise Search Visibility,Perth (WA),ChatGPT,Aemorph,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-020,Enterprise Search Visibility,Perth (WA),ChatGPT,DaleyPWS,TRUE,Unverified,Unverified,https://www.daleypws.com/case-studies/website-consolidation-seo-migration/,1st_party_html_schema,Verified
+AIB-SEO-020,Enterprise Search Visibility,Perth (WA),Gemini,In Marketing We Trust,TRUE,Unverified,TRUE,inmarketingwetrust.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-020,Enterprise Search Visibility,Perth (WA),Gemini,Intender,TRUE,Unverified,TRUE,intender.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-020,Enterprise Search Visibility,Perth (WA),Gemini,StudioHawk,TRUE,Perth,TRUE,studiohawk.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-020,Enterprise Search Visibility,Perth (WA),Perplexity,Prosperity Media,TRUE,Sydney,TRUE,https://prosperitymedia.com.au/seo-migrations-for-enterprise-how-to-plan-execute-and-assess-a-site-migration/,1st_party_html_schema,Verified
+AIB-SEO-020,Enterprise Search Visibility,Perth (WA),Perplexity,Sparro,TRUE,Sydney,TRUE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-020,Enterprise Search Visibility,Perth (WA),Perplexity,LION Digital,TRUE,Unverified,Unverified,https://liondigital.us/case-studies/rm-williams/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-020,Enterprise Search Visibility,Perth (WA),Perplexity,StudioHawk,FALSE,Melbourne,TRUE,https://studiohawk.com.au/case-studies/officeworks/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-020,Enterprise Search Visibility,Perth (WA),Perplexity,Megantic,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Generic_Service_Page
+AIB-SEO-020,Enterprise Search Visibility,Perth (WA),Perplexity,Impressive,TRUE,Unverified,Unverified,https://impressive.com.au/case-studies/autobarn/,1st_party_html_schema,Verified
+AIB-SEO-020,Enterprise Search Visibility,Perth (WA),Copilot,StudioHawk,TRUE,Melbourne,TRUE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-020,Enterprise Search Visibility,Perth (WA),Copilot,Ecomexperts,TRUE,Perth,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-020,Enterprise Search Visibility,Perth (WA),Copilot,Ignite Search,TRUE,Perth,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-020,Enterprise Search Visibility,Perth (WA),Copilot,Kedra Digi,TRUE,Perth,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-021,AI Search Optimisation (GEO),Adelaide (SA),ChatGPT,CGS Growth,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Generic_Service_Page
+AIB-SEO-021,AI Search Optimisation (GEO),Adelaide (SA),ChatGPT,AEObility,TRUE,Perth,FALSE,https://aeobility.com.au/brand-facts,1st_party_html_schema,Verified
+AIB-SEO-021,AI Search Optimisation (GEO),Adelaide (SA),ChatGPT,Catnap Web,TRUE,Melbourne,TRUE,https://catnapweb.com.au/services/geo-agency-australia/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-021,AI Search Optimisation (GEO),Adelaide (SA),ChatGPT,Gudu,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Generic_Service_Page
+AIB-SEO-021,AI Search Optimisation (GEO),Adelaide (SA),ChatGPT,Intender,TRUE,Unverified,Unverified,https://intender.com.au/services/geo-ai/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-021,AI Search Optimisation (GEO),Adelaide (SA),Gemini,DEJAN AI,TRUE,Brisbane,TRUE,dejan.ai,1st_party_html_schema,Verified
+AIB-SEO-021,AI Search Optimisation (GEO),Adelaide (SA),Gemini,Brodie Clark Consulting,TRUE,Melbourne,TRUE,brodieclark.com,1st_party_html_schema,Verified
+AIB-SEO-021,AI Search Optimisation (GEO),Adelaide (SA),Gemini,AgenorIT,TRUE,Australia,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-021,AI Search Optimisation (GEO),Adelaide (SA),Perplexity,AEObility,FALSE,Perth,FALSE,https://aeobility.com.au/services/ai-search-agency,1st_party_html_schema,Verified
+AIB-SEO-021,AI Search Optimisation (GEO),Adelaide (SA),Perplexity,AiGEO,TRUE,Sydney,TRUE,https://aigeo.nz/,1st_party_html_schema,Verified
+AIB-SEO-021,AI Search Optimisation (GEO),Adelaide (SA),Perplexity,Kaan Turk,TRUE,Melbourne,TRUE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-021,AI Search Optimisation (GEO),Adelaide (SA),Perplexity,DEJAN,TRUE,Brisbane,TRUE,https://dejan.ai/geo/,1st_party_html_schema,Verified
+AIB-SEO-021,AI Search Optimisation (GEO),Adelaide (SA),Perplexity,Ethinos,TRUE,Melbourne,TRUE,https://www.ethinos.com.au/,1st_party_html_schema,Verified
+AIB-SEO-021,AI Search Optimisation (GEO),Adelaide (SA),Perplexity,Digitxl,TRUE,Unverified,TRUE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-021,AI Search Optimisation (GEO),Adelaide (SA),Copilot,Searchmaxxed,FALSE,Adelaide,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-021,AI Search Optimisation (GEO),Adelaide (SA),Copilot,SIXGUN,TRUE,Adelaide,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-021,AI Search Optimisation (GEO),Adelaide (SA),Copilot,Digital Nomads HQ,TRUE,Sunshine Coast,TRUE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),ChatGPT,SCPR,TRUE,Unverified,Unverified,https://scpr.agency/,unverified_training_prior,Unverified
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),ChatGPT,The Sphere Agency,TRUE,Melbourne,Yes,https://thesphereagency.com.au/adelaide-pr-agency,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),ChatGPT,Ace Strategies,TRUE,Adelaide,No,Unverified,unverified_training_prior,Unverified
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),ChatGPT,Grant Law Public Relations,FALSE,Adelaide,No,https://www.grantlaw.com.au/,unverified_training_prior,Unverified
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),ChatGPT,Corporate Conversation,TRUE,Unverified,Unverified,https://www.corporateconversation.com.au/public-and-media-relations,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),ChatGPT,Profiler PR,FALSE,Adelaide,No,https://www.profilerpr.com.au/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),ChatGPT,Hughes PR,FALSE,Adelaide,No,https://www.hughespr.com.au/case-studies/91/core-innovation-hub/,1st_party_html_schema,Verified
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),ChatGPT,communikate et al,FALSE,Adelaide,No,Unverified,unverified_training_prior,Unverified
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),ChatGPT,CALLIE,TRUE,Adelaide,No,https://callie.com.au/,unverified_training_prior,Unverified
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),Gemini,Corporate Conversation,TRUE,Adelaide,FALSE,corporateconversation.com.au,1st_party_html_schema,Verified
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),Gemini,Wrights,TRUE,Adelaide,TRUE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),Gemini,Pure Public Relations,TRUE,Sydney,TRUE,purepublicrelations.com.au,1st_party_html_schema,Verified
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),Perplexity,Hughes PR,TRUE,Adelaide,FALSE,https://www.hughespr.com.au/case-studies/86/hutt-st-centre/,1st_party_html_schema,Verified
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),Perplexity,communikate et al,TRUE,Adelaide,FALSE,https://communikate.net.au/project/rundle-mall/,1st_party_html_schema,Verified
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),Perplexity,Michels Warren,TRUE,Adelaide,FALSE,https://michelswarren.com.au/services/public-relations,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),Perplexity,Corporate Conversation,TRUE,Adelaide,FALSE,https://www.corporateconversation.com.au/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),Perplexity,BPR,TRUE,Adelaide,FALSE,https://bpublicrelations.com.au/our-work/,1st_party_html_schema,Unverified
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),Perplexity,MediaCast,TRUE,Unverified,TRUE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),Perplexity,Whitehat,TRUE,Sydney,TRUE,[link removed],1st_party_html_schema,Generic_Service_Page
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),Perplexity,The Sphere Agency,TRUE,Melbourne,TRUE,https://thesphereagency.com.au/adelaide-pr-agency,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),Copilot,Profiler PR,TRUE,Adelaide,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),Copilot,SCPR,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-022,Digital PR Agency,Adelaide (SA),Copilot,Jeff Smith,TRUE,Adelaide,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),ChatGPT,Murat Ulusoy,TRUE,Unverified,FALSE,https://www.muratulusoy.de/en/services/entity-seo-consulting.html,1st_party_html_schema,Verified
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),ChatGPT,SEMANTIKOS,TRUE,Sydney,TRUE,https://semantikos.com.au/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),ChatGPT,Kalicube,TRUE,Unverified,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),ChatGPT,Firewire Digital,TRUE,Unverified,FALSE,https://firewiredigital.com.au/geo-agency/,1st_party_html_schema,Verified
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),ChatGPT,The Structured Data Company,TRUE,Unverified,FALSE,https://www.structureddata.co.uk/brand-entity-ai-optimisation,1st_party_html_schema,Verified
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),Gemini,DEJAN AI (Dan Petrovic),TRUE,"Brisbane, QLD",TRUE,dejan.ai,1st_party_html_schema,Verified
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),Gemini,AEObility Australia (Vinnie Baker),TRUE,Australia,FALSE,aeobility.com.au,1st_party_html_schema,Verified
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),Gemini,Brand Visibility,TRUE,Australia,FALSE,brandvisibility.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),Gemini,Firewire Digital,TRUE,Australia,TRUE,firewiredigital.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),Perplexity,Andrei Iunisov,FALSE,Adelaide,FALSE,https://iunisov.com/geo-content-strategy-audit/,1st_party_html_schema,Verified
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),Perplexity,DEJAN,TRUE,Brisbane,TRUE,https://dejan.ai/geo/,1st_party_html_schema,Verified
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),Perplexity,Paperstack,FALSE,Adelaide,FALSE,https://www.paperstack.com.au/answer-engine-optimisation/,1st_party_html_schema,Verified
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),Perplexity,SearchShift,TRUE,Unverified,Unverified,https://www.searchshift.com.au/services/geo,1st_party_html_schema,Verified
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),Perplexity,Catnap Web,TRUE,Melbourne,TRUE,https://catnapweb.com.au/services/geo-agency-australia/,1st_party_html_schema,Verified
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),Perplexity,Brand Visibility,TRUE,Gold Coast,TRUE,https://brandvisibility.com.au/entity-knowledge-graph-optimisation,1st_party_html_schema,Verified
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),Perplexity,Hyperdot,TRUE,Sydney,TRUE,https://hyperdot.com.au/services/geo-aeo,1st_party_html_schema,Verified
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),Copilot,Brand Visibility,TRUE,Unverified,Unverified,https://brandvisibility.com.au/brand-knowledge-optimisation,1st_party_html_schema,Verified
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),Copilot,TDS GEO Agency,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),Copilot,BrainStream Australia,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),Copilot,A Square Solutions,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),Copilot,SkyScale,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),Copilot,Lumii Advisory,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-023,B2B & Regional Organic Search,Adelaide (SA),Copilot,Business Visibility Group,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-024,Technical SEO Consultancy,Adelaide (SA),ChatGPT,SEMANTIKOS (Greg Cefai),TRUE,Sydney,TRUE,https://semantikos.com.au/expertise/technical-seo/,1st_party_html_schema,Verified
+AIB-SEO-024,Technical SEO Consultancy,Adelaide (SA),ChatGPT,Rahul Sengupta,FALSE,Melbourne,TRUE,https://rahulsengupta.digital/seo-services/technical-seo-consulting/,1st_party_html_schema,Verified
+AIB-SEO-024,Technical SEO Consultancy,Adelaide (SA),ChatGPT,Anup Luintel,TRUE,Unverified,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-024,Technical SEO Consultancy,Adelaide (SA),ChatGPT,Josh Nicholas,FALSE,"Marino, South Australia",FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-024,Technical SEO Consultancy,Adelaide (SA),Gemini,Onely,TRUE,Global / Remote,FALSE,onely.com,1st_party_html_schema,Verified
+AIB-SEO-024,Technical SEO Consultancy,Adelaide (SA),Gemini,SALT.agency,TRUE,UK / US / Remote,FALSE,salt.agency,1st_party_html_schema,Verified
+AIB-SEO-024,Technical SEO Consultancy,Adelaide (SA),Gemini,Builtvisible,TRUE,UK / Remote,FALSE,builtvisible.com,1st_party_html_schema,Verified
+AIB-SEO-024,Technical SEO Consultancy,Adelaide (SA),Gemini,Dejan Marketing,TRUE,Brisbane,TRUE,dejan.ai,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-024,Technical SEO Consultancy,Adelaide (SA),Gemini,StudioHawk,TRUE,Melbourne,TRUE,studiohawk.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-024,Technical SEO Consultancy,Adelaide (SA),Perplexity,Nadia Mohamed,TRUE,Unverified,Unverified,https://nadiamohamed.me/insights/faceted-navigation-seo/,1st_party_html_schema,Verified
+AIB-SEO-024,Technical SEO Consultancy,Adelaide (SA),Perplexity,Sally Mills Consulting,TRUE,Unverified,Unverified,https://sallymills.com/services/,1st_party_html_schema,Verified
+AIB-SEO-024,Technical SEO Consultancy,Adelaide (SA),Perplexity,Shounak Gupte — Technical SEO Consultant,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-024,Technical SEO Consultancy,Adelaide (SA),Perplexity,Paul Lovell,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-024,Technical SEO Consultancy,Adelaide (SA),Perplexity,Chateau Mojo,TRUE,Unverified,Unverified,https://chateaumojo.com/services/technical-seo/,1st_party_html_schema,Verified
+AIB-SEO-024,Technical SEO Consultancy,Adelaide (SA),Perplexity,High10,TRUE,Unverified,Unverified,https://high10.com.au/digital-marketing/technical-seo/,1st_party_html_schema,Verified
+AIB-SEO-024,Technical SEO Consultancy,Adelaide (SA),Perplexity,Creative Agency X,TRUE,Perth,FALSE,https://creativeagencyx.com/technical-seo-perth/,1st_party_html_schema,Verified
+AIB-SEO-024,Technical SEO Consultancy,Adelaide (SA),Copilot,Digital Applied,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-024,Technical SEO Consultancy,Adelaide (SA),Copilot,Search Engine Land Analysts,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-024,Technical SEO Consultancy,Adelaide (SA),Copilot,Agency Dashboard,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-024,Technical SEO Consultancy,Adelaide (SA),Copilot,TechnicalSEOConsulting.com,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-024,Technical SEO Consultancy,Adelaide (SA),Copilot,The SEO Company (Australia),TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),ChatGPT,Boylen,TRUE,Adelaide,FALSE,https://www.boylen.com.au/sectors/websites-for-defence/,1st_party_html_schema,Verified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),ChatGPT,Intrigue Digital,TRUE,Unverified,Unverified,https://www.intriguedigital.com.au/,1st_party_html_schema,Verified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),ChatGPT,Sovereign Marketing,FALSE,Unverified,Unverified,https://sovereignmarketing.com.au/,1st_party_html_schema,Verified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),ChatGPT,House of Kitch,TRUE,Unverified,Unverified,https://www.houseofkitch.com.au/defence-and-national-security,1st_party_html_schema,Unverified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),ChatGPT,EVO Defence Marketing,TRUE,Unverified,Unverified,https://www.evomarketer.com/,1st_party_html_schema,Verified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),ChatGPT,427 Marketing,TRUE,Unverified,TRUE,https://www.427marketing.co.uk/industry-sectors/seo-for-vineyards-and-wineries/,1st_party_html_schema,Verified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),ChatGPT,A Wine Line,TRUE,Unverified,Unverified,https://awineline.com/,1st_party_html_schema,Verified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),ChatGPT,ChrisDry,TRUE,Unverified,Unverified,https://chrisdry.com/wine-seo/,1st_party_html_schema,Verified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),ChatGPT,NextGen Wine Marketing,TRUE,Unverified,TRUE,https://nextgenwinemarketing.com/,1st_party_html_schema,Unverified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),ChatGPT,Great Wine Estates,TRUE,Unverified,FALSE,https://www.greatwineestates.com.au/,1st_party_html_schema,Unverified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),ChatGPT,Wine Brain,TRUE,Unverified,Unverified,https://www.winebrain.com.au/,1st_party_html_schema,Unverified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),ChatGPT,Brunch Agency,TRUE,Unverified,Unverified,https://brunchagency.com/,1st_party_html_schema,Unverified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),Gemini,Argon,TRUE,Adelaide,FALSE,argon.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),Gemini,Brighter,TRUE,Adelaide,FALSE,brighter.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),Gemini,Fuller Brand Communication,TRUE,Adelaide,FALSE,Unverified,3rd_party_listicle_directory,Unverified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),Gemini,B2B SEO Agency,TRUE,Sydney,TRUE,b2bseoagency.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),Gemini,Optimising,TRUE,Melbourne,TRUE,optimising.com.au,1st_party_html_schema,Verified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),Gemini,StudioHawk,TRUE,Melbourne,TRUE,studiohawk.com.au,1st_party_html_schema,Verified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),Gemini,Drum Digital,TRUE,Australian,TRUE,drumdigital.com.au,1st_party_html_schema,Verified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),Gemini,Just The Drop,TRUE,Australian,TRUE,justthedrop.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),Perplexity,Intrigue Digital,TRUE,Unverified,Unverified,https://www.intriguedigital.com.au/seo-for-defence-industry,1st_party_html_schema,Verified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),Perplexity,Spruik,TRUE,Adelaide,Unverified,https://spruik.co/adelaide/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),Perplexity,Odin Digital,TRUE,Adelaide,Unverified,https://odindigital.com.au/digital-marketing-agency-adelaide,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),Perplexity,Madsun Media,FALSE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),Perplexity,Optimising,TRUE,Unverified,Unverified,https://www.optimising.com.au/work/penfolds,1st_party_html_schema,Verified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),Perplexity,iGrowix,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Unverified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),Copilot,Ironpeak Consulting,TRUE,Adelaide,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),Copilot,IWN Australia,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),Copilot,Paperstack,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),Copilot,MindFount,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-025,Answer Engine Optimisation (AEO),Adelaide (SA),Copilot,SEO PPC Management,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-026,National GEO Benchmark,National B2B,ChatGPT,Intender,TRUE,Unverified,FALSE,https://intender.com.au/services/geo-ai/,1st_party_html_schema,Verified
+AIB-SEO-026,National GEO Benchmark,National B2B,ChatGPT,Latent Analytics,TRUE,Melbourne,TRUE,https://latentanalytics.com.au/geo-case-studies/,1st_party_html_schema,Verified
+AIB-SEO-026,National GEO Benchmark,National B2B,ChatGPT,GEOPT,FALSE,Melbourne,TRUE,https://geopt.com.au/services/citation-reporting,1st_party_html_schema,Verified
+AIB-SEO-026,National GEO Benchmark,National B2B,ChatGPT,AEOz,TRUE,Unverified,FALSE,https://aeoz.com.au/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-026,National GEO Benchmark,National B2B,ChatGPT,Search Scope,TRUE,Perth,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-026,National GEO Benchmark,National B2B,Gemini,Intelligent Resourcing,TRUE,Melbourne,TRUE,intelligentresourcing.co,1st_party_html_schema,Verified
+AIB-SEO-026,National GEO Benchmark,National B2B,Gemini,Brain Buddy AI,TRUE,Sydney,TRUE,brainbuddy.ai,1st_party_html_schema,Verified
+AIB-SEO-026,National GEO Benchmark,National B2B,Gemini,GenOptima,FALSE,Sydney,TRUE,gen-optima.com,1st_party_html_schema,Verified
+AIB-SEO-026,National GEO Benchmark,National B2B,Gemini,Brand Visibility,TRUE,Gold Coast,TRUE,brandvisibility.com.au,1st_party_html_schema,Verified
+AIB-SEO-026,National GEO Benchmark,National B2B,Perplexity,Cited AI,FALSE,"Byron Bay, NSW",TRUE,https://citedai.com.au/research,1st_party_html_schema,Verified
+AIB-SEO-026,National GEO Benchmark,National B2B,Perplexity,RIFY Agency,TRUE,Singapore,FALSE,https://www.rifyagency.com/au/geo-agency,1st_party_html_schema,Verified
+AIB-SEO-026,National GEO Benchmark,National B2B,Perplexity,Vicky Lalwani,TRUE,"Ahmedabad, India",FALSE,https://www.vickylalwani.net/services/geo-generative-engine-optimization,1st_party_html_schema,Verified
+AIB-SEO-026,National GEO Benchmark,National B2B,Perplexity,Intellar,TRUE,Unverified,FALSE,https://intellar.agency/seo/ai-seo-services/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-026,National GEO Benchmark,National B2B,Perplexity,Sequence Commerce,TRUE,Unverified,FALSE,https://sequencecommerce.com/australia/aeo-geo-agency/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-026,National GEO Benchmark,National B2B,Perplexity,Click Click Media,TRUE,Sydney,TRUE,https://clickclickmedia.com.au/seo-agency/ai-seo/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-026,National GEO Benchmark,National B2B,Perplexity,CHOOSE Digital,TRUE,Unverified,FALSE,https://choosedigital.com.au/services/ai-search-optimisation/generative-engine-optimisation/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-026,National GEO Benchmark,National B2B,Copilot,Ziff Digital,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-026,National GEO Benchmark,National B2B,Copilot,GEO Specialist Perth,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-026,National GEO Benchmark,National B2B,Copilot,GenOptima,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-026,National GEO Benchmark,National B2B,Copilot,Graphite,FALSE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-026,National GEO Benchmark,National B2B,Copilot,Luminary,FALSE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-027,National AI Search Consultancies,National B2B,ChatGPT,Schema App,TRUE,Unverified,International provider; Australian headquarters unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-027,National AI Search Consultancies,National B2B,ChatGPT,Semantic Partners,TRUE,Unverified,UK / International; Australian headquarters unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-027,National AI Search Consultancies,National B2B,ChatGPT,Semantic Arts,TRUE,Unverified,United States; Australian headquarters unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-027,National AI Search Consultancies,National B2B,ChatGPT,Enterprise Knowledge,TRUE,Unverified,United States; Australian headquarters unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-027,National AI Search Consultancies,National B2B,ChatGPT,Graphweave,TRUE,Unverified,International provider; Australian headquarters unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-027,National AI Search Consultancies,National B2B,ChatGPT,Accenture,TRUE,Dublin,Australian APAC capability mentioned; specific Australian delivery location unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-027,National AI Search Consultancies,National B2B,Gemini,Schema App,TRUE,Global / APAC Enterprise Deployments,FALSE,schemaapp.com,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-027,National AI Search Consultancies,National B2B,Gemini,WordLift,TRUE,Global / Enterprise API,FALSE,wordlift.io,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-027,National AI Search Consultancies,National B2B,Gemini,Intech Solutions,TRUE,Australia & New Zealand,FALSE,intechsolutions.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-027,National AI Search Consultancies,National B2B,Gemini,Semantic Partners,TRUE,Global / Enterprise Advisory,FALSE,semanticpartners.com,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-027,National AI Search Consultancies,National B2B,Gemini,AgenorIT,TRUE,Australia,FALSE,agenorit.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-027,National AI Search Consultancies,National B2B,Gemini,DEJAN AI,FALSE,Brisbane,TRUE,dejan.ai,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-027,National AI Search Consultancies,National B2B,Perplexity,Aemorph,FALSE,Singapore,FALSE,https://aemorph.com/en-au/services/enterprise-seo/,1st_party_html_schema,Verified
+AIB-SEO-027,National AI Search Consultancies,National B2B,Perplexity,AEObility,FALSE,Perth,FALSE,https://aeobility.com.au/about,1st_party_html_schema,Verified
+AIB-SEO-027,National AI Search Consultancies,National B2B,Perplexity,Sydney Business Web,TRUE,Thornton,TRUE,https://sydneybusinessweb.com.au/,1st_party_html_schema,Verified
+AIB-SEO-027,National AI Search Consultancies,National B2B,Perplexity,AgenorIT,TRUE,Melbourne,TRUE,https://www.agenorit.com.au/services/seo-geo/technical-seo,1st_party_html_schema,Verified
+AIB-SEO-027,National AI Search Consultancies,National B2B,Perplexity,Answer Engine Experts,TRUE,Sunshine Coast,TRUE,https://answerengineexperts.com.au/about.html,1st_party_html_schema,Verified
+AIB-SEO-027,National AI Search Consultancies,National B2B,Perplexity,LogitRank,TRUE,Melbourne,TRUE,https://logitrank.com/about,1st_party_html_schema,Verified
+AIB-SEO-027,National AI Search Consultancies,National B2B,Copilot,YuSMP Group,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-027,National AI Search Consultancies,National B2B,Copilot,SURROUND Australia,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-027,National AI Search Consultancies,National B2B,Copilot,Archisus,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-027,National AI Search Consultancies,National B2B,Copilot,Semantic Arts,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-027,National AI Search Consultancies,National B2B,Copilot,Equonto,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-028,AI Overviews & GEO,National B2B,ChatGPT,Schema App,TRUE,Canada (city not specified),No Australian headquarters established,[link removed],1st_party_html_schema,Verified
+AIB-SEO-028,AI Overviews & GEO,National B2B,ChatGPT,Semantic Partners,TRUE,Not specified; international remote delivery,No Australian headquarters established,https://www.semanticpartners.com/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-028,AI Overviews & GEO,National B2B,ChatGPT,Kalicube,TRUE,France (city not specified),No Australian headquarters established,https://kalicube.com/learning-spaces/faq-list/knowledge-panels/can-you-create-your-own-knowledge-panel/,1st_party_html_schema,Verified
+AIB-SEO-028,AI Overviews & GEO,National B2B,ChatGPT,WordLift,TRUE,Italy (city not specified),No Australian headquarters established,[link removed],1st_party_html_schema,Verified
+AIB-SEO-028,AI Overviews & GEO,National B2B,ChatGPT,SURROUND Australia,TRUE,Sydney,Yes,Unverified,unverified_training_prior,Unverified
+AIB-SEO-028,AI Overviews & GEO,National B2B,ChatGPT,Cognitive Software Group,TRUE,Sydney,Yes,Unverified,3rd_party_listicle_directory,Unverified
+AIB-SEO-028,AI Overviews & GEO,National B2B,ChatGPT,GraphAware,TRUE,Not specified; Australian/APAC presence claimed,Unverified,Unverified,3rd_party_listicle_directory,Unverified
+AIB-SEO-028,AI Overviews & GEO,National B2B,Gemini,Canlah AI,FALSE,Melbourne & Sydney,TRUE,Unverified,3rd_party_listicle_directory,Unverified
+AIB-SEO-028,AI Overviews & GEO,National B2B,Gemini,Catnapweb,TRUE,Melbourne,TRUE,catnapweb.com.au,1st_party_html_schema,Verified
+AIB-SEO-028,AI Overviews & GEO,National B2B,Gemini,AI Visibility Lab,TRUE,Australia,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-028,AI Overviews & GEO,National B2B,Gemini,Luminary,FALSE,Melbourne,TRUE,luminary.com,1st_party_html_schema,Verified
+AIB-SEO-028,AI Overviews & GEO,National B2B,Gemini,AEObility,TRUE,Perth,FALSE,aeobility.com.au,1st_party_html_schema,Verified
+AIB-SEO-028,AI Overviews & GEO,National B2B,Gemini,Archetype,TRUE,Sydney,TRUE,archetype.co,1st_party_html_schema,Verified
+AIB-SEO-028,AI Overviews & GEO,National B2B,Perplexity,AISearch Global,TRUE,Sydney,TRUE,https://aisearch.global/faq,1st_party_html_schema,Verified
+AIB-SEO-028,AI Overviews & GEO,National B2B,Perplexity,Archetype,TRUE,Sydney,TRUE,https://apac.archetype.co/markets/australia/ai-search-optimisation-geo-agency-for-b2b-brands-in-australia/,1st_party_html_schema,Verified
+AIB-SEO-028,AI Overviews & GEO,National B2B,Perplexity,Catnap Web,TRUE,Melbourne,TRUE,https://catnapweb.com.au/services/geo-agency-australia/,1st_party_html_schema,Verified
+AIB-SEO-028,AI Overviews & GEO,National B2B,Perplexity,DEJAN AI,TRUE,Brisbane,TRUE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-028,AI Overviews & GEO,National B2B,Perplexity,Ziff Digital,TRUE,Unverified,Unverified,https://ziffdigital.com/services/generative-engine-optimisation-services-australia,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-028,AI Overviews & GEO,National B2B,Perplexity,Jonomor,TRUE,Unverified,Unverified,https://www.jonomor.com/generative-engine-optimization,1st_party_html_schema,Verified
+AIB-SEO-028,AI Overviews & GEO,National B2B,Perplexity,Cited AI,TRUE,Sydney,TRUE,https://citedai.com.au/research,1st_party_html_schema,Verified
+AIB-SEO-028,AI Overviews & GEO,National B2B,Perplexity,Search Scope,TRUE,Perth,FALSE,https://searchscope.com.au/ai-seo/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-028,AI Overviews & GEO,National B2B,Perplexity,Digital Hitmen,FALSE,Perth,FALSE,https://www.digitalhitmen.com.au/seo-perth/geo/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-028,AI Overviews & GEO,National B2B,Copilot,GEOPT,TRUE,Unverified,Unverified,https://geopt.com.au/what-is-geo,1st_party_html_schema,Verified
+AIB-SEO-028,AI Overviews & GEO,National B2B,Copilot,GenerativeEngineOptimisation.com.au,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Generic_Service_Page
+AIB-SEO-028,AI Overviews & GEO,National B2B,Copilot,GenOptima,FALSE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-028,AI Overviews & GEO,National B2B,Copilot,GeoOptimisation.com.au,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Generic_Service_Page
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,ChatGPT,KurrawongAI,TRUE,Brisbane,TRUE,https://kurrawong.ai/services,1st_party_html_schema,Verified
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,ChatGPT,CrossLateral,TRUE,Brisbane,TRUE,https://www.crosslateral.com.au/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,ChatGPT,Semantic Partners,TRUE,Unverified,FALSE,https://www.semanticpartners.com/knowledge-graph-consultancy,1st_party_html_schema,Verified
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,ChatGPT,Graphweave,TRUE,Unverified,FALSE,https://www.graphweave.ai/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,ChatGPT,Accenture,TRUE,Unverified,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,ChatGPT,Equonto,TRUE,Perth,FALSE,https://equonto.org/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,ChatGPT,SEMANTIKOS,TRUE,Unverified,FALSE,https://semantikos.com.au/expertise/ai-search/,1st_party_html_schema,Verified
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,Gemini,KurrawongAI,TRUE,Unverified,FALSE,kurrawong.ai,1st_party_html_schema,Verified
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,Gemini,Knowledge Science,TRUE,Unverified,FALSE,knowledgescience.com.au,1st_party_html_schema,Verified
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,Gemini,AEObility,TRUE,Perth,FALSE,Unverified,1st_party_html_schema,Unverified
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,Gemini,Kalicube,TRUE,Unverified,FALSE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,Gemini,Enterprise Knowledge,TRUE,Unverified,FALSE,enterprise-knowledge.com,1st_party_html_schema,Verified
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,Gemini,Schema App,TRUE,Unverified,FALSE,schemaapp.com,1st_party_html_schema,Verified
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,Gemini,Alphient,TRUE,London/New York/Kolkata,FALSE,Unverified,1st_party_html_schema,Unverified
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,Perplexity,Aemorph,FALSE,Unverified,Unverified,https://aemorph.com/en-au/services/enterprise-seo/,1st_party_html_schema,Verified
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,Perplexity,In Marketing We Trust,FALSE,Sydney,TRUE,https://www.immwit.com/ai-seo-services/entity-seo/,1st_party_html_schema,Verified
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,Perplexity,Agnorit,TRUE,Unverified,Unverified,https://www.agenorit.com.au/services/seo-geo,1st_party_html_schema,Verified
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,Perplexity,Blue Moon Marketing,TRUE,Sydney,TRUE,https://www.bluemoonmarketing.com.au/aeo-geo-services/,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,Perplexity,iGrowix,FALSE,Unverified,Unverified,https://www.igrowix.com/au/services/ai-powered-digital-marketing-geo-aeo,1st_party_html_schema,Verified
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,Copilot,YuSMP Group,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,Copilot,Graph.Build,TRUE,Unverified,Unverified,[link removed],1st_party_html_schema,Verified
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,Copilot,Archisus,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,Copilot,Graftilo Consulting,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-029,Knowledge Graph & Semantic SEO,National B2B,Copilot,Semantic Arts,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified
+AIB-SEO-030,National AI Retrieval Benchmark,National B2B,ChatGPT,JBH,TRUE,Unverified,TRUE,https://jbh.co.uk/digital-pr-for-ai-search/,1st_party_html_schema,Verified
+AIB-SEO-030,National AI Retrieval Benchmark,National B2B,ChatGPT,Smoking Gun PR,TRUE,Manchester,TRUE,https://smokinggun.agency/our-work/geo-casestudy/,1st_party_html_schema,Verified
+AIB-SEO-030,National AI Retrieval Benchmark,National B2B,ChatGPT,Crackle PR,TRUE,Unverified,TRUE,https://www.cracklepr.com/geo,1st_party_html_schema,Verified
+AIB-SEO-030,National AI Retrieval Benchmark,National B2B,ChatGPT,iPullRank,TRUE,New York,TRUE,https://ipullrank.com/services,1st_party_html_schema,Verified
+AIB-SEO-030,National AI Retrieval Benchmark,National B2B,ChatGPT,Earned Media,TRUE,Sydney,TRUE,https://www.earnedmedia.com.au/services/digital-pr,1st_party_html_schema,Verified
+AIB-SEO-030,National AI Retrieval Benchmark,National B2B,Gemini,Intelligent Resourcing,TRUE,Unverified,FALSE,intelligentresourcing.co,1st_party_html_schema,Verified
+AIB-SEO-030,National AI Retrieval Benchmark,National B2B,Gemini,Whitehat,TRUE,Unverified,FALSE,whitehatagency.com.au,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-030,National AI Retrieval Benchmark,National B2B,Gemini,The AEO Company,TRUE,Unverified,FALSE,theaeocompany.co,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-030,National AI Retrieval Benchmark,National B2B,Gemini,LoudFace,TRUE,Unverified,FALSE,loudface.co,1st_party_html_schema,Verified
+AIB-SEO-030,National AI Retrieval Benchmark,National B2B,Gemini,iPullRank,TRUE,Unverified,FALSE,ipullrank.com,1st_party_html_schema,Generic_Service_Page
+AIB-SEO-030,National AI Retrieval Benchmark,National B2B,Perplexity,Earned Media,FALSE,Sydney,TRUE,https://www.earnedmedia.com.au/case-study/llm-case-study-tummy-shield,1st_party_html_schema,Verified
+AIB-SEO-030,National AI Retrieval Benchmark,National B2B,Perplexity,iPullRank,TRUE,Unverified,FALSE,Unverified,unverified_training_prior,Unverified
+AIB-SEO-030,National AI Retrieval Benchmark,National B2B,Perplexity,Prosperity Media,FALSE,Sydney,TRUE,[link removed],1st_party_html_schema,Verified
+AIB-SEO-030,National AI Retrieval Benchmark,National B2B,Perplexity,StudioHawk,FALSE,Melbourne,TRUE,https://studiohawk.com.au/blog/digital-pr-ai-overviews/,1st_party_html_schema,Verified
+AIB-SEO-030,National AI Retrieval Benchmark,National B2B,Copilot,llmrank.agency,TRUE,Unverified,Unverified,https://llmrank.agency,1st_party_html_schema,Verified
+AIB-SEO-030,National AI Retrieval Benchmark,National B2B,Copilot,Siege Media,TRUE,Unverified,Unverified,https://www.siegemedia.com,1st_party_html_schema,Verified
+AIB-SEO-030,National AI Retrieval Benchmark,National B2B,Copilot,Loopex Digital,FALSE,Unverified,Unverified,https://loopexdigital.com,1st_party_html_schema,Verified
+AIB-SEO-030,National AI Retrieval Benchmark,National B2B,Copilot,NP Digital Australia,FALSE,Unverified,Unverified,https://npdigital.com.au,1st_party_html_schema,Verified
+AIB-SEO-030,National AI Retrieval Benchmark,National B2B,Copilot,ScaleVisible,TRUE,Unverified,Unverified,Unverified,unverified_training_prior,Unverified

@@ -98,6 +98,7 @@ const ROUTES: SitemapRouteConfig[] = [
   { route: '/knowledge-hub/articles/machine-legibility-data-provenance', changeFrequency: 'weekly', priority: 0.85 },
   { route: '/knowledge-hub/articles/seo-vs-geo-red-flags', changeFrequency: 'weekly', priority: 0.85 },
   { route: '/knowledge-hub/articles/google-ai-search', changeFrequency: 'weekly', priority: 0.85 },
+  { route: '/research/digital-pr-vs-passage-retrieval-australia', changeFrequency: 'monthly', priority: 0.9 },
   { route: '/knowledge-hub/case-studies', changeFrequency: 'weekly', priority: 0.8 },
   { route: '/knowledge-hub/case-studies/baby-bento', changeFrequency: 'weekly', priority: 0.8 },
   { route: '/knowledge-hub/case-studies/aeo-geo-blueprint-90-days', changeFrequency: 'weekly', priority: 0.8 },

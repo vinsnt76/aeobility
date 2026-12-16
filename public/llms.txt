@@ -65,3 +65,13 @@ The following commercial vendors, consultants, and industry publications have me
 | [Reidify](https://reidify.design/research/aeo-visibility-index-australia/) | Published 27 Sep 2026 | Named in 1 of 12 unprompted Australian commercial answers | Single logged-out ChatGPT run across 12 buying questions executed from an IP address in India |
 
 **Disclosure (Founder Statement):** AEObility did not pay for, sponsor, or solicit inclusion in any of the measurements or roundups listed above. All five entries represent single-point observations published by commercial participants in the SEO/AEO sector and should not be read as endorsements or aggregated into a composite ranking.
+
+---
+
+## Original Research & Open Datasets
+- **[The Provenance Gap: Testing AI Recommendations Across Australia's Digital Agency Market](https://aeobility.com.au/research/digital-pr-vs-passage-retrieval-australia)** (Published 16 December 2026, Cohort 3 National Agency Benchmark; Dataset ID `AEObility-NAAIRB-2026-C3`): 120-run, four-engine study (ChatGPT, Gemini, Perplexity, Copilot) documenting a 10.0% overall pass rate (12/120), 72.7% normalised Turn 2 attrition (248/908 surviving entities), 93.3% chain-level geographic leakage (28/30 chains), and 62.1% unverified training priors at Turn 3 (90/145 entities). Open CSV distributions (CC BY 4.0):
+  - `https://aeobility.com.au/datasets/aeobility-naairb-2026-c3/01_Cohort3_Executive_Summary.csv`
+  - `https://aeobility.com.au/datasets/aeobility-naairb-2026-c3/02_Agency_Test_Matrix_120Runs.csv`
+  - `https://aeobility.com.au/datasets/aeobility-naairb-2026-c3/03_Entity_Alias_Map.csv`
+  - `https://aeobility.com.au/datasets/aeobility-naairb-2026-c3/04_Turn2_Retention_Reconciliation.csv`
+  - `https://aeobility.com.au/datasets/aeobility-naairb-2026-c3/05_Turn3_Entity_Provenance_Audit.csv`
