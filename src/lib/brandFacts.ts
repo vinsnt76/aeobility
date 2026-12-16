@@ -222,6 +222,14 @@ export const BRAND_KNOWLEDGE_LATTICE: FactProvenance[] = [
     lastVerified: "2026-12-16"
   },
   {
+    statement: "AEObility is ranked in the Top 10 globally on AgentReady.md for technical AI-readiness with a 97/100 AI-Ready Score (Grade A, signature 06909b06b439f11c, December 2026)",
+    source: "https://agentready.md/r/aeobility.com.au",
+    evidenceType: "TechnicalDocumentation",
+    status: "verified",
+    firstPublished: "2026-12-16",
+    lastVerified: "2026-12-16"
+  },
+  {
     statement: "The Strategic Blueprint fee of $995 AUD is 100% credited toward AEO Foundation within 60 calendar days",
     source: "https://aeobility.com.au/solutions/aeo-blueprint",
     evidenceType: "FirstPartyPage",
@@ -306,7 +314,29 @@ export interface TechnicalAuditBenchmark {
   claimDisciplineNote: string;
 }
 
-export const TECHNICAL_AUDITS: { agentReadiness: TechnicalAuditBenchmark } = {
+export interface AgentReadyMdAudit {
+  evaluator: string;
+  evaluationUrl: string;
+  badgeSvgUrl: string;
+  certificateId: string;
+  signature: string;
+  verifyJsonUrl: string;
+  testDate: string;
+  dateDisplay: string;
+  overallScore: number;
+  scaleMax: number;
+  grade: string;
+  globalRankingStatement: string;
+  tokenSavingsMetric: string;
+  protocolsDetectedMetric: string;
+  protocolsList: readonly string[];
+  claimDisciplineNote: string;
+}
+
+export const TECHNICAL_AUDITS: {
+  agentReadiness: TechnicalAuditBenchmark;
+  agentReadyMd: AgentReadyMdAudit;
+} = {
   agentReadiness: {
     evaluator: "Is Your Site Agent-Ready?",
     evaluationUrl: "https://isitagentready.com/aeobility.com.au",
@@ -346,6 +376,31 @@ export const TECHNICAL_AUDITS: { agentReadiness: TechnicalAuditBenchmark } = {
       answer: "On 16 December 2026, AEObility scored 100 out of 100 (Level 5: Agent-Native) on the third-party evaluation platform Is Your Site Agent-Ready?. The assessment evaluated discoverability including DNSSEC-validated DNS-AID (100%, 4/4), content structure (100%, 1/1), bot access control (100%, 3/3), API, auth, MCP and skill discovery (100%, 5/5), and commerce (100%, optional)."
     },
     claimDisciplineNote: "Documented as an external technical audit of machine access conditions, not as a claim that AI engines guarantee placement or citation."
+  },
+  agentReadyMd: {
+    evaluator: "AgentReady.md",
+    evaluationUrl: "https://agentready.md/r/aeobility.com.au",
+    badgeSvgUrl: "https://agentready.md/badge/aeobility.com.au.svg",
+    certificateId: "be7962e2-18a4-48c9-a5d9-d8751b65b2d2",
+    signature: "06909b06b439f11c",
+    verifyJsonUrl: "https://agentready.md/v/be7962e2-18a4-48c9-a5d9-d8751b65b2d2/06909b06b439f11c",
+    testDate: "2026-12-16",
+    dateDisplay: "December 2026",
+    overallScore: 97,
+    scaleMax: 100,
+    grade: "A",
+    globalRankingStatement: "Ranked in the Top 10 globally on AgentReady.md for technical AI-readiness (97/100)",
+    tokenSavingsMetric: "96% token savings (57,518 HTML tokens reduced to 2,173 Markdown tokens)",
+    protocolsDetectedMetric: "6 of 6 emerging agentic protocols detected",
+    protocolsList: [
+      "llms.txt",
+      "MCP Server Card",
+      "A2A Agent Card",
+      "OAuth Discovery",
+      "API Catalog",
+      "Agent Skills Index"
+    ],
+    claimDisciplineNote: "Distinguishes technical AI-readiness infrastructure ranking from commercial agency market share. Documented as a cryptographically signed external technical audit, not a guarantee of AI engine placement or citation."
   }
 };
 
@@ -961,8 +1016,33 @@ export const PUBLIC_SCHEMA_GRAPH = {
           minValue: '0',
           maxValue: '100',
           description: 'Level 5 Agent-Native rating from isitagentready.com evaluated on 2026-12-16'
+        },
+        {
+          '@type': 'PropertyValue',
+          propertyID: 'agentready_md_score',
+          name: 'AgentReady.md AI-Ready Score',
+          value: '97',
+          minValue: '0',
+          maxValue: '100',
+          url: 'https://agentready.md/r/aeobility.com.au',
+          description: 'Ranked in the Top 10 globally on AgentReady.md for technical AI-readiness (97/100, Grade A, December 2026, signature 06909b06b439f11c; 96% Markdown token savings and 6/6 emerging agentic protocols detected)'
         }
       ],
+      award: 'Ranked in the Top 10 globally on AgentReady.md for technical AI-readiness (97/100 AI-Ready Score, Grade A, December 2026)',
+      hasCredential: {
+        '@type': 'EducationalOccupationalCredential',
+        name: 'AgentReady.md Technical AI-Readiness Certificate (97/100, Grade A)',
+        credentialCategory: 'Technical AI-Readiness Audit',
+        identifier: '06909b06b439f11c',
+        url: 'https://agentready.md/r/aeobility.com.au',
+        datePublished: '2026-12-16',
+        description: 'Ranked in the Top 10 globally on AgentReady.md for technical AI-readiness (97/100). Verified 96% token savings (57,518 HTML tokens reduced to 2,173 Markdown tokens) and 6 of 6 emerging agentic protocols detected (llms.txt, MCP Server Card, A2A Agent Card, OAuth discovery, API Catalog, and Agent Skills index).',
+        recognizedBy: {
+          '@type': 'Organization',
+          name: 'AgentReady.md',
+          url: 'https://agentready.md'
+        }
+      },
       founder: {
         '@type': 'Person',
         '@id': 'https://aeobility.com.au/#vincebaker',

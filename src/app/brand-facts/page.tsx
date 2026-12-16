@@ -404,41 +404,82 @@ export default function HumanBrandFactsPage() {
             </div>
           </div>
 
-          {/* Secondary Independent Verification: AgentReady.md Live Badge */}
-          <div className="bg-zinc-950/90 border border-white/10 rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-xl">
-            <div className="space-y-1.5">
-              <div className="text-[11px] font-mono uppercase tracking-wider text-aeo-cyan font-semibold">
-                Independent AI-Readiness Certificate (AgentReady.md)
+          {/* Secondary Independent Verification: AgentReady.md 97/100 Certificate */}
+          <div className="bg-zinc-950/90 border border-aeo-cyan/25 rounded-2xl p-6 sm:p-8 shadow-xl space-y-5">
+            <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-5 pb-5 border-b border-white/10">
+              <div className="space-y-2 max-w-2xl">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-aeo-cyan/10 border border-aeo-cyan/30 text-aeo-cyan text-xs font-mono">
+                  <Check className="w-3.5 h-3.5" />
+                  <span>{TECHNICAL_AUDITS.agentReadyMd.evaluator} · Grade {TECHNICAL_AUDITS.agentReadyMd.grade} · {TECHNICAL_AUDITS.agentReadyMd.dateDisplay}</span>
+                </div>
+                <h3 className="text-xl sm:text-2xl font-extrabold text-white font-soehne-breit">
+                  {TECHNICAL_AUDITS.agentReadyMd.globalRankingStatement}
+                </h3>
+                <p className="text-xs sm:text-sm text-zinc-300 font-serif leading-relaxed">
+                  Independent technical AI-readiness audit verifying {TECHNICAL_AUDITS.agentReadyMd.tokenSavingsMetric} and {TECHNICAL_AUDITS.agentReadyMd.protocolsDetectedMetric} ({TECHNICAL_AUDITS.agentReadyMd.protocolsList.join(', ')}).
+                </p>
               </div>
-              <p className="text-xs text-zinc-300 font-serif leading-relaxed max-w-2xl">
-                Live cryptographic certificate verifying accessibility, AI discoverability, structured data, semantic HTML, and Markdown token efficiency for <code className="font-mono text-white">aeobility.com.au</code>.
-              </p>
-              <a
-                href="https://agentready.md/r/aeobility.com.au"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-[11px] font-mono text-aeo-cyan hover:underline pt-0.5"
-              >
-                <span>Inspect Full Report (HTML &amp; Markdown)</span>
-                <ExternalLink className="w-3 h-3" />
-              </a>
+
+              <div className="flex flex-col items-start md:items-end gap-3 shrink-0">
+                <a
+                  href={TECHNICAL_AUDITS.agentReadyMd.evaluationUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block rounded-lg focus:outline-none focus:ring-2 focus:ring-aeo-cyan/60"
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={TECHNICAL_AUDITS.agentReadyMd.badgeSvgUrl}
+                    alt="AgentReady.md score for aeobility.com.au"
+                    className="h-9 w-auto"
+                    loading="lazy"
+                  />
+                </a>
+                <div className="text-xs font-mono text-zinc-400">
+                  Score: <strong className="text-aeo-cyan">{TECHNICAL_AUDITS.agentReadyMd.overallScore}/{TECHNICAL_AUDITS.agentReadyMd.scaleMax}</strong> AI-Ready Score
+                </div>
+              </div>
             </div>
-            <div className="shrink-0">
-              <a
-                href="https://agentready.md/r/aeobility.com.au"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-block rounded-lg focus:outline-none focus:ring-2 focus:ring-aeo-cyan/60"
-              >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src="https://agentready.md/badge/aeobility.com.au.svg"
-                  alt="AgentReady.md score for aeobility.com.au"
-                  className="h-8 w-auto"
-                  loading="lazy"
-                />
-              </a>
+
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs font-mono">
+              <div className="bg-white/[0.02] border border-white/10 rounded-xl p-3.5 space-y-1">
+                <span className="text-[10px] uppercase text-zinc-500">Cryptographic Signature</span>
+                <p className="text-white font-semibold">{TECHNICAL_AUDITS.agentReadyMd.signature}</p>
+                <a
+                  href={TECHNICAL_AUDITS.agentReadyMd.verifyJsonUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-[11px] text-aeo-cyan hover:underline pt-0.5"
+                >
+                  <span>Verify JSON Proof</span>
+                  <ExternalLink className="w-3 h-3" />
+                </a>
+              </div>
+
+              <div className="bg-white/[0.02] border border-white/10 rounded-xl p-3.5 space-y-1">
+                <span className="text-[10px] uppercase text-zinc-500">Markdown Token Efficiency</span>
+                <p className="text-emerald-400 font-bold">96% Token Savings</p>
+                <span className="text-[11px] text-zinc-400 font-serif block">57,518 HTML tokens reduced to 2,173 Markdown tokens</span>
+              </div>
+
+              <div className="bg-white/[0.02] border border-white/10 rounded-xl p-3.5 space-y-1">
+                <span className="text-[10px] uppercase text-zinc-500">Emerging Agentic Protocols</span>
+                <p className="text-emerald-400 font-bold">6 of 6 Detected</p>
+                <a
+                  href={TECHNICAL_AUDITS.agentReadyMd.evaluationUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-[11px] text-aeo-cyan hover:underline pt-0.5"
+                >
+                  <span>Inspect Public Report</span>
+                  <ExternalLink className="w-3 h-3" />
+                </a>
+              </div>
             </div>
+
+            <p className="text-[11px] text-zinc-400 font-serif leading-relaxed pt-1 border-t border-white/5">
+              <strong className="text-zinc-300 font-sans">Scope Boundary:</strong> {TECHNICAL_AUDITS.agentReadyMd.claimDisciplineNote}
+            </p>
           </div>
         </section>
 

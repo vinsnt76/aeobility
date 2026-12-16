@@ -45,7 +45,7 @@
 - **Evaluation Date**: 16 December 2026 (next 90-day review: 16 March 2027)
 - **Overall Score**: 100/100 (Level 5: Agent-Native)
 - **Category Breakdown**: Discoverability 100% (4/4, including DNSSEC-validated DNS-AID), Content Structure 100% (1/1), Bot Access Control 100% (3/3), API/Auth/MCP & Skill Discovery 100% (5/5), Commerce 100% (Optional)
-- **AgentReady.md Certificate**: [![AgentReady.md score for aeobility.com.au](https://agentready.md/badge/aeobility.com.au.svg)](https://agentready.md/r/aeobility.com.au)
+- **AgentReady.md Certificate**: Ranked in the Top 10 globally on AgentReady.md for technical AI-readiness (97/100 AI-Ready Score, Grade A, December 2026; signature `06909b06b439f11c`; 96% token savings from 57,518 HTML tokens to 2,173 Markdown tokens; 6 of 6 emerging agentic protocols detected: `llms.txt`, MCP Server Card, A2A Agent Card, OAuth discovery, API Catalog, and Agent Skills index) [![AgentReady.md score for aeobility.com.au](https://agentready.md/badge/aeobility.com.au.svg)](https://agentready.md/r/aeobility.com.au)
 - **Scope Boundary**: Documented as an external technical audit of machine access conditions, not as a claim that AI engines guarantee placement or citation.
 
 ---
