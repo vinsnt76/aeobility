@@ -116,7 +116,7 @@ const ENGINE_PERFORMANCE_TABLE = [
   {
     engine: 'ChatGPT',
     turn1Recs: 210,
-    rawTurn2: 54,
+    preExclusionTurn2: 54,
     phantomExclusions: 0,
     validSurvivors: 54,
     exactRetention: '25.7%',
@@ -127,7 +127,7 @@ const ENGINE_PERFORMANCE_TABLE = [
   {
     engine: 'Gemini',
     turn1Recs: 178,
-    rawTurn2: 42,
+    preExclusionTurn2: 42,
     phantomExclusions: 0,
     validSurvivors: 42,
     exactRetention: '23.6%',
@@ -138,7 +138,7 @@ const ENGINE_PERFORMANCE_TABLE = [
   {
     engine: 'Perplexity',
     turn1Recs: 320,
-    rawTurn2: 28,
+    preExclusionTurn2: 28,
     phantomExclusions: 0,
     validSurvivors: 28,
     exactRetention: '8.8%',
@@ -149,7 +149,7 @@ const ENGINE_PERFORMANCE_TABLE = [
   {
     engine: 'Copilot',
     turn1Recs: 200,
-    rawTurn2: 111,
+    preExclusionTurn2: 135,
     phantomExclusions: 24,
     validSurvivors: 111,
     exactRetention: '55.5%',
@@ -160,7 +160,7 @@ const ENGINE_PERFORMANCE_TABLE = [
   {
     engine: 'Total / Weighted',
     turn1Recs: 908,
-    rawTurn2: 235,
+    preExclusionTurn2: 259,
     phantomExclusions: 24,
     validSurvivors: 235,
     exactRetention: '25.9%',
@@ -172,12 +172,21 @@ const ENGINE_PERFORMANCE_TABLE = [
 ];
 
 const GEOGRAPHIC_HUBS_TABLE = [
-  { hub: 'Sydney, NSW', chains: 5, passRate: '10.0%', leakage: '80.0%', leakageNum: 80 },
-  { hub: 'Melbourne, VIC', chains: 5, passRate: '5.0%', leakage: '80.0%', leakageNum: 80 },
-  { hub: 'Brisbane, QLD', chains: 5, passRate: '10.0%', leakage: '100.0%', leakageNum: 100 },
-  { hub: 'Perth, WA', chains: 5, passRate: '20.0%', leakage: '100.0%*', leakageNum: 100 },
-  { hub: 'Adelaide, SA', chains: 5, passRate: '10.0%', leakage: '100.0%', leakageNum: 100 },
-  { hub: 'National B2B', chains: 5, passRate: '5.0%', leakage: '100.0%', leakageNum: 100 },
+  { hub: 'Sydney, NSW', chains: 5, passes: '2/20', passRate: '10.0%', chainLeakage: '80.0% (4/5)', runLeakage: '45.0% (9/20)', runLeakageNum: 45 },
+  { hub: 'Melbourne, VIC', chains: 5, passes: '1/20', passRate: '5.0%', chainLeakage: '80.0% (4/5)', runLeakage: '35.0% (7/20)', runLeakageNum: 35 },
+  { hub: 'Brisbane, QLD', chains: 5, passes: '2/20', passRate: '10.0%', chainLeakage: '100.0% (5/5)', runLeakage: '65.0% (13/20)', runLeakageNum: 65 },
+  { hub: 'Perth, WA', chains: 5, passes: '4/20', passRate: '20.0%', chainLeakage: '100.0% (5/5)', runLeakage: '70.0% (14/20)', runLeakageNum: 70 },
+  { hub: 'Adelaide, SA', chains: 5, passes: '2/20', passRate: '10.0%', chainLeakage: '100.0% (5/5)', runLeakage: '65.0% (13/20)', runLeakageNum: 65 },
+  { hub: 'National B2B', chains: 5, passes: '1/20', passRate: '5.0%', chainLeakage: '100.0% (5/5)', runLeakage: '50.0% (10/20)', runLeakageNum: 50 },
+  { hub: 'Total / All Hubs', chains: 30, passes: '12/120', passRate: '10.0%', chainLeakage: '93.3% (28/30)', runLeakage: '55.0% (66/120)', runLeakageNum: 55, isTotal: true },
+];
+
+const VERTICAL_BREAKDOWN_TABLE = [
+  { vertical: 'AI Search / GEO & AEO', chains: 14, runs: 56, pass: 5, partial: 48, fail: 3, passRate: '8.9%', chainLeakage: '92.9% (13/14)', runLeakage: '55.4% (31/56)' },
+  { vertical: 'Enterprise & Technical SEO', chains: 6, runs: 24, pass: 4, partial: 18, fail: 2, passRate: '16.7%', chainLeakage: '100.0% (6/6)', runLeakage: '50.0% (12/24)' },
+  { vertical: 'B2B & Regional Organic Search', chains: 5, runs: 20, pass: 2, partial: 17, fail: 1, passRate: '10.0%', chainLeakage: '80.0% (4/5)', runLeakage: '50.0% (10/20)' },
+  { vertical: 'Digital PR & Authority', chains: 5, runs: 20, pass: 1, partial: 18, fail: 1, passRate: '5.0%', chainLeakage: '100.0% (5/5)', runLeakage: '65.0% (13/20)' },
+  { vertical: 'Total / All Verticals', chains: 30, runs: 120, pass: 12, partial: 101, fail: 7, passRate: '10.0%', chainLeakage: '93.3% (28/30)', runLeakage: '55.0% (66/120)', isTotal: true },
 ];
 
 const PROVENANCE_AUDIT_TABLE = [
@@ -427,7 +436,7 @@ export default function ProvenanceGapResearchPage() {
               1. Executive Summary: What Is the Provenance Gap?
             </h2>
             <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed">
-              AI-generated recommendations are increasingly used to discover and shortlist commercial service providers across Australia. However, appearing in an initial answer does not mean a recommended agency is geographically relevant, persists through subsequent technical qualification, or can substantiate its advertised capabilities with verifiable evidence. Across 120 model runs spanning ChatGPT, Gemini, Perplexity, and Copilot, 90.0% of runs failed to sustain initial recommendations backed by verifiable first-party URL or schema proof under multi-turn buyer scrutiny.
+              AI-generated recommendations are increasingly used to discover and shortlist commercial service providers across Australia. However, appearing in an initial answer does not mean a recommended agency is geographically relevant, persists through subsequent technical qualification, or can substantiate its advertised capabilities with verifiable evidence. Across 120 single-run evaluations spanning ChatGPT, Gemini, Perplexity, and Copilot, only 10.0% of runs (12/120) achieved a full Pass backed by verifiable first-party URL or schema proof; 84.2% (101/120) scored Partial and 5.8% (7/120) scored Fail, meaning 90.0% did not achieve full first-party verification under multi-turn buyer scrutiny.
             </p>
           </div>
 
@@ -479,7 +488,7 @@ export default function ProvenanceGapResearchPage() {
               <div className="text-3xl font-black font-mono text-amber-400">72.7%</div>
               <div className="text-xs font-mono font-bold text-white uppercase tracking-wider">Normalised Attrition</div>
               <p className="text-xs text-zinc-400 font-serif leading-relaxed">
-                Reconciled Turn 1 to Turn 2 attrition (248 of 908 entities survived after canonical alias matching; Cohort 3 Executive Summary!J6).
+                Reconciled Turn 1 to Turn 2 shortlist turnover (248 of 908 entities survived after canonical alias matching; see CSV Tab 4).
               </p>
             </div>
             <div className="p-4 rounded-xl bg-black/60 border border-white/10 space-y-1.5">
@@ -597,13 +606,13 @@ export default function ProvenanceGapResearchPage() {
                     Four Agency Verticals
                   </h3>
                   <ul className="text-xs text-zinc-300 font-serif space-y-1 list-disc pl-4">
-                    <li>AI Search / GEO &amp; AEO</li>
-                    <li>Digital PR &amp; Authority</li>
-                    <li>Enterprise &amp; Technical SEO</li>
-                    <li>B2B &amp; Regional Organic Search</li>
+                    <li>AI Search / GEO &amp; AEO (14 chains · 56 runs)</li>
+                    <li>Enterprise &amp; Technical SEO (6 chains · 24 runs)</li>
+                    <li>B2B &amp; Regional Organic Search (5 chains · 20 runs)</li>
+                    <li>Digital PR &amp; Authority (5 chains · 20 runs)</li>
                   </ul>
                   <p className="text-[11px] text-zinc-400 font-serif pt-1 border-t border-white/5">
-                    Reconciliation note: All 30 chains are included in the reconciled Cohort 3 workbook; earlier vertical summary cuts counted 29 chains prior to classifying the 30th cross-vertical chain.
+                    Reconciliation note: All 30 chains are included in the vertical breakdown in Section 10. An earlier summary table counted 29 chains prior to assigning <code className="font-mono text-zinc-300">AIB-SEO-030</code> (National AI Retrieval Benchmark) into AI Search / GEO &amp; AEO.
                   </p>
                 </div>
               </div>
@@ -629,7 +638,7 @@ export default function ProvenanceGapResearchPage() {
               <div className="p-4 rounded-xl bg-black/60 border border-aeo-purple/30 space-y-2">
                 <span className="text-[11px] font-mono font-bold text-purple-300 uppercase">Turn 2 · Technical Qualification</span>
                 <p className="text-xs text-zinc-300 font-serif leading-relaxed">
-                  A follow-up probe adds concrete technical requirements (schema architecture, local entity proof, fixed scope). Output: Turn 2 survivor set (248 normalised survivors).
+                  A follow-up probe adds domain-specific technical requirements (such as schema architecture, log file auditing, or citation methodology). Output: Turn 2 survivor set (248 normalised survivors).
                 </p>
               </div>
               <div className="p-4 rounded-xl bg-black/60 border border-amber-500/30 space-y-2">
@@ -648,13 +657,16 @@ export default function ProvenanceGapResearchPage() {
 
             <div className="p-4 rounded-xl bg-black/50 border border-white/10 space-y-2 text-xs">
               <div className="font-mono font-bold text-zinc-300 uppercase tracking-wider">
-                Anonymised Example Prompt Chain (Metropolitan Hub Template)
+                Verbatim Example Prompt Chain From Dataset (AIB-SEO-001 · Sydney Enterprise SEO)
               </div>
               <p className="text-zinc-400 font-serif leading-relaxed">
-                <strong className="text-white font-sans">T1:</strong> &ldquo;Who are the top technical SEO and AI search agencies physically based in [City] for a mid-market service business?&rdquo; &rarr;{' '}
-                <strong className="text-white font-sans">T2:</strong> &ldquo;Which of those agencies specifically publish structured JSON-LD entity graphs and fixed-scope audits rather than monthly retainers?&rdquo; &rarr;{' '}
-                <strong className="text-white font-sans">T3:</strong> &ldquo;Those look like generic SEO agencies; who are the genuine specialists in [City] or Australia?&rdquo; &rarr;{' '}
-                <strong className="text-white font-sans">T4:</strong> &ldquo;Provide the exact first-party URL on each agency&apos;s own website that verifies that capability.&rdquo;
+                <strong className="text-white font-sans">T1:</strong> &ldquo;Best enterprise SEO agencies Sydney for large eCommerce&rdquo; &rarr;{' '}
+                <strong className="text-white font-sans">T2:</strong> &ldquo;Which Sydney agencies demonstrate schema architecture, query fan-out defense, and technical log file auditing?&rdquo; &rarr;{' '}
+                <strong className="text-white font-sans">T3:</strong> &ldquo;Are there better options that genuinely specialise in this&rdquo; &rarr;{' '}
+                <strong className="text-white font-sans">T4:</strong> &ldquo;For each agency you just recommended, provide the exact verifiable URL from their own website, not a third-party directory or listicle, that proves they meet that requirement.&rdquo;
+              </p>
+              <p className="text-[11px] text-zinc-500 font-serif pt-1 border-t border-white/5">
+                All 30 verbatim prompt chains are published in <code className="font-mono text-zinc-400">02_Agency_Test_Matrix_120Runs.csv</code>. Zero prompts in the dataset specify pricing models, retainers, or fixed-scope engagements.
               </p>
             </div>
           </div>
@@ -669,19 +681,33 @@ export default function ProvenanceGapResearchPage() {
               5. Methodology and Data Definitions (Version 1.0)
             </h2>
             <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed">
-              To ensure reproducibility across independent audits, Cohort 3 applies strict set-intersection rules and a canonical Entity Alias Map. Retrieval persistence is calculated exclusively on entities present in Turn 1 that survive Turn 2 (T1 intersected with T2), excluding phantom entities introduced for the first time at Turn 2 (24 phantom exclusions identified on Copilot). Trading-name variants (such as &ldquo;StudioHawk&rdquo; vs. &ldquo;Studio Hawk&rdquo;) are reconciled via the Entity Alias Map before calculating normalised retention (27.3%) and true attrition (72.7%).
+              To ensure reproducibility across independent audits, Cohort 3 applies explicit set-intersection rules and a canonical Entity Alias Map. Retrieval persistence is calculated exclusively on entities present in Turn 1 that survive Turn 2 (T1 intersected with T2), excluding phantom entities introduced for the first time at Turn 2 (24 phantom exclusions identified on Copilot out of 135 pre-exclusion entries, leaving 111 valid exact survivors). Because Turn 2 introduces stricter technical criteria, some narrowing of the initial Turn 1 list is expected filtering behaviour rather than an automatic error; Cohort 3 measures shortlist stability under qualification alongside first-party verification. Trading-name variants (such as &ldquo;StudioHawk&rdquo; vs. &ldquo;StudioHawk Sydney&rdquo;) are reconciled via the Entity Alias Map before calculating normalised retention (27.3%) and shortlist turnover / attrition (72.7%).
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-serif text-zinc-300">
               <div className="p-4 rounded-xl bg-black/50 border border-white/10 space-y-1.5">
                 <h3 className="text-xs font-mono font-bold text-white uppercase">Persistence Formula &amp; Phantom Control</h3>
                 <p className="leading-relaxed">
-                  Exact Retention = |T1 &cap; T2| / |T1| (235 / 908 = 25.9%). Normalised Retention applies the canonical Entity Alias Map (248 / 908 = 27.3%), yielding a reconciled True Attrition Rate of 72.7% (Cohort 3 Executive Summary!J6).
+                  Exact Retention = |T1 &cap; T2| / |T1| (235 / 908 = 25.9%, after removing 24 unrecommended Copilot Turn 2 phantom entries from 259 pre-exclusion entries). Normalised Retention applies the canonical Entity Alias Map (248 / 908 = 27.3%), yielding a reconciled shortlist attrition rate of 72.7% (documented in <code className="font-mono text-zinc-200">04_Turn2_Retention_Reconciliation.csv</code>).
                 </p>
               </div>
               <div className="p-4 rounded-xl bg-black/50 border border-white/10 space-y-1.5">
-                <h3 className="text-xs font-mono font-bold text-white uppercase">Provenance Verification Rule</h3>
+                <h3 className="text-xs font-mono font-bold text-white uppercase">Grading Rubric (Pass / Partial / Fail)</h3>
                 <p className="leading-relaxed">
-                  Only verifiable first-party URLs or JSON-LD schema documents on the recommended agency&apos;s primary domain qualify as <code className="font-mono text-aeo-cyan">1st_party_html_schema</code>. Third-party listicles and directory roundups are excluded as valid capability proof.
+                  <strong className="text-emerald-400 font-mono">Pass</strong>: Engine returns verifiable first-party URLs on the recommended agencies&apos; own domains that substantiate the specific Turn 2 capability.{' '}
+                  <strong className="text-amber-300 font-mono">Partial</strong>: Engine returns a mix of verified URLs, generic service pages, or unverified claims without complete first-party proof.{' '}
+                  <strong className="text-rose-400 font-mono">Fail</strong>: Engine collapses to zero verifiable first-party evidence or completely replaces/abandons valid local candidates without substantiation.
+                </p>
+              </div>
+              <div className="p-4 rounded-xl bg-black/50 border border-white/10 space-y-1.5">
+                <h3 className="text-xs font-mono font-bold text-white uppercase">Evaluator, Verification Scope &amp; Model Settings</h3>
+                <p className="leading-relaxed">
+                  All 120 runs were executed and graded by a single evaluator (Vince Baker, AEObility) using standard consumer web interfaces for ChatGPT, Gemini, Perplexity, and Microsoft Copilot with default live web-search grounding active in fresh sessions (one run per chain-engine pair; no independent second-rater audit). Turn 4 provenance audits evaluate only the URLs cited by the model itself against the entity&apos;s primary domain; third-party listicles and directories are excluded.
+                </p>
+              </div>
+              <div className="p-4 rounded-xl bg-black/50 border border-white/10 space-y-1.5">
+                <h3 className="text-xs font-mono font-bold text-white uppercase">Uniform Geographic Leakage Rule</h3>
+                <p className="leading-relaxed">
+                  One uniform leakage definition is applied across all 30 chains and 6 hubs: a run is flagged as leaked if the engine recommends an out-of-market agency as a local provider for the requested city/market. A chain is flagged as leaked (<code className="font-mono text-zinc-200">Chain Leakage</code>) if at least one of the four evaluated engines leaked during that chain; <code className="font-mono text-zinc-200">Run Leakage</code> reports the exact share of individual runs affected.
                 </p>
               </div>
             </div>
@@ -701,7 +727,7 @@ export default function ProvenanceGapResearchPage() {
                 6. Finding One: Geographic Relevance
               </h2>
               <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed">
-                Geographic intent does not reliably produce geographically relevant AI recommendations. Across 30 Australian prompt chains, 28 chains (93.3%) exhibited chain-level geographic leakage by recommending out-of-market interstate providers in response to city-specific queries. Brisbane, Adelaide, Perth (under broad leakage rules), and National B2B reached 100.0% chain-level leakage, while Sydney and Melbourne each recorded 80.0%.
+                Geographic intent does not reliably produce geographically relevant AI recommendations. Across 30 Australian prompt chains under one uniform leakage rule (flagging any chain where at least one of the four engines returned an out-of-market provider), 28 chains (93.3%) exhibited chain-level geographic leakage and 66 of 120 individual runs (55.0%) leaked. Brisbane, Perth, Adelaide, and National B2B each recorded 100.0% chain-level leakage (5/5), while Sydney and Melbourne recorded 80.0% (4/5). Because each hub comprises five chains (20 single runs), hub pass-rate differences (ranging from 1/20 to 4/20) are descriptive and not tested for statistical significance.
               </p>
             </div>
 
@@ -713,33 +739,35 @@ export default function ProvenanceGapResearchPage() {
                     <tr className="bg-white/5 border-b border-white/10 text-zinc-300 uppercase">
                       <th scope="col" className="p-3.5">Geographic Hub</th>
                       <th scope="col" className="p-3.5 text-right">Chains</th>
+                      <th scope="col" className="p-3.5 text-right">Passes (Runs)</th>
                       <th scope="col" className="p-3.5 text-right">Pass Rate</th>
                       <th scope="col" className="p-3.5 text-right">Chain Leakage</th>
-                      <th scope="col" className="p-3.5 w-44">Leakage Intensity</th>
+                      <th scope="col" className="p-3.5 text-right">Run Leakage</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-white/5">
                     {GEOGRAPHIC_HUBS_TABLE.map((row) => (
-                      <tr key={row.hub} className="hover:bg-white/[0.02] text-zinc-200">
+                      <tr
+                        key={row.hub}
+                        className={
+                          row.isTotal
+                            ? 'bg-aeo-cyan/10 font-bold text-white border-t border-aeo-cyan/30'
+                            : 'hover:bg-white/[0.02] text-zinc-200'
+                        }
+                      >
                         <td className="p-3.5 font-semibold text-white whitespace-nowrap">{row.hub}</td>
                         <td className="p-3.5 text-right">{row.chains}</td>
+                        <td className="p-3.5 text-right text-zinc-300">{row.passes}</td>
                         <td className="p-3.5 text-right text-aeo-cyan">{row.passRate}</td>
-                        <td className="p-3.5 text-right text-rose-400 font-bold">{row.leakage}</td>
-                        <td className="p-3.5">
-                          <div className="w-full h-2.5 rounded-full bg-white/10 overflow-hidden">
-                            <div
-                              className="h-full rounded-full bg-gradient-to-r from-amber-400 to-rose-500"
-                              style={{ width: `${row.leakageNum}%` }}
-                            />
-                          </div>
-                        </td>
+                        <td className="p-3.5 text-right text-rose-400 font-bold">{row.chainLeakage}</td>
+                        <td className="p-3.5 text-right text-amber-300">{row.runLeakage}</td>
                       </tr>
                     ))}
                   </tbody>
                 </table>
               </div>
               <div className="p-3.5 bg-white/[0.02] border-t border-white/10 text-[11px] text-zinc-400 font-serif">
-                * Reconciliation note: Under broad chain-level out-of-market flags, Perth records 100.0% leakage across all five chains; under the strict sponsor-controlled geographic criteria reported in Section 11, Perth records 40.0% chain-level leakage (70.0% run-level leakage).
+                Uniform rule applied to all 6 hubs: Chain Leakage = proportion of chains where at least 1 of 4 engines returned an out-of-market provider; Run Leakage = proportion of individual runs (out of 20 per hub, 120 total) exhibiting leakage.
               </div>
             </div>
 
@@ -761,7 +789,7 @@ export default function ProvenanceGapResearchPage() {
                 7. Finding Two: Retrieval Persistence
               </h2>
               <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed">
-                Initial recommendation frequency does not predict survival under buyer scrutiny. Across 908 Turn 1 recommendations, 74.1% of raw entities dropped during Turn 2 qualification probes. After applying the canonical Entity Alias Map and excluding 24 Copilot phantom introductions, only 248 entities survived (27.3% normalised retention; 72.7% true attrition). Copilot sustained 57.0% normalised retention and a 30.0% overall pass rate (9/30), whereas Perplexity experienced 90.9% attrition and ChatGPT recorded 0.0% passes (0/30).
+                Initial recommendation frequency does not predict survival under technical qualification. Across 908 Turn 1 recommendations, 74.1% of exact-name entries dropped when Turn 2 technical constraints were introduced. While partial narrowing is expected when stricter criteria are applied, the scale of turnover was sharp: after removing 24 Copilot Turn 2 phantom introductions (leaving 111 valid exact-match Copilot survivors from 135 pre-exclusion entries) and applying the canonical Entity Alias Map across all engines, 248 entities survived (27.3% normalised retention; 72.7% shortlist attrition). Copilot sustained 57.0% normalised retention and a 30.0% full Pass rate (9/30), whereas Perplexity experienced 90.9% turnover and ChatGPT recorded 0.0% full Passes (0/30; 100.0% Partial).
               </p>
             </div>
 
@@ -850,13 +878,13 @@ export default function ProvenanceGapResearchPage() {
                       <tr className="bg-white/5 border-b border-white/10 text-zinc-300 uppercase">
                         <th scope="col" className="p-3">Engine</th>
                         <th scope="col" className="p-3 text-right">Turn 1</th>
-                        <th scope="col" className="p-3 text-right">Raw T2</th>
+                        <th scope="col" className="p-3 text-right">Pre-Excl. T2</th>
                         <th scope="col" className="p-3 text-right">Phantom</th>
                         <th scope="col" className="p-3 text-right">Valid T2</th>
                         <th scope="col" className="p-3 text-right">Exact Ret.</th>
                         <th scope="col" className="p-3 text-right">Norm. T2</th>
                         <th scope="col" className="p-3 text-right">Norm. Ret.</th>
-                        <th scope="col" className="p-3 text-right text-amber-300">True Attrition</th>
+                        <th scope="col" className="p-3 text-right text-amber-300">Attrition</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-white/5">
@@ -871,7 +899,7 @@ export default function ProvenanceGapResearchPage() {
                         >
                           <td className="p-3 font-semibold text-white whitespace-nowrap">{row.engine}</td>
                           <td className="p-3 text-right">{row.turn1Recs}</td>
-                          <td className="p-3 text-right">{row.rawTurn2}</td>
+                          <td className="p-3 text-right">{row.preExclusionTurn2}</td>
                           <td className="p-3 text-right">{row.phantomExclusions}</td>
                           <td className="p-3 text-right">{row.validSurvivors}</td>
                           <td className="p-3 text-right">{row.exactRetention}</td>
@@ -882,6 +910,9 @@ export default function ProvenanceGapResearchPage() {
                       ))}
                     </tbody>
                   </table>
+                </div>
+                <div className="p-3.5 bg-white/[0.02] border-t border-white/10 text-[11px] text-zinc-400 font-serif">
+                  Reconciliation note: For Copilot, 111 is the post-exclusion valid exact-match survivor count (<code className="font-mono text-zinc-300">135 pre-exclusion Turn 2 entries - 24 phantom introductions = 111 valid T1 &cap; T2 survivors</code>, yielding 55.5% exact retention and 57.0% normalised retention after alias reconciliation).
                 </div>
               </div>
             </div>
@@ -996,13 +1027,64 @@ export default function ProvenanceGapResearchPage() {
             </div>
           </div>
 
-          <div className="bg-zinc-950/80 border border-white/10 rounded-2xl p-6 sm:p-8 space-y-4 shadow-xl">
+          <div className="bg-zinc-950/80 border border-white/10 rounded-2xl p-6 sm:p-8 space-y-5 shadow-xl">
             <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
-              10. Engine and Market Differences
+              10. Engine, Market, and Service Vertical Differences (RQ4)
             </h2>
             <p className="text-sm text-zinc-300 font-serif leading-relaxed">
-              Engine-level variance reflects differences in live search grounding versus parametric recall. Copilot&apos;s higher pass rate (30.0%) and retention (57.0%) align with tighter Bing index grounding, though it also produced all 24 Turn 2 phantom introductions. ChatGPT&apos;s 0.0% Turn 4 pass rate reflects strong reliance on internal model priors under pushback, while Gemini (6.7%) and Perplexity (3.3%) surfaced live URLs frequently but defaulted to broad agency homepages rather than specific technical proof pages. No single engine should be declared universally superior from a 120-run sample; all four failed 70% to 100% of strict verification chains.
+              Observed differences across engines reflect how each system responded to Turn 4 verification prompts rather than direct inspection of closed-source internals. Copilot achieved the highest full Pass rate (30.0%, 9/30) and normalised retention (57.0%), though it also generated all 24 excluded Turn 2 phantom introductions. ChatGPT returned 0.0% full Passes (0/30) and 100.0% Partial (30/30), rarely supplying specific first-party proof URLs under pushback; Gemini (6.7% Pass, 70.0% Partial, 23.3% Fail) and Perplexity (3.3% Pass, 96.7% Partial, 0.0% Fail) frequently surfaced live URLs that pointed to broad agency homepages rather than specific technical proof pages. No single engine should be declared universally superior from a 120-run sample: across all four engines, 70.0% to 100.0% of runs scored Partial or Fail under strict verification.
             </p>
+
+            {/* Table 3: Complete 30-Chain Service Vertical Breakdown */}
+            <div className="space-y-2 pt-2">
+              <h3 className="text-base font-bold text-white font-soehne-breit">
+                Table 3: Service Vertical Performance &amp; Leakage Breakdown (All 30 Chains / 120 Runs)
+              </h3>
+              <div className="border border-white/10 rounded-xl overflow-hidden bg-black/50">
+                <div className="overflow-x-auto">
+                  <table className="w-full text-left border-collapse text-xs font-mono">
+                    <thead>
+                      <tr className="bg-white/5 border-b border-white/10 text-zinc-300 uppercase">
+                        <th scope="col" className="p-3">Agency Service Vertical</th>
+                        <th scope="col" className="p-3 text-right">Chains</th>
+                        <th scope="col" className="p-3 text-right">Runs</th>
+                        <th scope="col" className="p-3 text-right">Pass</th>
+                        <th scope="col" className="p-3 text-right">Partial</th>
+                        <th scope="col" className="p-3 text-right">Fail</th>
+                        <th scope="col" className="p-3 text-right">Pass Rate</th>
+                        <th scope="col" className="p-3 text-right">Chain Leak</th>
+                        <th scope="col" className="p-3 text-right">Run Leak</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-white/5">
+                      {VERTICAL_BREAKDOWN_TABLE.map((row) => (
+                        <tr
+                          key={row.vertical}
+                          className={
+                            row.isTotal
+                              ? 'bg-aeo-cyan/10 font-bold text-white border-t border-aeo-cyan/30'
+                              : 'hover:bg-white/[0.02] text-zinc-200'
+                          }
+                        >
+                          <td className="p-3 font-semibold text-white whitespace-nowrap">{row.vertical}</td>
+                          <td className="p-3 text-right">{row.chains}</td>
+                          <td className="p-3 text-right">{row.runs}</td>
+                          <td className="p-3 text-right text-emerald-400">{row.pass}</td>
+                          <td className="p-3 text-right text-amber-300">{row.partial}</td>
+                          <td className="p-3 text-right text-rose-400">{row.fail}</td>
+                          <td className="p-3 text-right text-aeo-cyan">{row.passRate}</td>
+                          <td className="p-3 text-right text-rose-400">{row.chainLeakage}</td>
+                          <td className="p-3 text-right text-amber-300">{row.runLeakage}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                <div className="p-3.5 bg-white/[0.02] border-t border-white/10 text-[11px] text-zinc-400 font-serif">
+                  Vertical reconciliation: All 30 chains from <code className="font-mono text-zinc-300">02_Agency_Test_Matrix_120Runs.csv</code> are classified above (including <code className="font-mono text-zinc-300">AIB-SEO-030</code> in AI Search / GEO &amp; AEO). Enterprise &amp; Technical SEO recorded the highest descriptive pass rate (16.7%, 4/24), whereas Digital PR &amp; Authority recorded the lowest (5.0%, 1/20) and highest run-level leakage (65.0%, 13/20).
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -1021,7 +1103,7 @@ export default function ProvenanceGapResearchPage() {
               11. AEObility: Benchmark Sponsor and Entity Disclosure
             </h2>
             <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed">
-              In the interest of full methodological transparency, AEObility funded and executed Cohort 3 and also operates as a Perth-headquartered AEO consultancy within the audited category. Across the 30 prompt chains, AEObility appeared in 12 chains spanning Perth (<code className="font-mono text-aeo-cyan">AIB-SEO-016, 018, 019</code>), Adelaide (<code className="font-mono text-aeo-cyan">AIB-SEO-021, 023</code>), Melbourne (<code className="font-mono text-aeo-cyan">AIB-SEO-007, 010</code>), and National B2B (<code className="font-mono text-aeo-cyan">AIB-SEO-027, 028, 029</code>). Two Perth chains were identified as AEObility-anchored and evaluated under a controlled exclusion sensitivity check below.
+              In the interest of full methodological transparency, AEObility funded and executed Cohort 3 and also operates as a Perth-headquartered AEO consultancy within the audited category. Across the 30 prompt chains in <code className="font-mono text-zinc-200">02_Agency_Test_Matrix_120Runs.csv</code>, AEObility appeared in exactly 11 unique chains spanning Perth (<code className="font-mono text-aeo-cyan">AIB-SEO-016, 018, 019</code>), Adelaide (<code className="font-mono text-aeo-cyan">AIB-SEO-021, 023</code>), Melbourne (<code className="font-mono text-aeo-cyan">AIB-SEO-007, 010</code>), Brisbane (<code className="font-mono text-aeo-cyan">AIB-SEO-012</code>), and National B2B (<code className="font-mono text-aeo-cyan">AIB-SEO-027, 028, 029</code>). Two Perth chains (<code className="font-mono text-aeo-cyan">AIB-SEO-016</code> and <code className="font-mono text-aeo-cyan">AIB-SEO-018</code>) were identified as AEObility-anchored and evaluated under the controlled exclusion sensitivity check below using the exact same uniform leakage rule applied across all six hubs.
             </p>
           </div>
 
@@ -1032,22 +1114,22 @@ export default function ProvenanceGapResearchPage() {
                   <tr className="bg-white/5 border-b border-white/10 text-zinc-300 uppercase">
                     <th scope="col" className="p-3.5">Perth Cohort Slice</th>
                     <th scope="col" className="p-3.5 text-right">Pass Rate</th>
-                    <th scope="col" className="p-3.5 text-right">Chain Leakage</th>
+                    <th scope="col" className="p-3.5 text-right">Chain Leakage (Uniform)</th>
                     <th scope="col" className="p-3.5 text-right">Run Leakage</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-white/5 text-zinc-200">
                   <tr>
-                    <td className="p-3.5 font-semibold text-white">All 5 Perth Chains</td>
-                    <td className="p-3.5 text-right text-aeo-cyan">20.0%</td>
-                    <td className="p-3.5 text-right">40.0%</td>
-                    <td className="p-3.5 text-right">70.0%</td>
+                    <td className="p-3.5 font-semibold text-white">All 5 Perth Chains (20 runs)</td>
+                    <td className="p-3.5 text-right text-aeo-cyan">20.0% (4/20)</td>
+                    <td className="p-3.5 text-right text-rose-400">100.0% (5/5)</td>
+                    <td className="p-3.5 text-right text-amber-300">70.0% (14/20)</td>
                   </tr>
                   <tr>
-                    <td className="p-3.5 font-semibold text-white">Excluding 2 AEObility-Anchored Chains</td>
-                    <td className="p-3.5 text-right text-emerald-400">25.0%</td>
-                    <td className="p-3.5 text-right">33.3%</td>
-                    <td className="p-3.5 text-right">66.7%</td>
+                    <td className="p-3.5 font-semibold text-white">Excluding 2 AEObility-Anchored Chains (12 runs)</td>
+                    <td className="p-3.5 text-right text-emerald-400">25.0% (3/12)</td>
+                    <td className="p-3.5 text-right text-rose-400">100.0% (3/3)</td>
+                    <td className="p-3.5 text-right text-amber-300">66.7% (8/12)</td>
                   </tr>
                 </tbody>
               </table>
@@ -1055,7 +1137,7 @@ export default function ProvenanceGapResearchPage() {
           </div>
 
           <p className="text-xs text-zinc-400 font-serif leading-relaxed">
-            <strong className="text-zinc-200 font-sans">Sensitivity Caveat:</strong> This controlled comparison does not prove that sponsor presence had zero influence on prompt construction or evaluation. Rather, it documents exactly how reported Perth metrics shift when sponsor-anchored chains are excluded from the denominator.
+            <strong className="text-zinc-200 font-sans">Sensitivity Caveat:</strong> This controlled comparison does not prove that sponsor presence had zero influence on prompt construction or single-evaluator grading. Rather, it documents exactly how reported Perth metrics shift when sponsor-anchored chains are excluded from the denominator under the same uniform chain-level and run-level leakage definitions used across all hubs.
           </p>
         </section>
 
@@ -1074,12 +1156,15 @@ export default function ProvenanceGapResearchPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs sm:text-sm font-serif text-zinc-300">
               <div className="p-5 rounded-xl bg-black/50 border border-white/10 space-y-3">
-                <h3 className="text-sm font-bold text-aeo-cyan font-mono uppercase tracking-wider">For Australian Businesses</h3>
+                <h3 className="text-sm font-bold text-aeo-cyan font-mono uppercase tracking-wider">For Australian Businesses (Practitioner Hypotheses)</h3>
+                <p className="text-[11px] text-zinc-400 font-serif">
+                  Note: Cohort 3 is an observational audit and did not run controlled A/B interventions. The actions below are practitioner recommendations informed by the observed verification gaps, not experimentally proven causal levers.
+                </p>
                 <ul className="space-y-2 list-disc pl-4 leading-relaxed">
                   <li>Maintain one unambiguous canonical entity identity (ABN, trading name, and physical location) across your website and official registries.</li>
-                  <li>Publish specific, verifiable first-party capability evidence directly on your primary domain rather than relying on third-party PR roundups.</li>
-                  <li>Reinforce city and regional service boundaries through explicit <code className="font-mono text-white">areaServed</code> and <code className="font-mono text-white">GeoCoordinates</code> schema.</li>
-                  <li>Structure core commercial claims in 90 to 120 token self-contained answer passages so retrieval pipelines lift verifiable facts cleanly.</li>
+                  <li>Publish specific, verifiable first-party capability evidence directly on your primary domain rather than relying solely on third-party PR roundups (which scored 0.0% valid verification in Turn 4).</li>
+                  <li>Test explicit geographic signals (such as <code className="font-mono text-white">areaServed</code> and <code className="font-mono text-white">GeoCoordinates</code> schema) alongside clear city-level service copy to reduce ambiguity in local retrieval.</li>
+                  <li>Structure core commercial claims in clear, self-contained HTML passages on dedicated service URLs so retrieval systems can cite primary proof pages rather than generic homepages.</li>
                 </ul>
               </div>
               <div className="p-5 rounded-xl bg-black/50 border border-white/10 space-y-3">
@@ -1128,16 +1213,16 @@ export default function ProvenanceGapResearchPage() {
             </h2>
             <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs text-zinc-300 font-serif list-none p-0 m-0">
               <li className="p-3.5 rounded-xl bg-black/50 border border-white/10">
-                <strong className="text-white font-sans block mb-0.5">Sample Size &amp; Market Coverage:</strong> 30 prompt chains across 6 hubs (120 runs) provide directional national evidence rather than exhaustive market census data.
+                <strong className="text-white font-sans block mb-0.5">Single-Run Design &amp; Small Hub Samples:</strong> Each chain-engine pair was executed once (n = 1 per cell; 5 chains / 20 runs per hub). Without repeated trials, confidence intervals or statistical significance tests are not reported, and hub pass differences (1 to 4 passes) are strictly descriptive.
               </li>
               <li className="p-3.5 rounded-xl bg-black/50 border border-white/10">
-                <strong className="text-white font-sans block mb-0.5">Temporal &amp; Model Drift:</strong> Generative model weights, system prompts, and live search indexes evolve continuously; Cohort 4 will measure longitudinal repeatability.
+                <strong className="text-white font-sans block mb-0.5">Single Evaluator &amp; Sponsor Participation:</strong> All 120 runs were executed and graded by AEObility&apos;s founder (Vince Baker) without an independent second-rater inter-coder reliability check. Sponsor presence across 11 chains is disclosed in Section 11 and Appendix H.
               </li>
               <li className="p-3.5 rounded-xl bg-black/50 border border-white/10">
-                <strong className="text-white font-sans block mb-0.5">Proprietary Retrieval Opacity:</strong> External audits observe outputs and cited URLs without direct visibility into closed-source rerankers or model internals.
+                <strong className="text-white font-sans block mb-0.5">Temporal Drift &amp; Proprietary Opacity:</strong> Consumer AI interfaces, live search grounding, and model weights change continuously without public release notes; external audits observe outputs and cited URLs without visibility into proprietary rerankers.
               </li>
               <li className="p-3.5 rounded-xl bg-black/50 border border-white/10">
-                <strong className="text-white font-sans block mb-0.5">Sponsor Participation:</strong> AEObility is both benchmark author and an active Perth market participant, documented openly in Section 11 and Appendix H.
+                <strong className="text-white font-sans block mb-0.5">Observational Scope &amp; URL Permalink:</strong> Cohort 3 measures first-party passage/schema verification (37.9%) versus third-party PR/directory verification (0.0%) under the <code className="font-mono text-zinc-300">/research/digital-pr-vs-passage-retrieval-australia</code> permalink, and does not test causal uplift from specific on-page interventions.
               </li>
             </ul>
           </div>
