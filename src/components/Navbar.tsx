@@ -169,15 +169,25 @@ export default function Navbar({ subnavItems, subnavTitle }: NavbarProps = {}) {
               </button>
 
               {pathname !== '/book' && (
-                <div className="p-[1px] rounded-full bg-gradient-to-r from-[#A080FE] via-[#fd799f]/80 to-[#00E5FF]/60 ml-1">
+                pathname === '/' ? (
+                  <div className="p-[1px] rounded-full bg-gradient-to-r from-[#A080FE] via-[#fd799f]/80 to-[#00E5FF]/60 ml-1">
+                    <Link
+                      href="/solutions"
+                      onClick={() => trackGaEvent('nav_solutions_clicked', { source: 'navbar_desktop' })}
+                      className="block bg-[#141927]/95 hover:bg-[#1B2236] text-white text-xs sm:text-sm font-semibold rounded-full px-4 py-2 transition-all"
+                    >
+                      Explore Solutions
+                    </Link>
+                  </div>
+                ) : (
                   <Link
-                    href={pathname === '/' ? '/solutions' : '/diagnostic'}
-                    onClick={() => trackGaEvent(pathname === '/' ? 'nav_solutions_clicked' : 'nav_diagnostic_clicked', { source: 'navbar_desktop' })}
-                    className="block bg-[#141927]/95 hover:bg-[#1B2236] text-white text-xs sm:text-sm font-semibold rounded-full px-4 py-2 transition-all"
+                    href="/diagnostic"
+                    onClick={() => trackGaEvent('nav_diagnostic_clicked', { source: 'navbar_desktop' })}
+                    className="ml-1 inline-flex items-center bg-[#00E5FF] hover:bg-white text-black text-xs sm:text-sm font-bold rounded-full px-4 py-2 shadow-[0_0_20px_rgba(0,229,255,0.3)] transition-all"
                   >
-                    {pathname === '/' ? 'Explore Solutions' : 'Free AI Visibility Scan'}
+                    Free AI Visibility Scan
                   </Link>
-                </div>
+                )
               )}
             </div>
           </div>
@@ -185,15 +195,25 @@ export default function Navbar({ subnavItems, subnavTitle }: NavbarProps = {}) {
           {/* Mobile Right Action Stack: Primary CTA + Hamburger Menu */}
           <div className="flex items-center gap-2 shrink-0 lg:hidden">
             {pathname !== '/book' && (
-              <div className="p-[1px] rounded-full bg-gradient-to-r from-[#A080FE] via-[#fd799f]/80 to-[#00E5FF]/60">
+              pathname === '/' ? (
+                <div className="p-[1px] rounded-full bg-gradient-to-r from-[#A080FE] via-[#fd799f]/80 to-[#00E5FF]/60">
+                  <Link
+                    href="/solutions"
+                    onClick={() => trackGaEvent('nav_solutions_clicked', { source: 'navbar_mobile' })}
+                    className="inline-flex items-center min-h-[40px] whitespace-nowrap bg-[#141927]/95 hover:bg-[#1B2236] text-white text-xs sm:text-sm font-semibold rounded-full px-3.5 sm:px-4 py-2.5 transition-all"
+                  >
+                    Explore Solutions
+                  </Link>
+                </div>
+              ) : (
                 <Link
-                  href={pathname === '/' ? '/solutions' : '/diagnostic'}
-                  onClick={() => trackGaEvent(pathname === '/' ? 'nav_solutions_clicked' : 'nav_diagnostic_clicked', { source: 'navbar_mobile' })}
-                  className="inline-flex items-center min-h-[40px] whitespace-nowrap bg-[#141927]/95 hover:bg-[#1B2236] text-white text-xs sm:text-sm font-semibold rounded-full px-3.5 sm:px-4 py-2.5 transition-all"
+                  href="/diagnostic"
+                  onClick={() => trackGaEvent('nav_diagnostic_clicked', { source: 'navbar_mobile' })}
+                  className="inline-flex items-center min-h-[40px] whitespace-nowrap bg-[#00E5FF] hover:bg-white text-black text-xs sm:text-sm font-bold rounded-full px-3.5 sm:px-4 py-2.5 shadow-[0_0_16px_rgba(0,229,255,0.3)] transition-all"
                 >
-                  {pathname === '/' ? 'Explore Solutions' : 'Free AI Visibility Scan'}
+                  Free AI Visibility Scan
                 </Link>
-              </div>
+              )
             )}
 
             <MobileMenuButton isOpen={isOpen} onToggle={() => setIsOpen(prev => !prev)} />

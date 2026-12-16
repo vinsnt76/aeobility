@@ -4,13 +4,10 @@ import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import Breadcrumbs from '@/components/Breadcrumbs';
-import { HUB_SUBNAV_MAPS } from '@/components/navigation/NavData';
 import {
   FileText,
-  Database,
   BarChart3,
   Layers,
-  ShieldCheck,
   ExternalLink,
   ArrowRight,
   Search,
@@ -22,6 +19,7 @@ import {
   MapPin,
   ListChecks,
   Download,
+  ChevronDown,
 } from 'lucide-react';
 
 const CANONICAL_URL = 'https://aeobility.com.au/research/digital-pr-vs-passage-retrieval-australia';
@@ -329,21 +327,21 @@ export default function ProvenanceGapResearchPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaGraph) }}
       />
 
-      <Navbar subnavItems={HUB_SUBNAV_MAPS.knowledgeHub} />
+      <Navbar />
       <Breadcrumbs />
 
-      <main className="flex-grow max-w-5xl mx-auto px-4 sm:px-6 py-12 pb-24 w-full space-y-16">
+      <main className="flex-grow max-w-5xl mx-auto px-4 sm:px-6 py-10 pb-24 w-full space-y-14">
         {/* Whitepaper Masthead */}
-        <header className="space-y-6 border-b border-white/10 pb-10">
-          <div className="flex flex-wrap items-center gap-2 text-xs font-mono">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-aeo-cyan/10 border border-aeo-cyan/30 text-aeo-cyan font-bold uppercase tracking-wider">
+        <header className="space-y-6 border-b border-white/15 pb-8">
+          <div className="flex flex-wrap items-center gap-2 text-xs font-mono font-semibold">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-aeo-cyan/15 border border-aeo-cyan/40 text-[#5CEEFF] font-bold uppercase tracking-wider">
               <FileText className="w-3.5 h-3.5" />
               <span>AEObility Original Research · Whitepaper</span>
             </span>
-            <span className="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-zinc-300">
+            <span className="px-3 py-1 rounded-full bg-white/10 border border-white/15 text-zinc-200">
               National Agency Benchmark 2026 · Cohort 3
             </span>
-            <span className="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400">
+            <span className="px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/35 text-emerald-300">
               Methodology v1.0 · CC BY 4.0
             </span>
           </div>
@@ -352,91 +350,95 @@ export default function ProvenanceGapResearchPage() {
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight text-white font-soehne-breit">
               The Provenance Gap: Testing AI Recommendations Across Australia&apos;s Digital Agency Market
             </h1>
-            <p className="text-base sm:text-xl text-zinc-300 font-serif leading-relaxed max-w-4xl">
+            <p className="text-base sm:text-xl text-zinc-200 font-serif leading-relaxed max-w-4xl">
               AI Recommendations Under Scrutiny: A National Benchmark of Geographic Relevance, Retrieval Persistence, and Entity Provenance.
             </p>
-            <p className="text-xs sm:text-sm font-mono text-aeo-cyan">
+            <p className="text-xs sm:text-sm font-mono font-semibold text-[#5CEEFF]">
               30 agency prompt chains · 6 geographic hubs · 4 AI engines · 120 model runs
             </p>
           </div>
 
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs font-mono text-zinc-400 pt-2">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs font-mono text-zinc-200 pt-1">
             <span>
               Research by{' '}
-              <Link href="/brand-facts" className="text-aeo-cyan hover:underline font-semibold">
+              <Link href="/brand-facts" className="text-[#5CEEFF] hover:underline font-bold">
                 AEObility
               </Link>
             </span>
-            <span className="text-zinc-600">|</span>
+            <span className="text-zinc-500">|</span>
             <span>
               Lead Author:{' '}
-              <Link href="/vince-baker" className="text-white hover:text-aeo-cyan hover:underline font-semibold">
+              <Link href="/vince-baker" className="text-white hover:text-[#5CEEFF] hover:underline font-bold">
                 Vince Baker
               </Link>
             </span>
-            <span className="text-zinc-600">|</span>
+            <span className="text-zinc-500">|</span>
             <span>
-              Published: <time dateTime="2026-12-16" className="text-white">16 December 2026</time>
+              Published: <time dateTime="2026-12-16" className="text-white font-semibold">16 December 2026</time>
             </span>
-            <span className="text-zinc-600">|</span>
+            <span className="text-zinc-500">|</span>
             <a
               href={DATASET_SHEET_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-aeo-cyan hover:underline"
+              className="inline-flex items-center gap-1.5 text-[#5CEEFF] hover:underline font-bold"
             >
               <span>Inspect Cohort 3 Dataset (Google Sheets)</span>
-              <ExternalLink className="w-3 h-3" />
+              <ExternalLink className="w-3.5 h-3.5" />
             </a>
           </div>
 
-          {/* Whitepaper Quick Navigation */}
-          <nav aria-label="Whitepaper sections" className="pt-4 border-t border-white/10">
-            <div className="text-[11px] font-mono uppercase tracking-wider text-zinc-500 mb-2.5">
-              Manuscript Contents (Parts I to VII)
-            </div>
-            <div className="flex flex-wrap gap-2 text-xs font-mono">
-              <a href="#executive-summary" className="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-zinc-200 hover:border-aeo-cyan hover:text-aeo-cyan transition">
+          {/* Collapsible Manuscript Jump-Links (Reduces Above-the-Fold Pill Clutter) */}
+          <details className="group pt-3 border-t border-white/10">
+            <summary className="list-none cursor-pointer inline-flex items-center gap-2 text-xs font-mono font-semibold text-zinc-200 hover:text-[#5CEEFF] transition-colors select-none">
+              <ChevronDown className="w-4 h-4 text-[#5CEEFF] transition-transform group-open:rotate-180" />
+              <span>Table of Contents: Parts I to VII (16 Sections &amp; Open CSV Downloads)</span>
+            </summary>
+            <nav aria-label="Whitepaper sections" className="pt-3 flex flex-wrap gap-2 text-xs font-mono">
+              <a href="#executive-summary" className="px-2.5 py-1.5 rounded-lg bg-white/5 border border-white/15 text-zinc-100 hover:border-[#5CEEFF] hover:text-[#5CEEFF] transition">
                 I. Executive Summary
               </a>
-              <a href="#benchmark-scope" className="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-zinc-200 hover:border-aeo-cyan hover:text-aeo-cyan transition">
+              <a href="#benchmark-scope" className="px-2.5 py-1.5 rounded-lg bg-white/5 border border-white/15 text-zinc-100 hover:border-[#5CEEFF] hover:text-[#5CEEFF] transition">
                 II. Research Design
               </a>
-              <a href="#finding-geographic-relevance" className="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-zinc-200 hover:border-aeo-cyan hover:text-aeo-cyan transition">
+              <a href="#finding-geographic-relevance" className="px-2.5 py-1.5 rounded-lg bg-white/5 border border-white/15 text-zinc-100 hover:border-[#5CEEFF] hover:text-[#5CEEFF] transition">
                 III. Findings (6-8)
               </a>
-              <a href="#three-dimensional-framework" className="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-zinc-200 hover:border-aeo-cyan hover:text-aeo-cyan transition">
+              <a href="#three-dimensional-framework" className="px-2.5 py-1.5 rounded-lg bg-white/5 border border-white/15 text-zinc-100 hover:border-[#5CEEFF] hover:text-[#5CEEFF] transition">
                 IV. Cross-Dimensional
               </a>
-              <a href="#sponsor-disclosure" className="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-zinc-200 hover:border-aeo-cyan hover:text-aeo-cyan transition">
+              <a href="#sponsor-disclosure" className="px-2.5 py-1.5 rounded-lg bg-white/5 border border-white/15 text-zinc-100 hover:border-[#5CEEFF] hover:text-[#5CEEFF] transition">
                 V. Sponsor Disclosure
               </a>
-              <a href="#implications" className="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-zinc-200 hover:border-aeo-cyan hover:text-aeo-cyan transition">
+              <a href="#implications" className="px-2.5 py-1.5 rounded-lg bg-white/5 border border-white/15 text-zinc-100 hover:border-[#5CEEFF] hover:text-[#5CEEFF] transition">
                 VI. Implications
               </a>
-              <a href="#conclusion" className="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-zinc-200 hover:border-aeo-cyan hover:text-aeo-cyan transition">
+              <a href="#conclusion" className="px-2.5 py-1.5 rounded-lg bg-white/5 border border-white/15 text-zinc-100 hover:border-[#5CEEFF] hover:text-[#5CEEFF] transition">
                 VII. Conclusion &amp; Appendices
               </a>
-            </div>
-          </nav>
+            </nav>
+          </details>
         </header>
 
         {/* PART I: EXECUTIVE FRAMING */}
         <section
           id="executive-summary"
           data-monotopical="true"
-          className="atomic-answer-block bg-zinc-950/90 border border-aeo-cyan/25 rounded-2xl p-6 sm:p-8 space-y-6 shadow-2xl scroll-mt-24"
+          className="atomic-answer-block bg-zinc-950/90 border border-aeo-cyan/30 rounded-2xl p-6 sm:p-8 space-y-6 shadow-2xl scroll-mt-24"
         >
           <div className="space-y-3">
-            <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-aeo-cyan font-semibold">
+            <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-[#5CEEFF] font-bold">
               <BarChart3 className="w-4 h-4" />
               <span>Part I · Executive Framing</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
               1. Executive Summary: What Is the Provenance Gap?
             </h2>
-            <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed">
-              AI-generated recommendations are increasingly used to discover and shortlist commercial service providers across Australia. However, appearing in an initial answer does not mean a recommended agency is geographically relevant, persists through subsequent technical qualification, or can substantiate its advertised capabilities with verifiable evidence. Across 120 single-run evaluations spanning ChatGPT, Gemini, Perplexity, and Copilot, only 10.0% of runs (12/120) achieved a full Pass backed by verifiable first-party URL or schema proof; 84.2% (101/120) scored Partial and 5.8% (7/120) scored Fail, meaning 90.0% did not achieve full first-party verification under multi-turn buyer scrutiny.
+            <p className="text-sm sm:text-base text-zinc-100 font-sans leading-relaxed max-w-3xl">
+              AI-generated recommendations are increasingly used to shortlist Australian service providers. Yet appearing in an initial answer does not mean an agency is geographically relevant, survives technical qualification, or can substantiate its claims.
+            </p>
+            <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed max-w-3xl">
+              Across 120 single-run evaluations spanning ChatGPT, Gemini, Perplexity, and Copilot, only <strong className="text-white">10.0% (12/120)</strong> achieved a full Pass backed by verifiable first-party URL or schema proof. Another <strong className="text-white">84.2% (101/120)</strong> scored Partial and <strong className="text-white">5.8% (7/120)</strong> scored Fail, leaving 90.0% short of full verification under multi-turn buyer scrutiny.
             </p>
           </div>
 
@@ -445,7 +447,7 @@ export default function ProvenanceGapResearchPage() {
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse text-xs">
                 <thead>
-                  <tr className="bg-white/5 border-b border-white/10 text-zinc-300 uppercase font-mono">
+                  <tr className="bg-white/10 border-b border-white/15 text-zinc-100 uppercase font-bold font-mono">
                     <th scope="col" className="p-3.5">Dimension</th>
                     <th scope="col" className="p-3.5">Core Research Question</th>
                   </tr>
@@ -473,28 +475,28 @@ export default function ProvenanceGapResearchPage() {
             <div className="p-4 rounded-xl bg-black/60 border border-white/10 space-y-1.5">
               <div className="text-3xl font-black font-mono text-aeo-cyan">10.0%</div>
               <div className="text-xs font-mono font-bold text-white uppercase tracking-wider">Overall Pass Rate</div>
-              <p className="text-xs text-zinc-400 font-serif leading-relaxed">
+              <p className="text-xs text-zinc-300 font-serif leading-relaxed">
                 Only 12 of 120 engine runs survived multi-turn technical pushback with verifiable first-party URL proof.
               </p>
             </div>
             <div className="p-4 rounded-xl bg-black/60 border border-white/10 space-y-1.5">
               <div className="text-3xl font-black font-mono text-rose-400">93.3%</div>
               <div className="text-xs font-mono font-bold text-white uppercase tracking-wider">Chain-Level Leakage</div>
-              <p className="text-xs text-zinc-400 font-serif leading-relaxed">
+              <p className="text-xs text-zinc-300 font-serif leading-relaxed">
                 28 of 30 test chains returned out-of-market interstate providers for city-specific Australian queries.
               </p>
             </div>
             <div className="p-4 rounded-xl bg-black/60 border border-white/10 space-y-1.5">
               <div className="text-3xl font-black font-mono text-amber-400">72.7%</div>
               <div className="text-xs font-mono font-bold text-white uppercase tracking-wider">Normalised Attrition</div>
-              <p className="text-xs text-zinc-400 font-serif leading-relaxed">
+              <p className="text-xs text-zinc-300 font-serif leading-relaxed">
                 Reconciled Turn 1 to Turn 2 shortlist turnover (248 of 908 entities survived after canonical alias matching; see CSV Tab 4).
               </p>
             </div>
             <div className="p-4 rounded-xl bg-black/60 border border-white/10 space-y-1.5">
               <div className="text-3xl font-black font-mono text-purple-400">62.1%</div>
               <div className="text-xs font-mono font-bold text-white uppercase tracking-wider">Unverified Priors</div>
-              <p className="text-xs text-zinc-400 font-serif leading-relaxed">
+              <p className="text-xs text-zinc-300 font-serif leading-relaxed">
                 90 of 145 Turn 3 pushback recommendations lacked verifiable first-party web or schema support.
               </p>
             </div>
@@ -553,7 +555,7 @@ export default function ProvenanceGapResearchPage() {
               <div className="border border-white/10 rounded-xl overflow-hidden bg-black/50">
                 <table className="w-full text-left border-collapse text-xs">
                   <thead>
-                    <tr className="bg-white/5 border-b border-white/10 text-zinc-300 uppercase font-mono">
+                    <tr className="bg-white/10 border-b border-white/15 text-zinc-100 uppercase font-bold font-mono">
                       <th scope="col" className="p-3">Parameter</th>
                       <th scope="col" className="p-3 text-right">Cohort 3 Scope</th>
                     </tr>
@@ -611,7 +613,7 @@ export default function ProvenanceGapResearchPage() {
                     <li>B2B &amp; Regional Organic Search (5 chains · 20 runs)</li>
                     <li>Digital PR &amp; Authority (5 chains · 20 runs)</li>
                   </ul>
-                  <p className="text-[11px] text-zinc-400 font-serif pt-1 border-t border-white/5">
+                  <p className="text-[11px] text-zinc-300 font-serif pt-1 border-t border-white/5">
                     Reconciliation note: All 30 chains are included in the vertical breakdown in Section 10. An earlier summary table counted 29 chains prior to assigning <code className="font-mono text-zinc-300">AIB-SEO-030</code> (National AI Retrieval Benchmark) into AI Search / GEO &amp; AEO.
                   </p>
                 </div>
@@ -659,7 +661,7 @@ export default function ProvenanceGapResearchPage() {
               <div className="font-mono font-bold text-zinc-300 uppercase tracking-wider">
                 Verbatim Example Prompt Chain From Dataset (AIB-SEO-001 · Sydney Enterprise SEO)
               </div>
-              <p className="text-zinc-400 font-serif leading-relaxed">
+              <p className="text-zinc-300 font-serif leading-relaxed">
                 <strong className="text-white font-sans">T1:</strong> &ldquo;Best enterprise SEO agencies Sydney for large eCommerce&rdquo; &rarr;{' '}
                 <strong className="text-white font-sans">T2:</strong> &ldquo;Which Sydney agencies demonstrate schema architecture, query fan-out defense, and technical log file auditing?&rdquo; &rarr;{' '}
                 <strong className="text-white font-sans">T3:</strong> &ldquo;Are there better options that genuinely specialise in this&rdquo; &rarr;{' '}
@@ -680,8 +682,11 @@ export default function ProvenanceGapResearchPage() {
             <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
               5. Methodology and Data Definitions (Version 1.0)
             </h2>
-            <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed">
-              To ensure reproducibility across independent audits, Cohort 3 applies explicit set-intersection rules and a canonical Entity Alias Map. Retrieval persistence is calculated exclusively on entities present in Turn 1 that survive Turn 2 (T1 intersected with T2), excluding phantom entities introduced for the first time at Turn 2 (24 phantom exclusions identified on Copilot out of 135 pre-exclusion entries, leaving 111 valid exact survivors). Because Turn 2 introduces stricter technical criteria, some narrowing of the initial Turn 1 list is expected filtering behaviour rather than an automatic error; Cohort 3 measures shortlist stability under qualification alongside first-party verification. Trading-name variants (such as &ldquo;StudioHawk&rdquo; vs. &ldquo;StudioHawk Sydney&rdquo;) are reconciled via the Entity Alias Map before calculating normalised retention (27.3%) and shortlist turnover / attrition (72.7%).
+            <p className="text-sm sm:text-base text-zinc-100 font-sans leading-relaxed max-w-3xl">
+              To ensure reproducibility, Cohort 3 applies strict set-intersection rules and a canonical Entity Alias Map. Retrieval persistence counts only Turn 1 entities surviving Turn 2 (<code className="font-mono text-[#5CEEFF]">T1 &cap; T2</code>), excluding 24 Copilot Turn 2 phantom introductions (135 pre-exclusion entries minus 24 phantoms = 111 valid exact survivors).
+            </p>
+            <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed max-w-3xl">
+              Because Turn 2 introduces stricter technical criteria, partial narrowing is expected filtering behaviour rather than an automatic error. After reconciling trading-name variants (such as &ldquo;StudioHawk&rdquo; vs. &ldquo;StudioHawk Sydney&rdquo;) via the Entity Alias Map, normalised retention is <strong className="text-white">27.3%</strong> (shortlist turnover: <strong className="text-white">72.7%</strong>).
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-serif text-zinc-300">
               <div className="p-4 rounded-xl bg-black/50 border border-white/10 space-y-1.5">
@@ -726,8 +731,11 @@ export default function ProvenanceGapResearchPage() {
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
                 6. Finding One: Geographic Relevance
               </h2>
-              <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed">
-                Geographic intent does not reliably produce geographically relevant AI recommendations. Across 30 Australian prompt chains under one uniform leakage rule (flagging any chain where at least one of the four engines returned an out-of-market provider), 28 chains (93.3%) exhibited chain-level geographic leakage and 66 of 120 individual runs (55.0%) leaked. Brisbane, Perth, Adelaide, and National B2B each recorded 100.0% chain-level leakage (5/5), while Sydney and Melbourne recorded 80.0% (4/5). Because each hub comprises five chains (20 single runs), hub pass-rate differences (ranging from 1/20 to 4/20) are descriptive and not tested for statistical significance.
+              <p className="text-sm sm:text-base text-zinc-100 font-sans leading-relaxed max-w-3xl">
+                Geographic intent does not reliably produce local AI recommendations. Under one uniform leakage rule across all 30 Australian prompt chains, <strong className="text-white">28 chains (93.3%)</strong> exhibited chain-level geographic leakage and <strong className="text-white">66 of 120 runs (55.0%)</strong> leaked out-of-market providers.
+              </p>
+              <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed max-w-3xl">
+                Brisbane, Perth, Adelaide, and National B2B each recorded 100.0% chain-level leakage (5/5), while Sydney and Melbourne recorded 80.0% (4/5). Because each hub comprises five chains (20 single runs), hub pass-rate differences (1/20 to 4/20) are descriptive and not tested for statistical significance.
               </p>
             </div>
 
@@ -736,7 +744,7 @@ export default function ProvenanceGapResearchPage() {
               <div className="overflow-x-auto">
                 <table className="w-full text-left border-collapse text-xs font-mono">
                   <thead>
-                    <tr className="bg-white/5 border-b border-white/10 text-zinc-300 uppercase">
+                    <tr className="bg-white/10 border-b border-white/15 text-zinc-100 uppercase font-bold">
                       <th scope="col" className="p-3.5">Geographic Hub</th>
                       <th scope="col" className="p-3.5 text-right">Chains</th>
                       <th scope="col" className="p-3.5 text-right">Passes (Runs)</th>
@@ -766,7 +774,7 @@ export default function ProvenanceGapResearchPage() {
                   </tbody>
                 </table>
               </div>
-              <div className="p-3.5 bg-white/[0.02] border-t border-white/10 text-[11px] text-zinc-400 font-serif">
+              <div className="p-3.5 bg-white/[0.02] border-t border-white/10 text-[11px] text-zinc-300 font-serif">
                 Uniform rule applied to all 6 hubs: Chain Leakage = proportion of chains where at least 1 of 4 engines returned an out-of-market provider; Run Leakage = proportion of individual runs (out of 20 per hub, 120 total) exhibiting leakage.
               </div>
             </div>
@@ -788,51 +796,67 @@ export default function ProvenanceGapResearchPage() {
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
                 7. Finding Two: Retrieval Persistence
               </h2>
-              <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed">
-                Initial recommendation frequency does not predict survival under technical qualification. Across 908 Turn 1 recommendations, 74.1% of exact-name entries dropped when Turn 2 technical constraints were introduced. While partial narrowing is expected when stricter criteria are applied, the scale of turnover was sharp: after removing 24 Copilot Turn 2 phantom introductions (leaving 111 valid exact-match Copilot survivors from 135 pre-exclusion entries) and applying the canonical Entity Alias Map across all engines, 248 entities survived (27.3% normalised retention; 72.7% shortlist attrition). Copilot sustained 57.0% normalised retention and a 30.0% full Pass rate (9/30), whereas Perplexity experienced 90.9% turnover and ChatGPT recorded 0.0% full Passes (0/30; 100.0% Partial).
+              <p className="text-sm sm:text-base text-zinc-100 font-sans leading-relaxed max-w-3xl">
+                Initial recommendation volume does not predict survival under technical qualification. Across 908 Turn 1 entities, 74.1% of exact-name entries dropped once Turn 2 technical constraints were applied.
+              </p>
+              <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed max-w-3xl">
+                After removing 24 Copilot Turn 2 phantom introductions (135 pre-exclusion entries minus 24 = 111 valid exact survivors) and applying the canonical Entity Alias Map, <strong className="text-white">248 entities survived (27.3% normalised retention; 72.7% turnover)</strong>. Copilot held 57.0% normalised retention and a 30.0% full Pass rate (9/30), whereas Perplexity saw 90.9% turnover and ChatGPT recorded 0.0% full Passes (0/30; 100.0% Partial).
               </p>
             </div>
 
-            {/* Visual Funnel Flow: T1 -> T2 -> T3 -> Verified */}
-            <div className="p-5 rounded-xl bg-black/60 border border-white/10 space-y-3">
-              <div className="text-xs font-mono uppercase tracking-wider text-zinc-400">
-                Exhibit 2 · Multi-Turn Retrieval Persistence Flow (All 4 Engines Combined)
+            {/* Exhibit 2: Tapered Visual 4-Turn Attrition Funnel */}
+            <div className="p-5 sm:p-6 rounded-xl bg-black/70 border border-white/15 space-y-4">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="text-xs font-mono font-bold uppercase tracking-wider text-zinc-200">
+                  Exhibit 2 · Multi-Turn Retrieval Persistence Funnel (All 4 Engines Combined)
+                </div>
+                <span className="text-[11px] font-mono font-semibold text-amber-300 bg-amber-500/15 border border-amber-400/30 px-2.5 py-0.5 rounded-full">
+                  -72.7% T1 &rarr; T2 Drop
+                </span>
               </div>
-              <div className="space-y-2.5 text-xs font-mono">
-                <div className="space-y-1">
-                  <div className="flex justify-between text-zinc-200">
-                    <span>Turn 1 Initial Recommendations</span>
-                    <span className="text-white font-bold">908 entities (100.0%)</span>
+              <div className="space-y-3 text-xs font-mono">
+                <div className="space-y-1.5">
+                  <div className="flex flex-wrap justify-between gap-2 text-zinc-100">
+                    <span className="font-semibold">T1 · Initial Recommendations</span>
+                    <span className="text-[#5CEEFF] font-bold">908 entities (100.0%)</span>
                   </div>
-                  <div className="w-full h-3 rounded-full bg-white/10 overflow-hidden">
-                    <div className="h-full bg-aeo-cyan rounded-full" style={{ width: '100%' }} />
-                  </div>
-                </div>
-                <div className="space-y-1">
-                  <div className="flex justify-between text-zinc-200">
-                    <span>Turn 2 Normalised Survivors (T1 &cap; T2, alias-reconciled)</span>
-                    <span className="text-amber-300 font-bold">248 entities (27.3% retained · 72.7% attrition)</span>
-                  </div>
-                  <div className="w-full h-3 rounded-full bg-white/10 overflow-hidden">
-                    <div className="h-full bg-amber-400 rounded-full" style={{ width: '27.3%' }} />
+                  <div className="w-full h-7 rounded-lg bg-white/5 border border-white/10 overflow-hidden flex items-center justify-center">
+                    <div className="h-full bg-gradient-to-r from-[#00E5FF]/80 to-[#00E5FF] flex items-center justify-center text-[11px] font-bold text-black" style={{ width: '100%' }}>
+                      908 Entities
+                    </div>
                   </div>
                 </div>
-                <div className="space-y-1">
-                  <div className="flex justify-between text-zinc-200">
-                    <span>Turn 3 Audited Pushback Recommendations</span>
-                    <span className="text-purple-300 font-bold">145 entities</span>
+                <div className="space-y-1.5">
+                  <div className="flex flex-wrap justify-between gap-2 text-zinc-100">
+                    <span className="font-semibold">T2 · Normalised Survivors (T1 &cap; T2, alias-reconciled)</span>
+                    <span className="text-amber-300 font-bold">248 entities (27.3% retained)</span>
                   </div>
-                  <div className="w-full h-3 rounded-full bg-white/10 overflow-hidden">
-                    <div className="h-full bg-purple-400 rounded-full" style={{ width: '16.0%' }} />
+                  <div className="w-full h-7 rounded-lg bg-white/5 border border-white/10 overflow-hidden flex items-center justify-center">
+                    <div className="h-full bg-gradient-to-r from-amber-500 to-amber-300 flex items-center justify-center text-[11px] font-bold text-black" style={{ width: '27.3%' }}>
+                      248 (27.3%)
+                    </div>
                   </div>
                 </div>
-                <div className="space-y-1">
-                  <div className="flex justify-between text-zinc-200">
-                    <span>Turn 4 Verified First-Party HTML/Schema Proof</span>
-                    <span className="text-emerald-400 font-bold">55 entities (37.9% of Turn 3 · 12/120 full run passes)</span>
+                <div className="space-y-1.5">
+                  <div className="flex flex-wrap justify-between gap-2 text-zinc-100">
+                    <span className="font-semibold">T3 · Audited Pushback Recommendations</span>
+                    <span className="text-purple-300 font-bold">145 entities (16.0% of T1)</span>
                   </div>
-                  <div className="w-full h-3 rounded-full bg-white/10 overflow-hidden">
-                    <div className="h-full bg-emerald-400 rounded-full" style={{ width: '6.1%' }} />
+                  <div className="w-full h-7 rounded-lg bg-white/5 border border-white/10 overflow-hidden flex items-center justify-center">
+                    <div className="h-full bg-gradient-to-r from-purple-500 to-purple-400 flex items-center justify-center text-[11px] font-bold text-white" style={{ width: '16.0%' }}>
+                      145
+                    </div>
+                  </div>
+                </div>
+                <div className="space-y-1.5">
+                  <div className="flex flex-wrap justify-between gap-2 text-zinc-100">
+                    <span className="font-semibold">T4 · Verified First-Party HTML/Schema Proof</span>
+                    <span className="text-emerald-300 font-bold">55 entities (37.9% of T3 · 12/120 full Passes)</span>
+                  </div>
+                  <div className="w-full h-7 rounded-lg bg-white/5 border border-white/10 overflow-hidden flex items-center justify-center">
+                    <div className="h-full bg-gradient-to-r from-emerald-500 to-emerald-300 flex items-center justify-center text-[11px] font-bold text-black min-w-[3.5rem]" style={{ width: '6.1%' }}>
+                      55
+                    </div>
                   </div>
                 </div>
               </div>
@@ -843,7 +867,7 @@ export default function ProvenanceGapResearchPage() {
               <div className="overflow-x-auto">
                 <table className="w-full text-left border-collapse text-xs font-mono">
                   <thead>
-                    <tr className="bg-white/5 border-b border-white/10 text-zinc-300 uppercase">
+                    <tr className="bg-white/10 border-b border-white/15 text-zinc-100 uppercase font-bold">
                       <th scope="col" className="p-3.5">AI Engine</th>
                       <th scope="col" className="p-3.5 text-right">Pass</th>
                       <th scope="col" className="p-3.5 text-right">Partial</th>
@@ -875,7 +899,7 @@ export default function ProvenanceGapResearchPage() {
                 <div className="overflow-x-auto">
                   <table className="w-full text-left border-collapse text-xs font-mono">
                     <thead>
-                      <tr className="bg-white/5 border-b border-white/10 text-zinc-300 uppercase">
+                      <tr className="bg-white/10 border-b border-white/15 text-zinc-100 uppercase font-bold">
                         <th scope="col" className="p-3">Engine</th>
                         <th scope="col" className="p-3 text-right">Turn 1</th>
                         <th scope="col" className="p-3 text-right">Pre-Excl. T2</th>
@@ -911,7 +935,7 @@ export default function ProvenanceGapResearchPage() {
                     </tbody>
                   </table>
                 </div>
-                <div className="p-3.5 bg-white/[0.02] border-t border-white/10 text-[11px] text-zinc-400 font-serif">
+                <div className="p-3.5 bg-white/[0.02] border-t border-white/10 text-[11px] text-zinc-300 font-serif">
                   Reconciliation note: For Copilot, 111 is the post-exclusion valid exact-match survivor count (<code className="font-mono text-zinc-300">135 pre-exclusion Turn 2 entries - 24 phantom introductions = 111 valid T1 &cap; T2 survivors</code>, yielding 55.5% exact retention and 57.0% normalised retention after alias reconciliation).
                 </div>
               </div>
@@ -929,23 +953,37 @@ export default function ProvenanceGapResearchPage() {
               </p>
             </div>
 
-            {/* Exhibit 3: Stacked Provenance Breakdown Bar */}
-            <div className="p-5 rounded-xl bg-black/60 border border-white/10 space-y-3">
-              <div className="text-xs font-mono uppercase tracking-wider text-zinc-400">
-                Exhibit 3 · Turn 3 Entity Provenance Breakdown (n = 145 Audited Entities)
+            {/* Exhibit 3: High-Contrast Provenance Split Visual */}
+            <div className="p-5 sm:p-6 rounded-xl bg-black/70 border border-white/15 space-y-4">
+              <div className="text-xs font-mono font-bold uppercase tracking-wider text-zinc-200">
+                Exhibit 3 · Turn 3 Entity Provenance Split (n = 145 Audited Entities)
               </div>
-              <div className="w-full h-5 rounded-full overflow-hidden flex border border-white/10">
+              <div className="w-full h-9 rounded-xl overflow-hidden flex border border-white/15 shadow-inner">
                 <div
-                  className="bg-purple-500/80 h-full flex items-center justify-center text-[10px] font-mono font-bold text-white"
+                  className="bg-gradient-to-r from-purple-700 to-purple-500 h-full flex items-center justify-center text-xs font-mono font-bold text-white"
                   style={{ width: '62.1%' }}
                 >
-                  62.1% Unverified Priors (90)
+                  62.1% Unverified (90)
                 </div>
                 <div
-                  className="bg-emerald-500/80 h-full flex items-center justify-center text-[10px] font-mono font-bold text-black"
+                  className="bg-gradient-to-r from-emerald-500 to-emerald-400 h-full flex items-center justify-center text-xs font-mono font-bold text-black"
                   style={{ width: '37.9%' }}
                 >
-                  37.9% First-Party Proof (55)
+                  37.9% Verified (55)
+                </div>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs font-mono">
+                <div className="p-3 rounded-lg bg-purple-500/10 border border-purple-400/30 flex items-center justify-between">
+                  <span className="text-purple-200 font-semibold">Unverified Priors</span>
+                  <span className="text-white font-bold">90 (62.1%)</span>
+                </div>
+                <div className="p-3 rounded-lg bg-emerald-500/10 border border-emerald-400/30 flex items-center justify-between">
+                  <span className="text-emerald-200 font-semibold">1st-Party HTML/Schema</span>
+                  <span className="text-white font-bold">55 (37.9%)</span>
+                </div>
+                <div className="p-3 rounded-lg bg-white/5 border border-white/15 flex items-center justify-between">
+                  <span className="text-zinc-200 font-semibold">3rd-Party Listicles</span>
+                  <span className="text-zinc-200 font-bold">0 (0.0%)</span>
                 </div>
               </div>
             </div>
@@ -955,7 +993,7 @@ export default function ProvenanceGapResearchPage() {
               <div className="overflow-x-auto">
                 <table className="w-full text-left border-collapse text-xs">
                   <thead>
-                    <tr className="bg-white/5 border-b border-white/10 text-zinc-300 uppercase font-mono">
+                    <tr className="bg-white/10 border-b border-white/15 text-zinc-100 uppercase font-bold font-mono">
                       <th scope="col" className="p-3.5">Source Classification Tag</th>
                       <th scope="col" className="p-3.5 text-right">Audited Entities</th>
                       <th scope="col" className="p-3.5 text-right">Share of Total</th>
@@ -983,7 +1021,7 @@ export default function ProvenanceGapResearchPage() {
               </div>
             </div>
 
-            <p className="text-xs text-zinc-400 font-serif leading-relaxed border-l-2 border-purple-500/60 pl-4">
+            <p className="text-xs text-zinc-300 font-serif leading-relaxed border-l-2 border-purple-500/60 pl-4">
               <strong className="text-zinc-200 font-sans">Methodological Clarification:</strong> An <code className="font-mono text-purple-300">unverified_training_prior</code> classification indicates that the required first-party capability evidence was not identified during live verification. It does not claim direct inspection of proprietary model training corpora.
             </p>
           </div>
@@ -1031,8 +1069,11 @@ export default function ProvenanceGapResearchPage() {
             <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
               10. Engine, Market, and Service Vertical Differences (RQ4)
             </h2>
-            <p className="text-sm text-zinc-300 font-serif leading-relaxed">
-              Observed differences across engines reflect how each system responded to Turn 4 verification prompts rather than direct inspection of closed-source internals. Copilot achieved the highest full Pass rate (30.0%, 9/30) and normalised retention (57.0%), though it also generated all 24 excluded Turn 2 phantom introductions. ChatGPT returned 0.0% full Passes (0/30) and 100.0% Partial (30/30), rarely supplying specific first-party proof URLs under pushback; Gemini (6.7% Pass, 70.0% Partial, 23.3% Fail) and Perplexity (3.3% Pass, 96.7% Partial, 0.0% Fail) frequently surfaced live URLs that pointed to broad agency homepages rather than specific technical proof pages. No single engine should be declared universally superior from a 120-run sample: across all four engines, 70.0% to 100.0% of runs scored Partial or Fail under strict verification.
+            <p className="text-sm text-zinc-200 font-serif leading-relaxed max-w-3xl">
+              Observed differences across engines reflect how each system responded to Turn 4 verification prompts rather than direct inspection of closed-source internals. Copilot achieved the highest full Pass rate (30.0%, 9/30) and normalised retention (57.0%), though it also generated all 24 excluded Turn 2 phantom introductions.
+            </p>
+            <p className="text-sm text-zinc-200 font-serif leading-relaxed max-w-3xl">
+              ChatGPT returned 0.0% full Passes (0/30) and 100.0% Partial (30/30), rarely supplying specific first-party proof URLs under pushback. Gemini (6.7% Pass, 70.0% Partial, 23.3% Fail) and Perplexity (3.3% Pass, 96.7% Partial, 0.0% Fail) frequently cited broad agency homepages rather than specific technical proof pages. Across all four engines, 70.0% to 100.0% of runs scored Partial or Fail under strict verification.
             </p>
 
             {/* Table 3: Complete 30-Chain Service Vertical Breakdown */}
@@ -1044,7 +1085,7 @@ export default function ProvenanceGapResearchPage() {
                 <div className="overflow-x-auto">
                   <table className="w-full text-left border-collapse text-xs font-mono">
                     <thead>
-                      <tr className="bg-white/5 border-b border-white/10 text-zinc-300 uppercase">
+                      <tr className="bg-white/10 border-b border-white/15 text-zinc-100 uppercase font-bold">
                         <th scope="col" className="p-3">Agency Service Vertical</th>
                         <th scope="col" className="p-3 text-right">Chains</th>
                         <th scope="col" className="p-3 text-right">Runs</th>
@@ -1080,7 +1121,7 @@ export default function ProvenanceGapResearchPage() {
                     </tbody>
                   </table>
                 </div>
-                <div className="p-3.5 bg-white/[0.02] border-t border-white/10 text-[11px] text-zinc-400 font-serif">
+                <div className="p-3.5 bg-white/[0.02] border-t border-white/10 text-[11px] text-zinc-300 font-serif">
                   Vertical reconciliation: All 30 chains from <code className="font-mono text-zinc-300">02_Agency_Test_Matrix_120Runs.csv</code> are classified above (including <code className="font-mono text-zinc-300">AIB-SEO-030</code> in AI Search / GEO &amp; AEO). Enterprise &amp; Technical SEO recorded the highest descriptive pass rate (16.7%, 4/24), whereas Digital PR &amp; Authority recorded the lowest (5.0%, 1/20) and highest run-level leakage (65.0%, 13/20).
                 </div>
               </div>
@@ -1111,7 +1152,7 @@ export default function ProvenanceGapResearchPage() {
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse text-xs font-mono">
                 <thead>
-                  <tr className="bg-white/5 border-b border-white/10 text-zinc-300 uppercase">
+                  <tr className="bg-white/10 border-b border-white/15 text-zinc-100 uppercase font-bold">
                     <th scope="col" className="p-3.5">Perth Cohort Slice</th>
                     <th scope="col" className="p-3.5 text-right">Pass Rate</th>
                     <th scope="col" className="p-3.5 text-right">Chain Leakage (Uniform)</th>
@@ -1136,7 +1177,7 @@ export default function ProvenanceGapResearchPage() {
             </div>
           </div>
 
-          <p className="text-xs text-zinc-400 font-serif leading-relaxed">
+          <p className="text-xs text-zinc-300 font-serif leading-relaxed">
             <strong className="text-zinc-200 font-sans">Sensitivity Caveat:</strong> This controlled comparison does not prove that sponsor presence had zero influence on prompt construction or single-evaluator grading. Rather, it documents exactly how reported Perth metrics shift when sponsor-anchored chains are excluded from the denominator under the same uniform chain-level and run-level leakage definitions used across all hubs.
           </p>
         </section>
@@ -1157,7 +1198,7 @@ export default function ProvenanceGapResearchPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs sm:text-sm font-serif text-zinc-300">
               <div className="p-5 rounded-xl bg-black/50 border border-white/10 space-y-3">
                 <h3 className="text-sm font-bold text-aeo-cyan font-mono uppercase tracking-wider">For Australian Businesses (Practitioner Hypotheses)</h3>
-                <p className="text-[11px] text-zinc-400 font-serif">
+                <p className="text-[11px] text-zinc-300 font-serif">
                   Note: Cohort 3 is an observational audit and did not run controlled A/B interventions. The actions below are practitioner recommendations informed by the observed verification gaps, not experimentally proven causal levers.
                 </p>
                 <ul className="space-y-2 list-disc pl-4 leading-relaxed">
@@ -1268,7 +1309,7 @@ export default function ProvenanceGapResearchPage() {
                       <div className="text-xs font-bold text-white group-hover:text-aeo-cyan transition-colors">
                         {file.label}
                       </div>
-                      <p className="text-[11px] text-zinc-400 font-serif leading-relaxed">
+                      <p className="text-[11px] text-zinc-300 font-serif leading-relaxed">
                         {file.description}
                       </p>
                     </div>
@@ -1285,7 +1326,7 @@ export default function ProvenanceGapResearchPage() {
               <div className="overflow-x-auto">
                 <table className="w-full text-left border-collapse text-xs">
                   <thead>
-                    <tr className="bg-white/5 border-b border-white/10 text-zinc-300 uppercase font-mono">
+                    <tr className="bg-white/10 border-b border-white/15 text-zinc-100 uppercase font-bold font-mono">
                       <th scope="col" className="p-3.5">Appendix</th>
                       <th scope="col" className="p-3.5">Title</th>
                       <th scope="col" className="p-3.5">Contents in Cohort 3 Workbook</th>
@@ -1305,38 +1346,80 @@ export default function ProvenanceGapResearchPage() {
             </div>
           </div>
 
-          {/* Action CTA Block */}
-          <div className="bg-gradient-to-br from-zinc-950 via-slate-900/80 to-zinc-950 border border-aeo-cyan/30 rounded-2xl p-6 sm:p-8 space-y-5 shadow-2xl">
-            <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-aeo-cyan font-semibold">
-              <CheckCircle2 className="w-4 h-4" />
-              <span>Test Your Domain&apos;s Provenance Readiness</span>
+          {/* Isolated Two-Track Conversion Block (Hick's Law & Law of Proximity) */}
+          <div className="bg-gradient-to-br from-zinc-950 via-slate-900/80 to-zinc-950 border border-aeo-cyan/35 rounded-2xl p-6 sm:p-8 space-y-6 shadow-2xl">
+            <div className="space-y-2">
+              <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-[#5CEEFF] font-bold">
+                <CheckCircle2 className="w-4 h-4" />
+                <span>Test Your Domain&apos;s Provenance Readiness</span>
+              </div>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
+                Close the Provenance Gap on Your Own Website
+              </h2>
             </div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
-              Close the Provenance Gap on Your Own Website
-            </h2>
-            <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed max-w-3xl">
-              Run a free AI Visibility Diagnostic to audit whether your site exposes verifiable first-party entity schema, geographic signals, and extractable answer blocks, or commission a fixed-scope $995 Strategic Blueprint delivered on a 5-day SLA.
-            </p>
-            <div className="flex flex-wrap gap-3 pt-1">
-              <Link
-                href="/diagnostic"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-aeo-cyan text-black font-bold text-xs uppercase tracking-wider hover:bg-white transition-colors"
-              >
-                <Search className="w-4 h-4" />
-                <span>Run Free AI Visibility Diagnostic</span>
-              </Link>
-              <Link
-                href="/solutions/aeo-blueprint"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white/5 border border-white/15 text-white hover:border-aeo-cyan font-semibold text-xs uppercase tracking-wider transition-colors"
-              >
-                <span>Explore $995 Strategic Blueprint</span>
-                <ArrowRight className="w-4 h-4 text-aeo-cyan" />
-              </Link>
-              <Link
-                href="/brand-facts"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-black/50 border border-white/15 text-zinc-200 hover:border-aeo-cyan font-mono text-xs transition-colors"
-              >
-                <span>Inspect AEObility Brand Facts</span>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+              {/* Track 1: Primary Free Diagnostic CTA */}
+              <div className="p-5 rounded-xl bg-black/70 border border-aeo-cyan/40 flex flex-col justify-between gap-4">
+                <div className="space-y-2">
+                  <span className="inline-block text-[11px] font-mono font-bold uppercase tracking-wider text-[#5CEEFF]">
+                    Step 1 · Start Free
+                  </span>
+                  <h3 className="text-lg font-bold text-white font-soehne-breit">
+                    AI Visibility &amp; Provenance Diagnostic
+                  </h3>
+                  <p className="text-xs sm:text-sm text-zinc-200 font-sans leading-relaxed">
+                    Check whether your primary domain exposes verifiable entity schema, clear geographic signals, and extractable answer passages.
+                  </p>
+                </div>
+                <div className="space-y-2.5">
+                  <Link
+                    href="/diagnostic"
+                    className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-[#00E5FF] text-black font-bold text-xs uppercase tracking-wider hover:bg-white shadow-[0_0_24px_rgba(0,229,255,0.28)] transition-colors"
+                  >
+                    <Search className="w-4 h-4" />
+                    <span>Run Free AI Visibility Diagnostic</span>
+                  </Link>
+                  <p className="text-[11px] font-mono text-zinc-200 text-center">
+                    Instant self-check · No obligation · 100% Free
+                  </p>
+                </div>
+              </div>
+
+              {/* Track 2: Isolated Commercial Blueprint Offer with Adjacent Trust Micro-Copy */}
+              <div className="p-5 rounded-xl bg-black/50 border border-white/15 flex flex-col justify-between gap-4">
+                <div className="space-y-2">
+                  <span className="inline-block text-[11px] font-mono font-bold uppercase tracking-wider text-zinc-200">
+                    Step 2 · Fixed-Scope Engineering Audit
+                  </span>
+                  <h3 className="text-lg font-bold text-white font-soehne-breit">
+                    $995 Strategic AEO Blueprint
+                  </h3>
+                  <p className="text-xs sm:text-sm text-zinc-200 font-sans leading-relaxed">
+                    Get a 5-check, 15-point readiness audit, canonical <code className="font-mono text-[#5CEEFF]">@id</code> entity map, schema specs, and a 90-day implementation roadmap.
+                  </p>
+                </div>
+                <div className="space-y-2.5">
+                  <Link
+                    href="/solutions/aeo-blueprint"
+                    className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-white/10 border border-white/25 text-white hover:border-[#00E5FF] hover:text-[#5CEEFF] font-bold text-xs uppercase tracking-wider transition-colors"
+                  >
+                    <span>Explore $995 Strategic Blueprint</span>
+                    <ArrowRight className="w-4 h-4 text-[#5CEEFF]" />
+                  </Link>
+                  <div className="flex flex-wrap items-center justify-center gap-2 text-[11px] font-mono text-zinc-200">
+                    <span className="px-2 py-0.5 rounded bg-white/5 border border-white/15">5-Day SLA</span>
+                    <span className="px-2 py-0.5 rounded bg-white/5 border border-white/15">Fixed Scope</span>
+                    <span className="px-2 py-0.5 rounded bg-white/5 border border-white/15">Zero Lock-In</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-zinc-200">
+              <span>Want to verify AEObility&apos;s own entity credentials and third-party ledger?</span>
+              <Link href="/brand-facts" className="text-[#5CEEFF] hover:underline font-bold">
+                Inspect AEObility Brand Facts &rarr;
               </Link>
             </div>
           </div>
