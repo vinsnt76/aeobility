@@ -146,10 +146,10 @@ Canonical ledger: `https://aeobility.com.au/brand-facts#third-party-mentions`
 - **H1**: Why Query Fan-Out Bypasses Your Pillar Pages (And How to Fix the Retrieval Architecture)
 - **Summary**: Comprehensive 8-step field-journal guide explaining Google AI Search, AI Overviews, and AI Mode retrieval mechanics. Details how background query fan-out decomposes complex prompts into secondary subtopics, causing positional bias and context dilution on traditional 4,000-word guides. Features real-world Australian trade case study on buffalo grass bindii removal, a 4-step implementation playbook, Pew Research Center organic click benchmarks, and an explicit limits framework.
 
-### Original Research Node: `/research/digital-pr-vs-passage-retrieval-australia`
-- **Title**: The Provenance Gap: AI Agency Benchmark 2026 | AEObility
-- **H1**: The Provenance Gap: Testing AI Recommendations Across Australia's Digital Agency Market
-- **Summary**: 120-run, four-engine Cohort 3 benchmark (ChatGPT, Gemini, Perplexity, Copilot) evaluating geographic relevance, multi-turn retrieval persistence, and first-party entity verification across Australian agency discovery. Headline metrics: 10.0% overall pass rate (12/120), 72.7% normalised Turn 2 attrition (248/908 surviving entities), 93.3% chain-level geographic leakage (28/30 chains), and 62.1% unverified training priors at Turn 3 (90/145 entities). Open dataset published under CC BY 4.0.
+### Original Research Node: `/research/ai-agency-recommendations-australia-benchmark`
+- **Title**: AI Agency Recommendations Australia: 2026 Study | AEObility
+- **H1**: AI Agency Recommendations in Australia (2026 Benchmark): The Provenance Gap
+- **Summary**: 120-run, four-engine Cohort 3 benchmark (ChatGPT, Gemini, Perplexity, Copilot) across 6 Australian cities evaluating interstate geographic leakage, multi-turn shortlist persistence, and first-party proof. Headline metrics: 10.0% full Pass rate (12/120; 84.2% Partial, 5.8% Fail), 72.7% normalised Turn 2 attrition (248/908 surviving entities), 93.3% chain-level interstate leakage (28/30 chains; 55.0% of runs), and 62.1% unverified training priors at Turn 3 (90/145 entities). Open CSV dataset (`AEObility-NAAIRB-2026-C3`) published under CC BY 4.0.
 
 ### Node: `/knowledge-hub/articles/seo-vs-geo-red-flags`
 - **Title**: 5 Critical Signals Your Business Needs GEO (Not Just Traditional SEO)

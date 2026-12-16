@@ -22,7 +22,7 @@ import {
   ChevronDown,
 } from 'lucide-react';
 
-const CANONICAL_URL = 'https://aeobility.com.au/research/digital-pr-vs-passage-retrieval-australia';
+const CANONICAL_URL = 'https://aeobility.com.au/research/ai-agency-recommendations-australia-benchmark';
 const DATASET_SHEET_URL =
   'https://docs.google.com/spreadsheets/d/12ErJzwc7fuIZvpyeWHpqnmkjIEDr2v6YkRHIUE5DIh4/edit?usp=drive_web';
 
@@ -70,16 +70,16 @@ const DATASET_FILES = [
 ];
 
 export const metadata: Metadata = {
-  title: 'The Provenance Gap: AI Agency Benchmark 2026 | AEObility',
+  title: 'AI Agency Recommendations Australia: 2026 Study | AEObility',
   description:
-    '120-run, four-engine Australian AI retrieval benchmark testing geographic relevance, 72.7% attrition, and first-party entity verification.',
+    '120 runs across 4 AI engines and 6 Australian cities: 93.3% interstate leakage, 72.7% multi-turn attrition, and only 10.0% full first-party proof.',
   alternates: {
     canonical: CANONICAL_URL,
   },
   openGraph: {
-    title: 'The Provenance Gap: AI Agency Benchmark 2026 | AEObility',
+    title: 'AI Agency Recommendations Australia: 2026 Study | AEObility',
     description:
-      '120-run, four-engine Australian AI retrieval benchmark testing geographic relevance, 72.7% attrition, and first-party entity verification.',
+      '120 runs across 4 AI engines and 6 Australian cities: 93.3% interstate leakage, 72.7% multi-turn attrition, and only 10.0% full first-party proof.',
     url: CANONICAL_URL,
     siteName: 'AEObility',
     locale: 'en_AU',
@@ -89,17 +89,20 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'The Provenance Gap: AI Agency Benchmark 2026 | AEObility',
+    title: 'AI Agency Recommendations Australia: 2026 Study | AEObility',
     description:
-      '120-run, four-engine Australian AI retrieval benchmark testing geographic relevance, 72.7% attrition, and first-party entity verification.',
+      '120 runs across 4 AI engines and 6 Australian cities: 93.3% interstate leakage, 72.7% multi-turn attrition, and only 10.0% full first-party proof.',
   },
   keywords: [
-    'The Provenance Gap',
-    'AI retrieval benchmark Australia',
-    'Answer Engine Optimisation research',
-    'Generative Engine Optimisation benchmark',
-    'entity provenance verification',
-    'ChatGPT Gemini Perplexity Copilot study',
+    'AI agency recommendations Australia',
+    'AI search Australia',
+    'AI agency benchmark',
+    'ChatGPT agency recommendations',
+    'AI search accuracy',
+    'AI visibility Australia',
+    'AI search citations',
+    'AI search Perth',
+    'AEO Australia',
   ],
 };
 
@@ -215,6 +218,34 @@ const PROVENANCE_AUDIT_TABLE = [
   },
 ];
 
+const BENCHMARK_FAQS = [
+  {
+    question: 'How accurate are AI agency recommendations in Australia?',
+    answer:
+      'Across 120 single-run tests spanning ChatGPT, Gemini, Perplexity, and Microsoft Copilot across six Australian hubs, only 10.0% of runs (12 of 120) passed multi-turn verification with verifiable first-party URL or schema proof. Another 84.2% (101 of 120) scored Partial and 5.8% (7 of 120) scored Fail.',
+  },
+  {
+    question: 'How often do AI engines recommend interstate agencies for local searches?',
+    answer:
+      'Under a uniform leakage rule across all 30 prompt chains, 93.3% of chains (28 of 30) and 55.0% of individual engine runs (66 of 120) returned out-of-market interstate providers for city-specific Australian queries. Brisbane, Perth, Adelaide, and National B2B each recorded 100.0% chain-level leakage, while Sydney and Melbourne recorded 80.0%.',
+  },
+  {
+    question: 'How many AI agency recommendations survive technical follow-up questions?',
+    answer:
+      'Across 908 initial Turn 1 recommendations, only 248 entities survived Turn 2 technical qualification after applying the canonical Entity Alias Map and excluding 24 Copilot phantom introductions (27.3% normalised retention; 72.7% shortlist attrition).',
+  },
+  {
+    question: 'Which AI search engine had the highest verification pass rate in Australia?',
+    answer:
+      'Microsoft Copilot recorded the highest full Pass rate at 30.0% (9 of 30 chains) and 57.0% normalised Turn 2 retention, followed by Gemini at 6.7% (2 of 30), Perplexity at 3.3% (1 of 30), and ChatGPT at 0.0% (0 of 30; 100.0% Partial).',
+  },
+  {
+    question: 'Do third-party directories or roundups count as first-party proof in AI search verification?',
+    answer:
+      'No. Across all 145 Turn 3 pushback recommendations audited in Cohort 3, 62.1% (90 entities) lacked identifiable first-party domain proof, 37.9% (55 entities) were verified via first-party HTML or schema on the agency primary domain, and third-party listicles or directories contributed 0.0% valid capability verifications.',
+  },
+];
+
 const APPENDICES = [
   { code: 'Appendix A', title: 'Complete Prompt-Chain Templates', detail: 'Four-turn buyer discovery, qualification, pushback, and verification prompt protocols.' },
   { code: 'Appendix B', title: 'Engine & Model Configurations', detail: 'Model snapshots, session isolation, and execution parameters for ChatGPT, Gemini, Perplexity, and Copilot.' },
@@ -250,12 +281,12 @@ export default function ProvenanceGapResearchPage() {
         },
       },
       {
-        '@type': 'TechArticle',
+        '@type': 'ScholarlyArticle',
         '@id': `${CANONICAL_URL}#article`,
-        headline: "The Provenance Gap: Testing AI Recommendations Across Australia's Digital Agency Market",
-        name: 'The Provenance Gap: AI Recommendations Under Scrutiny',
+        headline: 'AI Agency Recommendations in Australia (2026 Benchmark): The Provenance Gap',
+        name: 'AI Agency Recommendations Australia: 2026 Study',
         description:
-          'A 120-run, four-engine national whitepaper analysing geographic relevance, retrieval persistence, and first-party entity verification across 30 Australian agency prompt chains.',
+          'A 120-run, four-engine Australian benchmark testing interstate geographic leakage, multi-turn retrieval persistence, and first-party proof across 30 agency prompt chains.',
         datePublished: '2026-12-16',
         dateModified: '2026-12-16',
         inLanguage: 'en-AU',
@@ -279,10 +310,22 @@ export default function ProvenanceGapResearchPage() {
           '@id': `${CANONICAL_URL}#dataset`,
         },
         about: [
-          { '@type': 'Thing', name: 'Generative Engine Optimisation' },
+          { '@type': 'Thing', name: 'AI Search Recommendations Australia' },
           { '@type': 'Thing', name: 'Answer Engine Optimisation' },
           { '@type': 'Thing', name: 'Entity Provenance' },
         ],
+      },
+      {
+        '@type': 'FAQPage',
+        '@id': `${CANONICAL_URL}#faq`,
+        mainEntity: BENCHMARK_FAQS.map((item) => ({
+          '@type': 'Question',
+          name: item.question,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: item.answer,
+          },
+        })),
       },
       {
         '@type': 'Dataset',
@@ -348,10 +391,10 @@ export default function ProvenanceGapResearchPage() {
 
           <div className="space-y-3">
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight text-white font-soehne-breit">
-              The Provenance Gap: Testing AI Recommendations Across Australia&apos;s Digital Agency Market
+              AI Agency Recommendations in Australia (2026 Benchmark): The Provenance Gap
             </h1>
             <p className="text-base sm:text-xl text-zinc-200 font-serif leading-relaxed max-w-4xl">
-              AI Recommendations Under Scrutiny: A National Benchmark of Geographic Relevance, Retrieval Persistence, and Entity Provenance.
+              Testing ChatGPT, Gemini, Perplexity, and Copilot across 6 Australian cities for interstate leakage, multi-turn shortlist persistence, and verifiable first-party proof.
             </p>
             <p className="text-xs sm:text-sm font-mono font-semibold text-[#5CEEFF]">
               30 agency prompt chains · 6 geographic hubs · 4 AI engines · 120 model runs
@@ -432,14 +475,24 @@ export default function ProvenanceGapResearchPage() {
               <span>Part I · Executive Framing</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
-              1. Executive Summary: What Is the Provenance Gap?
+              1. Executive Summary: How Accurate Are AI Agency Recommendations in Australia?
             </h2>
             <p className="text-sm sm:text-base text-zinc-100 font-sans leading-relaxed max-w-3xl">
-              AI-generated recommendations are increasingly used to shortlist Australian service providers. Yet appearing in an initial answer does not mean an agency is geographically relevant, survives technical qualification, or can substantiate its claims.
+              90.0% of AI agency recommendations in Australia did not achieve full multi-turn first-party verification. Across 120 single-run tests spanning ChatGPT, Gemini, Perplexity, and Copilot across six Australian markets, only <strong className="text-white">10.0% (12/120)</strong> achieved a full Pass backed by verifiable first-party URL or schema proof, while <strong className="text-white">84.2% (101/120)</strong> scored Partial and <strong className="text-white">5.8% (7/120)</strong> scored Fail.
             </p>
-            <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed max-w-3xl">
-              Across 120 single-run evaluations spanning ChatGPT, Gemini, Perplexity, and Copilot, only <strong className="text-white">10.0% (12/120)</strong> achieved a full Pass backed by verifiable first-party URL or schema proof. Another <strong className="text-white">84.2% (101/120)</strong> scored Partial and <strong className="text-white">5.8% (7/120)</strong> scored Fail, leaving 90.0% short of full verification under multi-turn buyer scrutiny.
-            </p>
+
+            {/* Extractable Key Findings Box */}
+            <div className="p-4 sm:p-5 rounded-xl bg-black/70 border border-aeo-cyan/30 space-y-2.5">
+              <div className="text-xs font-mono font-bold uppercase tracking-wider text-[#5CEEFF]">
+                Key Findings at a Glance (Cohort 3 · 120 Model Runs)
+              </div>
+              <ul className="space-y-1.5 text-xs sm:text-sm text-zinc-200 font-sans list-disc pl-5 leading-relaxed">
+                <li><strong className="text-white">Low Full Verification (10.0% Pass):</strong> Only 12 of 120 runs sustained verifiable first-party domain proof under multi-turn scrutiny (Copilot 30.0%, Gemini 6.7%, Perplexity 3.3%, ChatGPT 0.0%).</li>
+                <li><strong className="text-white">Widespread Interstate Leakage (93.3% of Chains):</strong> 28 of 30 test chains and 55.0% of runs (66/120) returned out-of-market agencies for city-specific queries across Sydney, Melbourne, Brisbane, Perth, Adelaide, and National B2B.</li>
+                <li><strong className="text-white">High Multi-Turn Shortlist Attrition (72.7%):</strong> Only 248 of 908 initial Turn 1 recommendations survived Turn 2 technical qualification after alias normalisation and removing 24 Copilot phantom introductions.</li>
+                <li><strong className="text-white">Unverified First-Party Proof (62.1%):</strong> 90 of 145 Turn 3 pushback recommendations lacked identifiable first-party HTML or schema evidence; third-party listicles contributed 0.0% valid verifications.</li>
+              </ul>
+            </div>
           </div>
 
           {/* 3-Dimensional Framework Overview Table */}
@@ -729,7 +782,7 @@ export default function ProvenanceGapResearchPage() {
                 <span>Part III · Findings</span>
               </div>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
-                6. Finding One: Geographic Relevance
+                6. Finding One: Geographic Relevance &amp; Interstate Leakage
               </h2>
               <p className="text-sm sm:text-base text-zinc-100 font-sans leading-relaxed max-w-3xl">
                 Geographic intent does not reliably produce local AI recommendations. Under one uniform leakage rule across all 30 Australian prompt chains, <strong className="text-white">28 chains (93.3%)</strong> exhibited chain-level geographic leakage and <strong className="text-white">66 of 120 runs (55.0%)</strong> leaked out-of-market providers.
@@ -794,7 +847,7 @@ export default function ProvenanceGapResearchPage() {
           <div id="finding-retrieval-persistence" className="bg-zinc-950/90 border border-white/10 rounded-2xl p-6 sm:p-8 space-y-6 shadow-xl scroll-mt-24">
             <div className="space-y-2">
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
-                7. Finding Two: Retrieval Persistence
+                7. Finding Two: Multi-Turn Persistence &amp; Shortlist Attrition
               </h2>
               <p className="text-sm sm:text-base text-zinc-100 font-sans leading-relaxed max-w-3xl">
                 Initial recommendation volume does not predict survival under technical qualification. Across 908 Turn 1 entities, 74.1% of exact-name entries dropped once Turn 2 technical constraints were applied.
@@ -946,7 +999,7 @@ export default function ProvenanceGapResearchPage() {
           <div id="finding-entity-provenance" className="bg-zinc-950/90 border border-white/10 rounded-2xl p-6 sm:p-8 space-y-6 shadow-xl scroll-mt-24">
             <div className="space-y-2">
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
-                8. Finding Three: Entity Provenance (145 Audited Entities)
+                8. Finding Three: Entity Provenance &amp; First-Party Proof (145 Audited Entities)
               </h2>
               <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed">
                 A recommendation is not equivalent to a substantiated capability claim. Across all 145 Turn 3 pushback entities audited, 90 entities (62.1%) were classified as unverified training priors without an identified first-party URL or schema proof, while 55 entities (37.9%) were backed by verified first-party HTML or schema documents on their primary domain. Third-party listicles and directories contributed 0.0% valid verifications.
@@ -1263,7 +1316,7 @@ export default function ProvenanceGapResearchPage() {
                 <strong className="text-white font-sans block mb-0.5">Temporal Drift &amp; Proprietary Opacity:</strong> Consumer AI interfaces, live search grounding, and model weights change continuously without public release notes; external audits observe outputs and cited URLs without visibility into proprietary rerankers.
               </li>
               <li className="p-3.5 rounded-xl bg-black/50 border border-white/10">
-                <strong className="text-white font-sans block mb-0.5">Observational Scope &amp; URL Permalink:</strong> Cohort 3 measures first-party passage/schema verification (37.9%) versus third-party PR/directory verification (0.0%) under the <code className="font-mono text-zinc-300">/research/digital-pr-vs-passage-retrieval-australia</code> permalink, and does not test causal uplift from specific on-page interventions.
+                <strong className="text-white font-sans block mb-0.5">Observational Scope (Non-Causal):</strong> Cohort 3 is an observational retrieval audit measuring first-party verification (37.9%) versus unverified priors (62.1%) and third-party roundups (0.0%); it does not run controlled A/B experiments testing specific on-page interventions.
               </li>
             </ul>
           </div>
@@ -1343,6 +1396,66 @@ export default function ProvenanceGapResearchPage() {
                   </tbody>
                 </table>
               </div>
+            </div>
+          </div>
+
+          {/* Visible FAQ Block (Matches FAQPage JSON-LD 1:1) */}
+          <div id="faq" className="bg-zinc-950/90 border border-white/15 rounded-2xl p-6 sm:p-8 space-y-5 shadow-xl scroll-mt-24">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
+              Frequently Asked Questions: Australian AI Search Benchmark
+            </h2>
+            <div className="space-y-4">
+              {BENCHMARK_FAQS.map((item) => (
+                <div key={item.question} className="p-4 sm:p-5 rounded-xl bg-black/60 border border-white/10 space-y-2">
+                  <h3 className="text-sm sm:text-base font-bold text-white font-sans">
+                    {item.question}
+                  </h3>
+                  <p className="text-xs sm:text-sm text-zinc-200 font-serif leading-relaxed">
+                    {item.answer}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* How to Cite & Related AEObility Guides */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div id="how-to-cite" className="bg-zinc-950/90 border border-aeo-cyan/25 rounded-2xl p-6 space-y-3 shadow-xl">
+              <div className="text-xs font-mono font-bold uppercase tracking-wider text-[#5CEEFF]">
+                How to Cite This Benchmark &amp; Open Dataset
+              </div>
+              <p className="text-xs text-zinc-200 font-mono bg-black/70 border border-white/10 rounded-xl p-4 leading-relaxed select-all">
+                Baker, V. (2026). AI Agency Recommendations in Australia (2026 Benchmark): The Provenance Gap [Dataset ID: AEObility-NAAIRB-2026-C3, Version 1.0]. AEObility. Licensed under CC BY 4.0. https://aeobility.com.au/research/ai-agency-recommendations-australia-benchmark
+              </p>
+              <p className="text-[11px] text-zinc-300 font-serif">
+                Journalists, analysts, and researchers may freely quote metrics and reproduce tables or CSV slices under CC BY 4.0 attribution.
+              </p>
+            </div>
+
+            <div className="bg-zinc-950/90 border border-white/15 rounded-2xl p-6 space-y-3 shadow-xl">
+              <div className="text-xs font-mono font-bold uppercase tracking-wider text-zinc-200">
+                Related AEObility Research &amp; Service Architecture
+              </div>
+              <ul className="space-y-2.5 text-xs sm:text-sm font-sans list-none p-0 m-0">
+                <li>
+                  <Link href="/knowledge-hub/what-is-aeo" className="text-[#5CEEFF] hover:underline font-semibold">
+                    What Is Answer Engine Optimisation (AEO)? &rarr;
+                  </Link>
+                  <p className="text-xs text-zinc-300 font-serif">Foundational guide to how AI search engines retrieve, verify, and cite business entities.</p>
+                </li>
+                <li>
+                  <Link href="/services/aeo" className="text-[#5CEEFF] hover:underline font-semibold">
+                    Answer Engine Optimisation (AEO) Services Australia &rarr;
+                  </Link>
+                  <p className="text-xs text-zinc-300 font-serif">Engineering verifiable first-party entity graphs and citation-ready pages for Australian businesses.</p>
+                </li>
+                <li>
+                  <Link href="/services/perth/seo-specialist" className="text-[#5CEEFF] hover:underline font-semibold">
+                    Perth SEO Specialist &amp; Freelance AEO Consultant &rarr;
+                  </Link>
+                  <p className="text-xs text-zinc-300 font-serif">Local WA search and AI visibility engineering addressing interstate leakage in Perth.</p>
+                </li>
+              </ul>
             </div>
           </div>
 

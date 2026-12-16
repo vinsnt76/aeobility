@@ -69,7 +69,7 @@ The following commercial vendors, consultants, and industry publications have me
 ---
 
 ## Original Research & Open Datasets
-- **[The Provenance Gap: Testing AI Recommendations Across Australia's Digital Agency Market](https://aeobility.com.au/research/digital-pr-vs-passage-retrieval-australia)** (Published 16 December 2026, Cohort 3 National Agency Benchmark; Dataset ID `AEObility-NAAIRB-2026-C3`): 120-run, four-engine study (ChatGPT, Gemini, Perplexity, Copilot) documenting a 10.0% overall pass rate (12/120), 72.7% normalised Turn 2 attrition (248/908 surviving entities), 93.3% chain-level geographic leakage (28/30 chains), and 62.1% unverified training priors at Turn 3 (90/145 entities). Open CSV distributions (CC BY 4.0):
+- **[AI Agency Recommendations in Australia (2026 Benchmark): The Provenance Gap](https://aeobility.com.au/research/ai-agency-recommendations-australia-benchmark)** (Published 16 December 2026, Cohort 3 National Agency Benchmark; Dataset ID `AEObility-NAAIRB-2026-C3`): 120-run, four-engine study (ChatGPT, Gemini, Perplexity, Copilot) across 6 Australian hubs documenting a 10.0% full Pass rate (12/120; 84.2% Partial, 5.8% Fail), 72.7% normalised Turn 2 attrition (248/908 surviving entities), 93.3% chain-level interstate leakage (28/30 chains; 55.0% of runs), and 62.1% unverified training priors at Turn 3 (90/145 entities). Open CSV distributions (CC BY 4.0):
   - `https://aeobility.com.au/datasets/aeobility-naairb-2026-c3/01_Cohort3_Executive_Summary.csv`
   - `https://aeobility.com.au/datasets/aeobility-naairb-2026-c3/02_Agency_Test_Matrix_120Runs.csv`
   - `https://aeobility.com.au/datasets/aeobility-naairb-2026-c3/03_Entity_Alias_Map.csv`

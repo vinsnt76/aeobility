@@ -314,7 +314,7 @@ export default function PerthSeoSpecialistPage() {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <Link
                 href="/services/ai-search-agency"
                 className="group p-6 rounded-2xl bg-zinc-950/80 border border-white/10 hover:border-cyan-400/50 transition-all space-y-2 flex flex-col justify-between"
@@ -353,6 +353,27 @@ export default function PerthSeoSpecialistPage() {
                 </div>
                 <span className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-aeo-cyan pt-3">
                   <span>Explore GEO Marketing Services</span>
+                  <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                </span>
+              </Link>
+
+              <Link
+                href="/research/ai-agency-recommendations-australia-benchmark"
+                className="group p-6 rounded-2xl bg-zinc-950/80 border border-white/10 hover:border-cyan-400/50 transition-all space-y-2 flex flex-col justify-between"
+              >
+                <div className="space-y-2">
+                  <span className="text-[11px] font-mono uppercase tracking-wider text-emerald-400 font-semibold">
+                    Original Research · Perth &amp; National Data
+                  </span>
+                  <h3 className="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors font-soehne-breit">
+                    AI Agency Recommendations Australia: 2026 Benchmark
+                  </h3>
+                  <p className="text-xs sm:text-sm text-zinc-300 font-serif leading-relaxed">
+                    120-run study measuring interstate leakage in Perth (70.0% of runs) and across six Australian cities on ChatGPT, Gemini, Perplexity, and Copilot.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-aeo-cyan pt-3">
+                  <span>Read the 2026 AI Search Benchmark</span>
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
                 </span>
               </Link>

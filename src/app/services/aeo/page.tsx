@@ -220,7 +220,7 @@ export default function AEORootPage() {
 
             <div className="space-y-3 max-w-3xl mx-auto">
               <p className="text-base sm:text-lg text-slate-300 leading-relaxed font-sans">
-                Make your business easier for AI search to understand, trust, and cite. AEObility improves the structure, clarity, and verification of your website content for Google AI Overviews, ChatGPT Search, and Perplexity. Explore our step-by-step <Link href="/knowledge-hub/guides" className="text-teal-400 underline hover:text-teal-300 font-medium">AEO Guides</Link> for self-implementation frameworks, or partner with us for fixed-scope sprints with zero lock-in contracts.
+                Make your business easier for AI search to understand, trust, and cite. AEObility improves the structure, clarity, and verification of your website content for Google AI Overviews, ChatGPT Search, and Perplexity. Explore our step-by-step <Link href="/knowledge-hub/guides" className="text-teal-400 underline hover:text-teal-300 font-medium">AEO Guides</Link>, review our <Link href="/research/ai-agency-recommendations-australia-benchmark" className="text-teal-400 underline hover:text-teal-300 font-medium">2026 Australian AI Agency Recommendations Benchmark</Link>, or partner with us for fixed-scope sprints with zero lock-in contracts.
               </p>
 
               {/* Author & Timestamp Provenance Bar */}

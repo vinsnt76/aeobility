@@ -29,7 +29,7 @@ export default function Breadcrumbs() {
       'how-to-audit-and-build-entity-density-for-aeo': 'How to Audit & Build Entity Density for AEO',
       'seo-vs-geo-red-flags': 'SEO vs GEO Red Flags',
       'research': 'Research',
-      'digital-pr-vs-passage-retrieval-australia': 'The Provenance Gap (2026)',
+      'ai-agency-recommendations-australia-benchmark': 'AI Agency Recommendations Benchmark (2026)',
       'book': 'Book a Clarity Call',
       'diagnostic': 'Visibility Scan'
     };

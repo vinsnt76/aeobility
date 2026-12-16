@@ -616,6 +616,12 @@ const nextConfig: NextConfig = {
         destination: '/knowledge-hub/tutorials/how-to-audit-and-build-entity-density-for-aeo',
         permanent: true,
       },
+      // Research Benchmark Canonical Slug Migration
+      {
+        source: '/research/digital-pr-vs-passage-retrieval-australia',
+        destination: '/research/ai-agency-recommendations-australia-benchmark',
+        permanent: true,
+      },
       // Public Asset Reorganisation Redirects
       {
         source: '/AI_Visibility_Report_AEObility.pdf',

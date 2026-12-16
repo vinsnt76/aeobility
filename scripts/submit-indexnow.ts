@@ -77,7 +77,7 @@ export const CANONICAL_URL_LIST: string[] = [
   `https://${HOST}/knowledge-hub/articles/machine-legibility-data-provenance`,
   `https://${HOST}/knowledge-hub/articles/seo-vs-geo-red-flags`,
   `https://${HOST}/knowledge-hub/articles/google-ai-search`,
-  `https://${HOST}/research/digital-pr-vs-passage-retrieval-australia`,
+  `https://${HOST}/research/ai-agency-recommendations-australia-benchmark`,
 
   // 6. About & Consulting Profiles
   `https://${HOST}/about`,
