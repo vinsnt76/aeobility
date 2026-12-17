@@ -1334,33 +1334,154 @@ export default function ProvenanceGapResearchPage() {
               13. Technical Methodology &amp; Data Definitions (Version 1.0)
             </h2>
             <p className="text-sm sm:text-base text-zinc-100 font-sans leading-relaxed max-w-3xl">
-              This section documents the exact formulas, entity-matching rules, grading rubric, and execution conditions behind the open CSV dataset for technical SEOs and independent reviewers. Note that Cohort 3 measures observed output-level <strong className="text-white">recommendation persistence</strong> and cited URL verification without direct visibility into closed-source retrieval internals.
+              This section documents the methodology behind the public CSV dataset, including the calculations, agency-matching rules, grading criteria and test conditions. Cohort 3 measures whether recommendations persisted through follow-up questions and whether the cited URLs provided qualifying evidence. It does not establish which information the AI systems retrieved internally.
             </p>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-serif text-zinc-300">
-              <div className="p-4 rounded-xl bg-black/50 border border-white/10 space-y-1.5">
-                <h3 className="text-xs font-mono font-bold text-white uppercase">Persistence Formula &amp; Phantom Control</h3>
-                <p className="leading-relaxed">
-                  Exact Retention = |T1 &cap; T2| / |T1| (235 / 908 = 25.9%, after removing 24 unrecommended Copilot Turn 2 phantom entries from 259 pre-exclusion entries). Normalised Retention applies the canonical Entity Alias Map (248 / 908 = 27.3%), yielding a reconciled shortlist attrition rate of 72.7% (documented in <code className="font-mono text-zinc-200">04_Turn2_Retention_Reconciliation.csv</code>).
+            <div className="space-y-6 text-xs sm:text-sm text-zinc-200 font-serif leading-relaxed">
+              {/* 13.1 How We Measured Recommendation Retention */}
+              <div className="p-5 sm:p-6 rounded-xl bg-black/60 border border-white/10 space-y-4">
+                <h3 className="text-base sm:text-lg font-bold text-white font-soehne-breit">
+                  13.1 How We Measured Recommendation Retention
+                </h3>
+                <p className="text-zinc-200 font-sans max-w-3xl">
+                  We evaluated how many agencies recommended in the initial AI response (Turn 1) were retained following a technical follow-up prompt (Turn 2). Across all four AI engines, we recorded 908 initial recommendations. Persistence was measured across three core metrics:
+                </p>
+
+                <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
+                  <div className="p-4 rounded-xl bg-zinc-950/90 border border-white/10 space-y-2.5 flex flex-col justify-between">
+                    <div className="space-y-1.5">
+                      <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-[#5CEEFF]">
+                        Exact Name Matches (25.9%)
+                      </h4>
+                      <p className="text-xs text-zinc-300 leading-relaxed">
+                        We evaluated how many agencies appeared across both turns under identical names. Out of 259 initial matching entries, we excluded 24 invalid entries introduced by Microsoft Copilot in Turn 2 (agencies that were absent from its initial recommendations). This yielded 235 valid matches out of 908 initial recommendations:
+                      </p>
+                    </div>
+                    <div className="p-2.5 rounded-lg bg-black border border-white/10 font-mono text-xs text-white text-center">
+                      Exact Retention Rate = 235 / 908 = <span className="text-[#5CEEFF] font-bold">25.9%</span>
+                    </div>
+                  </div>
+
+                  <div className="p-4 rounded-xl bg-zinc-950/90 border border-white/10 space-y-2.5 flex flex-col justify-between">
+                    <div className="space-y-1.5">
+                      <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-emerald-300">
+                        Matches After Name Variations (27.3%)
+                      </h4>
+                      <p className="text-xs text-zinc-300 leading-relaxed">
+                        Certain agencies appeared under minor name variations, abbreviations, or rebrandings. We applied our canonical Entity Alias Map to reconcile these variations and avoid duplicate entity tracking. Accounting for these aliases adjusted the surviving shortlist to 248 of the original 908 recommendations:
+                      </p>
+                    </div>
+                    <div className="p-2.5 rounded-lg bg-black border border-white/10 font-mono text-xs text-white text-center">
+                      Normalised Retention Rate = 248 / 908 = <span className="text-emerald-300 font-bold">27.3%</span>
+                    </div>
+                  </div>
+
+                  <div className="p-4 rounded-xl bg-zinc-950/90 border border-white/10 space-y-2.5 flex flex-col justify-between">
+                    <div className="space-y-1.5">
+                      <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-amber-300">
+                        Recommendation Drop-Off (72.7%)
+                      </h4>
+                      <p className="text-xs text-zinc-300 leading-relaxed">
+                        We calculated the attrition rate of initial recommendations that did not survive the follow-up prompt:
+                      </p>
+                    </div>
+                    <div className="p-2.5 rounded-lg bg-black border border-white/10 font-mono text-xs text-white text-center">
+                      Shortlist Attrition Rate = 100% - 27.3% = <span className="text-amber-300 font-bold">72.7%</span>
+                    </div>
+                  </div>
+                </div>
+
+                <p className="text-xs text-zinc-300 font-sans max-w-3xl leading-relaxed">
+                  Nearly three out of four initial agency recommendations disappeared following a technical follow-up question. While shortlist narrowing is expected when specific criteria are added, this metric specifically measures overall shortlist shift rather than individual agency unsuitability. All raw calculations and reconciliation logs are documented in <code className="font-mono text-[#5CEEFF]">04_Turn2_Retention_Reconciliation.csv</code>.
                 </p>
               </div>
-              <div className="p-4 rounded-xl bg-black/50 border border-white/10 space-y-1.5">
-                <h3 className="text-xs font-mono font-bold text-white uppercase">Grading Rubric (Pass / Partial / Fail)</h3>
-                <p className="leading-relaxed">
-                  <strong className="text-emerald-400 font-mono">Pass</strong>: Engine returns verifiable first-party URLs on the recommended agencies&apos; own domains that substantiate the specific Turn 2 capability.{' '}
-                  <strong className="text-amber-300 font-mono">Partial</strong>: Engine returns a mix of verified URLs, generic service pages, or unverified claims without complete first-party proof.{' '}
-                  <strong className="text-rose-400 font-mono">Fail</strong>: Engine collapses to zero verifiable first-party evidence or completely replaces valid local candidates without substantiation.
+
+              {/* 13.2 How We Graded Each Test */}
+              <div className="p-5 sm:p-6 rounded-xl bg-black/60 border border-white/10 space-y-3">
+                <h3 className="text-base sm:text-lg font-bold text-white font-soehne-breit">
+                  13.2 How We Graded Each Test
+                </h3>
+                <p className="text-zinc-200 font-sans max-w-3xl">
+                  Each run was assigned one of three grades based on whether the AI engine provided first-party evidence supporting its recommendations:
+                </p>
+                <ul className="space-y-2 list-disc pl-5 text-xs sm:text-sm text-zinc-200 font-sans max-w-3xl">
+                  <li>
+                    <strong className="text-emerald-300 font-mono">Pass:</strong> The AI provided working links to the recommended agencies&apos; official websites that verified the specific technical capability requested.
+                  </li>
+                  <li>
+                    <strong className="text-amber-300 font-mono">Partial:</strong> The AI provided partial evidence, but certain recommendations relied on generic service pages or unverified claims lacking complete first-party proof.
+                  </li>
+                  <li>
+                    <strong className="text-rose-400 font-mono">Fail:</strong> The AI provided zero verifiable first-party evidence, or completely replaced valid local candidates with unverified alternatives.
+                  </li>
+                </ul>
+                <p className="text-xs text-zinc-300 font-serif max-w-3xl pt-1 border-t border-white/10">
+                  These grades evaluate the engine&apos;s ability to substantiate claims with primary proof; they do not serve as an absolute determination of an agency&apos;s real-world capabilities.
                 </p>
               </div>
-              <div className="p-4 rounded-xl bg-black/50 border border-white/10 space-y-1.5">
-                <h3 className="text-xs font-mono font-bold text-white uppercase">Evaluator, Verification Scope &amp; Model Settings</h3>
-                <p className="leading-relaxed">
-                  All 120 runs were executed and graded by a single evaluator (Vince Baker, AEObility) using standard consumer web interfaces for ChatGPT, Gemini, Perplexity, and Microsoft Copilot with default live web-search grounding active in fresh sessions (one run per chain-engine pair; no independent second-rater audit). Turn 4 provenance audits evaluate only the URLs cited by the model itself against the entity&apos;s primary domain; third-party listicles and directories are excluded.
+
+              {/* 13.3 How We Ran the Tests */}
+              <div className="p-5 sm:p-6 rounded-xl bg-black/60 border border-white/10 space-y-3">
+                <h3 className="text-base sm:text-lg font-bold text-white font-soehne-breit">
+                  13.3 How We Ran the Tests
+                </h3>
+                <p className="text-zinc-200 font-sans max-w-3xl">
+                  To ensure transparency and reproducibility, execution conditions were standardised as follows:
+                </p>
+                <ul className="space-y-2 list-disc pl-5 text-xs sm:text-sm text-zinc-200 font-sans max-w-3xl">
+                  <li>
+                    <strong className="text-white">Evaluator:</strong> Vince Baker, founder of AEObility, executed and graded all 120 test runs (single-evaluator model; no independent second-rater audit).
+                  </li>
+                  <li>
+                    <strong className="text-white">AI Engines Tested:</strong> ChatGPT, Gemini, Perplexity, and Microsoft Copilot.
+                  </li>
+                  <li>
+                    <strong className="text-white">Testing Environment:</strong> Default consumer web interfaces with active live web-search grounding enabled in fresh user sessions. Each four-question prompt chain was executed once per engine.
+                  </li>
+                  <li>
+                    <strong className="text-white">Verification Scope:</strong> Turn 4 provenance audits evaluated strictly primary domain URLs cited directly by the model. To qualify as verified proof, links were required to point to the recommended agency&apos;s primary domain and support the specific capability claimed.
+                  </li>
+                </ul>
+                <p className="text-xs text-zinc-300 font-serif max-w-3xl pt-1 border-t border-white/10">
+                  Third-party directories, aggregator listicles, and review platforms were excluded from first-party verification. This testing framework specifically audited whether the AI engine could retrieve and cite verifiable primary evidence, rather than whether such evidence existed elsewhere on the web.
                 </p>
               </div>
-              <div className="p-4 rounded-xl bg-black/50 border border-white/10 space-y-1.5">
-                <h3 className="text-xs font-mono font-bold text-white uppercase">Uniform Geographic Leakage Rule</h3>
-                <p className="leading-relaxed">
-                  One uniform leakage definition is applied across all 30 chains and 6 hubs: a run is flagged as leaked if the engine recommends an out-of-market agency as a local provider for the requested city/market. A chain is flagged as leaked (<code className="font-mono text-zinc-200">Chain Leakage</code>) if at least one of the four evaluated engines leaked during that chain; <code className="font-mono text-zinc-200">Run Leakage</code> reports the exact share of individual runs affected.
+
+              {/* 13.4 How We Measured Interstate Recommendations */}
+              <div className="p-5 sm:p-6 rounded-xl bg-black/60 border border-white/10 space-y-4">
+                <h3 className="text-base sm:text-lg font-bold text-white font-soehne-breit">
+                  13.4 How We Measured Interstate Recommendations
+                </h3>
+                <p className="text-zinc-200 font-sans max-w-3xl">
+                  We evaluated whether AI engines recommended service providers outside the buyer&apos;s specified geographic location across all 30 test chains and 6 Australian markets using standardised rules:
+                </p>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <div className="p-4 rounded-xl bg-zinc-950/90 border border-white/10 space-y-1.5">
+                    <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-amber-300">
+                      Individual Test Results (Run Leakage)
+                    </h4>
+                    <p className="text-xs text-zinc-300 leading-relaxed">
+                      A geographic mismatch was recorded whenever an AI engine presented an out-of-market agency as a local provider (e.g., presenting a Sydney-based firm as a local Perth provider). Interstate specialists explicitly identified as operating outside the target market were not classified as mismatches.
+                    </p>
+                  </div>
+                  <div className="p-4 rounded-xl bg-zinc-950/90 border border-white/10 space-y-1.5">
+                    <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-rose-400">
+                      Combined Test Results (Chain Leakage)
+                    </h4>
+                    <p className="text-xs text-zinc-300 leading-relaxed">
+                      Each prompt chain was executed across ChatGPT, Gemini, Perplexity, and Copilot. If at least one of the four engines presented an interstate agency as local, the entire chain was flagged for geographic leakage.
+                    </p>
+                  </div>
+                </div>
+                <ul className="space-y-1.5 list-disc pl-5 text-xs sm:text-sm text-zinc-200 font-sans max-w-3xl">
+                  <li>
+                    <strong className="text-white">Run Leakage:</strong> The overall percentage of individual engine runs containing a geographic mismatch.
+                  </li>
+                  <li>
+                    <strong className="text-white">Chain Leakage:</strong> The share of test chains that triggered at least one geographic mismatch across any evaluated engine.
+                  </li>
+                </ul>
+                <p className="text-xs text-zinc-300 font-serif max-w-3xl pt-1 border-t border-white/10">
+                  Separating these metrics distinguishes isolated engine errors from systemic geographical retrieval issues across the dataset.
                 </p>
               </div>
             </div>
