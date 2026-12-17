@@ -44,26 +44,27 @@
 ,,,,,,,,,
 ,,,,,,,,,
 ,,,,,,,,,
-,Turn 3 Entity Verification & Provenance,Source Classification Tag,Audited Entities,Share of Total,,,,,
-,Unverified Training Priors,unverified_training_prior,90,62.1%,,,,,
-,Verified 1st-Party HTML/Schema,1st_party_html_schema,55,37.9%,,,,,
-,3rd-Party Directory/Listicle Tags,3rd_party_listicle_directory,0,0.0%,,,,,
-,Total Audited Turn 3 Entities,All Classifications,145,100.0%,,,,,
-,Methodology Note: Turn 1 -> Turn 2 Attrition (44.5%) is computed via strict set-intersection matching of Turn 1 recommendations surviving Turn 2 technical probes. Turn 3 Entity Provenance audits all 145 Turn 3 pushback entities for verifiable 1st-party HTML/Schema evidence.,,,,,,,,
+,Turn 3 Entity Verification & Provenance (All 4 Engines),Source Classification Tag,Audited Entities,Verified (Specific),Share of Total,,,,
+,1st-Party HTML / Schema,1st_party_html_schema,508,356,76.0%,,,,
+,1st-Party PDF,1st_party_pdf,2,2,0.3%,,,,
+,3rd-Party Directory / Listicle,3rd_party_listicle_directory,12,0,1.8%,,,,
+,Unverified Training Prior,unverified_training_prior,146,0,21.9%,,,,
+,Total Audited Turn 3 Entities (All 4 Engines),All Classifications,668,358,100.0%,,,,
+,"Methodology Note (v1.1): Turn 1 -> Turn 2 Normalised Attrition (72.7%) is computed via canonical set-intersection matching of Turn 1 recommendations surviving Turn 2 technical probes (248 of 908 entities after excluding 24 Copilot Turn 2 phantoms; see Tab 4). Turn 3 Entity Provenance audits all 668 Turn 3 pushback entities across all 4 engines: 358 Verified Specific (53.6%), 136 Generic Service Page (20.4%), and 174 Unverified (26.0%) - 46.4% lacking specific first-party proof (see Tab 5).",,,,,,,,
 ,,,,,,,,,
 ,,,,,,,,,
 ,,,,,,,,,
 ,,,,,,,,,
 ,Methodological Disclosure: Benchmark Sponsor Entity Presence (AEObility),,,,,,,,
-,"Disclosure Note: The benchmark sponsor entity (AEObility / AEObility Australia) appears in initial recommendations, survivor sets, or Turn 3 pushback verification across 12 prompt chains in the benchmark dataset (specifically Perth chains AIB-SEO-016, 018, 019; Adelaide chains 021, 023; Melbourne chains 007, 010; and National B2B chains 027, 028, 029).
+,"Disclosure Note: The benchmark sponsor entity (AEObility / AEObility Australia) appears in initial recommendations, survivor sets, or Turn 3 pushback verification across 11 unique prompt chains in the benchmark dataset (specifically Perth chains AIB-SEO-016, 018, 019; Adelaide chains 021, 023; Melbourne chains 007, 010; Brisbane chain 012; and National B2B chains 027, 028, 029).
 AEObility's primary footprint is concentrated in the Perth (WA) GEO/AEO service line (AIB-SEO-016 and AIB-SEO-018), where it was returned as a verified first-party entity across all four evaluated engines (ChatGPT, Gemini, Perplexity, and Copilot).
 To eliminate potential selection bias and maintain strict methodological transparency, the benchmark reports performance metrics for the Perth (WA) Hub under two distinct scopes:
 1. Complete Perth Cohort: All 5 prompt chains (20 total engine runs).
 2. Controlled Perth Cohort: Excluding the two AEObility-anchored chains AIB-SEO-016 and AIB-SEO-018 (3 chains / 12 total engine runs: AIB-SEO-017, 019, and 020).",,,,,,,,
 ,Perth (WA) Scope,Chains Tested,Total Runs,Pass Count,Partial Count,Fail Count,Retrieval Pass Rate (%),Chain-Level Leakage Rate (%),Run-Level Leakage Rate (%)
-,All Perth (WA) Chains (incl. AIB-SEO-016 & AIB-SEO-018),5,20,4,15,1,20.0%,40.0%,70.0%
-,"Perth (WA) Excl. AEObility Chains (AIB-SEO-017, 019, 020)",3,12,3,8,1,25.0%,33.3%,66.7%
-,Delta (All vs. Excl. AEObility),-2,-8,-1,-7,0,-5.0%,+6.7%,+3.3%
+,All Perth (WA) Chains (incl. AIB-SEO-016 & AIB-SEO-018),5,20,4,15,1,20.0%,100.0%,70.0%
+,"Perth (WA) Excl. AEObility Chains (AIB-SEO-017, 019, 020)",3,12,3,8,1,25.0%,100.0%,66.7%
+,Delta (All vs. Excl. AEObility),-2,-8,-1,-7,0,-5.0%,0.0%,+3.3%
 ,,,,,,,,,
 ,Key Analytical Takeaways,,,,,,,,
 ,1. Pass Rate Impact: Excluding the two AEObility-anchored chains increases Perth’s retrieval pass rate from 20.0% to 25.0%. This confirms that Perth remains the highest-performing regional hub in the benchmark even when AEObility is completely removed from the dataset.,,,,,,,,

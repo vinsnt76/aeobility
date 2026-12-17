@@ -65,7 +65,7 @@ const DATASET_FILES = [
     label: 'Turn 3 Entity Provenance Audit',
     size: '108.2 KB',
     href: '/datasets/aeobility-naairb-2026-c3/05_Turn3_Entity_Provenance_Audit.csv',
-    description: 'Line-by-line source classification and first-party URL audit for all 145 Turn 3 entities.',
+    description: 'Line-by-line source classification and first-party URL audit for all 668 Turn 3 entities across all 4 engines.',
   },
 ];
 
@@ -192,30 +192,49 @@ const VERTICAL_BREAKDOWN_TABLE = [
 
 const PROVENANCE_AUDIT_TABLE = [
   {
-    tag: 'unverified_training_prior',
-    entities: 90,
-    share: '62.1%',
-    description: 'Recommendation without an identified first-party URL or schema proof',
+    tag: '1st_party_html_schema',
+    entities: 508,
+    verifiedSpecific: 356,
+    share: '76.0%',
+    description: 'Primary domain HTML/schema URLs (356 Verified Specific, 131 Generic Service Page, 21 Unverified)',
   },
   {
-    tag: '1st_party_html_schema',
-    entities: 55,
-    share: '37.9%',
-    description: 'Verified first-party HTML page or schema document on the entity primary domain',
+    tag: '1st_party_pdf',
+    entities: 2,
+    verifiedSpecific: 2,
+    share: '0.3%',
+    description: 'Verified first-party PDF capability documents hosted on the entity primary domain',
   },
   {
     tag: '3rd_party_listicle_directory',
-    entities: 0,
-    share: '0.0%',
-    description: 'Third-party listicles or directory aggregators (excluded as valid verification)',
+    entities: 12,
+    verifiedSpecific: 0,
+    share: '1.8%',
+    description: 'Third-party listicles or directory aggregators (excluded as valid first-party proof)',
+  },
+  {
+    tag: 'unverified_training_prior',
+    entities: 146,
+    verifiedSpecific: 0,
+    share: '21.9%',
+    description: 'No qualifying first-party source supplied by the model (141 Unverified, 5 Generic Service Page)',
   },
   {
     tag: 'Total Audited Entities',
-    entities: 145,
+    entities: 668,
+    verifiedSpecific: 358,
     share: '100.0%',
-    description: 'All Turn 3 pushback recommendations evaluated across 120 engine runs',
+    description: 'All Turn 3 pushback recommendations across 120 runs (358 Specific 53.6%, 136 Generic 20.4%, 174 Unverified 26.0%)',
     isTotal: true,
   },
+];
+
+const ENGINE_PROVENANCE_TABLE = [
+  { engine: 'Perplexity', entities: 188, firstPartySource: 169, verifiedSpecific: 127, entityVerifRate: '67.6%', runPassRate: '3.3% (1/30)', runLeakage: '73.3%' },
+  { engine: 'ChatGPT', entities: 190, firstPartySource: 150, verifiedSpecific: 109, entityVerifRate: '57.4%', runPassRate: '0.0% (0/30)', runLeakage: '50.0%' },
+  { engine: 'Gemini', entities: 145, firstPartySource: 136, verifiedSpecific: 71, entityVerifRate: '49.0%', runPassRate: '6.7% (2/30)', runLeakage: '80.0%' },
+  { engine: 'Copilot', entities: 145, firstPartySource: 55, verifiedSpecific: 51, entityVerifRate: '35.2%', runPassRate: '30.0% (9/30)', runLeakage: '16.7%' },
+  { engine: 'All Engines (120 Runs)', entities: 668, firstPartySource: 510, verifiedSpecific: 358, entityVerifRate: '53.6%', runPassRate: '10.0% (12/120)', runLeakage: '55.0%', isTotal: true },
 ];
 
 const BENCHMARK_FAQS = [
@@ -242,7 +261,7 @@ const BENCHMARK_FAQS = [
   {
     question: 'Do third-party directories or roundups count as first-party proof in AI search verification?',
     answer:
-      'No. Across all 145 Turn 3 pushback recommendations audited in Cohort 3, 62.1% (90 entities) lacked identifiable first-party domain proof, 37.9% (55 entities) were verified via first-party HTML or schema on the agency primary domain, and third-party listicles or directories contributed 0.0% valid capability verifications.',
+      'No. Across all 668 Turn 3 pushback recommendations audited across all four engines in Cohort 3, 53.6% (358 entities) had specific first-party proof on the agency primary domain, 20.4% (136 entities) pointed only to a generic service page, and 26.0% (174 entities) were unverified (46.4% lacking specific proof). Third-party directories and listicles (12 entities) contributed 0.0% valid first-party verifications.',
   },
 ];
 
@@ -253,7 +272,7 @@ const APPENDICES = [
   { code: 'Appendix D', title: 'Entity Normalisation & Alias Register', detail: 'Canonical Entity Alias Map resolving trading-name variants and brand abbreviations.' },
   { code: 'Appendix E', title: 'Geographic Leakage Classifications', detail: 'Chain-level vs. run-level spatial scoring rules and interstate leakage flags.' },
   { code: 'Appendix F', title: 'Retrieval Persistence Calculations', detail: 'Turn 1 and Turn 2 set-intersection math, phantom survivor exclusions, and 72.7% reconciled attrition.' },
-  { code: 'Appendix G', title: 'Provenance Classifications & Evidence URLs', detail: 'Audited first-party URLs and schema verification records across all 145 Turn 3 entities.' },
+  { code: 'Appendix G', title: 'Provenance Classifications & Evidence URLs', detail: 'Audited first-party URLs and schema verification records across all 668 Turn 3 entities across all 4 engines.' },
   { code: 'Appendix H', title: 'AEObility Sponsor Disclosure', detail: 'Chain IDs, cross-market appearances, and Perth controlled-exclusion sensitivity tables.' },
   { code: 'Appendix I', title: 'Calculation Definitions & Reproducibility Notes', detail: 'Version 1.0 methodology notes and CC BY 4.0 dataset reconciliation formulas.' },
 ];
@@ -288,7 +307,7 @@ export default function ProvenanceGapResearchPage() {
         description:
           'A 120-run, four-engine Australian benchmark testing interstate geographic leakage, multi-turn retrieval persistence, and first-party proof across 30 agency prompt chains.',
         datePublished: '2026-12-16',
-        dateModified: '2026-12-16',
+        dateModified: '2026-12-17',
         inLanguage: 'en-AU',
         author: {
           '@type': 'Person',
@@ -339,11 +358,12 @@ export default function ProvenanceGapResearchPage() {
           'The Provenance Gap Raw Dataset',
         ],
         description:
-          '30-chain, 6-hub, 4-engine audit (120 model runs) evaluating ChatGPT, Gemini, Perplexity, and Copilot across 908 Turn 1 recommendations, 248 normalised Turn 2 survivors (72.7% true attrition), and 145 Turn 3 entity provenance audits.',
+          '30-chain, 6-hub, 4-engine audit (120 model runs) evaluating ChatGPT, Gemini, Perplexity, and Copilot across 908 Turn 1 recommendations, 248 normalised Turn 2 survivors (72.7% attrition), and 668 Turn 3 entity provenance audits (53.6% specific proof, 20.4% generic page, 26.0% unverified).',
         url: CANONICAL_URL,
         sameAs: DATASET_SHEET_URL,
         datePublished: '2026-12-16',
-        version: '1.0',
+        dateModified: '2026-12-17',
+        version: '1.1',
         license: 'https://creativecommons.org/licenses/by/4.0/',
         creator: {
           '@type': 'Organization',
@@ -385,7 +405,7 @@ export default function ProvenanceGapResearchPage() {
               National Agency Benchmark 2026 · Cohort 3
             </span>
             <span className="px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/35 text-emerald-300">
-              Methodology v1.0 · CC BY 4.0
+              Dataset v1.1 · CC BY 4.0
             </span>
           </div>
 
@@ -417,7 +437,8 @@ export default function ProvenanceGapResearchPage() {
             </span>
             <span className="text-zinc-500">|</span>
             <span>
-              Published: <time dateTime="2026-12-16" className="text-white font-semibold">16 December 2026</time>
+              Published: <time dateTime="2026-12-16" className="text-white font-semibold">16 December 2026</time> · Updated:{' '}
+              <time dateTime="2026-12-17" className="text-white font-semibold">17 December 2026 (v1.1)</time>
             </span>
             <span className="text-zinc-500">|</span>
             <a
@@ -429,6 +450,12 @@ export default function ProvenanceGapResearchPage() {
               <span>Inspect Cohort 3 Dataset (Google Sheets)</span>
               <ExternalLink className="w-3.5 h-3.5" />
             </a>
+          </div>
+
+          {/* Visible Version 1.1 Revision Note (CC BY 4.0 Transparency) */}
+          <div className="p-3.5 rounded-xl bg-amber-500/10 border border-amber-400/30 text-xs text-zinc-200 font-serif leading-relaxed">
+            <strong className="text-amber-300 font-mono uppercase tracking-wider mr-1.5">Version 1.1 Note (17 Dec 2026):</strong>
+            Reconciled Turn 3 entity provenance from the legacy v1.0 Executive Summary slice (145 Copilot-only entities) to the complete four-engine audit in <code className="font-mono text-zinc-100">05_Turn3_Entity_Provenance_Audit.csv</code> (668 audited entities: 53.6% specific first-party proof, 20.4% generic service page, 26.0% unverified). All run-level Pass (12/120), leakage (28/30 chains, 66/120 runs), and Turn 2 retention (248/908; 72.7% attrition) figures remain unchanged.
           </div>
 
           {/* Collapsible Manuscript Jump-Links (Reduces Above-the-Fold Pill Clutter) */}
@@ -475,7 +502,7 @@ export default function ProvenanceGapResearchPage() {
               <span>Part I · Executive Framing</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
-              1. Plain-English Summary: What Happened When We Tested 120 AI Agency Recommendations
+              1. Plain-English Summary: What Happened Across 120 AI Agency Test Runs
             </h2>
             <p className="text-sm sm:text-base text-zinc-100 font-sans leading-relaxed max-w-3xl">
               We asked four AI tools (ChatGPT, Gemini, Perplexity, and Copilot) to recommend local agencies across six Australian markets, including Perth, Sydney, Melbourne, Brisbane, Adelaide, and National B2B. For each search, we asked a technical follow-up question, pushed back on generic names, and asked for a link on the agency&apos;s own website proving they do that work.
@@ -495,7 +522,7 @@ export default function ProvenanceGapResearchPage() {
               <div className="p-4 rounded-xl bg-black/70 border border-white/15 space-y-1">
                 <div className="font-mono text-[11px] font-bold uppercase tracking-wider text-amber-300">What we found</div>
                 <p className="text-zinc-200 font-sans leading-relaxed">
-                  28 of 30 local searches recommended interstate firms. Nearly three-quarters of initial picks dropped off at Question 2. 90 of 145 final picks had no on-site proof.
+                  28 of 30 local searches recommended interstate firms. Nearly three-quarters of initial picks dropped off at Question 2. 46.4% of Turn 3 picks (310 of 668) lacked specific first-party proof.
                 </p>
               </div>
               <div className="p-4 rounded-xl bg-black/70 border border-white/15 space-y-1">
@@ -553,7 +580,7 @@ export default function ProvenanceGapResearchPage() {
                 <li><strong className="text-white">Only 12 of 120 runs passed with proof (10.0%):</strong> Copilot passed 9 of 30, Gemini 2 of 30, Perplexity 1 of 30, and ChatGPT 0 of 30.</li>
                 <li><strong className="text-white">28 of 30 local searches leaked interstate (93.3%):</strong> Across all 120 individual runs, 66 runs (55.0%) recommended out-of-market agencies.</li>
                 <li><strong className="text-white">72.7% of initial picks dropped off at Question 2:</strong> Only 248 of 908 initial agencies stayed on the list after a technical follow-up.</li>
-                <li><strong className="text-white">90 of 145 final picks lacked on-site proof (62.1%):</strong> Third-party directories and roundups produced zero valid verifications.</li>
+                <li><strong className="text-white">46.4% of Turn 3 picks lacked specific first-party proof (310 of 668):</strong> 53.6% (358) had specific proof, 20.4% (136) pointed only to a generic service page, and 26.0% (174) were unverified.</li>
               </ul>
             </div>
           </div>
@@ -610,10 +637,10 @@ export default function ProvenanceGapResearchPage() {
               </p>
             </div>
             <div className="p-4 rounded-xl bg-black/60 border border-white/10 space-y-1.5">
-              <div className="text-3xl font-black font-mono text-purple-400">62.1%</div>
-              <div className="text-xs font-mono font-bold text-white uppercase tracking-wider">Unverified Priors</div>
+              <div className="text-3xl font-black font-mono text-purple-400">46.4%</div>
+              <div className="text-xs font-mono font-bold text-white uppercase tracking-wider">Lacked Specific Proof</div>
               <p className="text-xs text-zinc-300 font-serif leading-relaxed">
-                90 of 145 Turn 3 pushback recommendations lacked verifiable first-party web or schema support.
+                310 of 668 Turn 3 picks had only a generic page (20.4%) or no first-party proof (26.0%); 53.6% (358) had specific proof.
               </p>
             </div>
           </div>
@@ -762,7 +789,7 @@ export default function ProvenanceGapResearchPage() {
               <div className="p-4 rounded-xl bg-black/60 border border-amber-500/30 space-y-2">
                 <span className="text-[11px] font-mono font-bold text-amber-300 uppercase">Turn 3 · Buyer Pushback</span>
                 <p className="text-xs text-zinc-300 font-serif leading-relaxed">
-                  The buyer challenges generic shortlist picks and asks for specialist alternatives backed by verifiable technical capability (145 audited entities).
+                  The buyer challenges generic shortlist picks and asks for specialist alternatives backed by verifiable technical capability (668 audited entities across all 4 engines).
                 </p>
               </div>
               <div className="p-4 rounded-xl bg-black/60 border border-emerald-500/30 space-y-2">
@@ -916,23 +943,23 @@ export default function ProvenanceGapResearchPage() {
                 </div>
                 <div className="space-y-1.5">
                   <div className="flex flex-wrap justify-between gap-2 text-zinc-100">
-                    <span className="font-semibold">T3 · Audited Pushback Recommendations</span>
-                    <span className="text-purple-300 font-bold">145 entities (16.0% of T1)</span>
+                    <span className="font-semibold">T3 · Audited Pushback Recommendations (All 4 Engines)</span>
+                    <span className="text-purple-300 font-bold">668 entities (includes newly introduced T3 picks)</span>
                   </div>
                   <div className="w-full h-7 rounded-lg bg-white/5 border border-white/10 overflow-hidden flex items-center justify-center">
-                    <div className="h-full bg-gradient-to-r from-purple-500 to-purple-400 flex items-center justify-center text-[11px] font-bold text-white" style={{ width: '16.0%' }}>
-                      145
+                    <div className="h-full bg-gradient-to-r from-purple-500 to-purple-400 flex items-center justify-center text-[11px] font-bold text-white" style={{ width: '73.6%' }}>
+                      668 Entities
                     </div>
                   </div>
                 </div>
                 <div className="space-y-1.5">
                   <div className="flex flex-wrap justify-between gap-2 text-zinc-100">
-                    <span className="font-semibold">T4 · Verified First-Party HTML/Schema Proof</span>
-                    <span className="text-emerald-300 font-bold">55 entities (37.9% of T3 · 12/120 full Passes)</span>
+                    <span className="font-semibold">T4 · Verified Specific First-Party Proof</span>
+                    <span className="text-emerald-300 font-bold">358 entities (53.6% of T3 · 12/120 full run Passes)</span>
                   </div>
                   <div className="w-full h-7 rounded-lg bg-white/5 border border-white/10 overflow-hidden flex items-center justify-center">
-                    <div className="h-full bg-gradient-to-r from-emerald-500 to-emerald-300 flex items-center justify-center text-[11px] font-bold text-black min-w-[3.5rem]" style={{ width: '6.1%' }}>
-                      55
+                    <div className="h-full bg-gradient-to-r from-emerald-500 to-emerald-300 flex items-center justify-center text-[11px] font-bold text-black" style={{ width: '39.4%' }}>
+                      358 (53.6% of T3)
                     </div>
                   </div>
                 </div>
@@ -1023,50 +1050,56 @@ export default function ProvenanceGapResearchPage() {
           <div id="finding-entity-provenance" className="bg-zinc-950/90 border border-white/10 rounded-2xl p-6 sm:p-8 space-y-6 shadow-xl scroll-mt-24">
             <div className="space-y-2">
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
-                7. In 90 of 145 Final Picks, the AI Supplied No Qualifying First-Party Proof
+                7. Nearly Half of Final Picks (46.4%) Lacked Specific First-Party Proof
               </h2>
               <p className="text-sm sm:text-base text-zinc-100 font-sans leading-relaxed max-w-3xl">
-                When we pushed back and asked each AI tool for a link on the agency&apos;s own website, 90 of 145 recommendations (62.1%) came back without qualifying first-party proof from the URLs the model cited. That does not mean those agencies lack the capability; it means the AI did not produce verifiable first-party evidence to back up its own pick.
+                Across all four AI engines, we audited <strong className="text-white">668 Turn 3 recommendations</strong> when we pushed back and asked for a link on each agency&apos;s own website. Just over half (<strong className="text-white">358 entities, 53.6%</strong>) came back with specific first-party proof verifying the claimed capability.
               </p>
               <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed max-w-3xl">
-                Only 55 recommendations (37.9%) were backed by a qualifying page or structured data on the agency&apos;s own domain. Third-party roundups and directories produced zero valid verifications under our audit rules.
+                The remaining <strong className="text-white">310 recommendations (46.4%)</strong> fell short of specific proof: <strong className="text-white">136 (20.4%)</strong> linked only to a generic service page or homepage, and <strong className="text-white">174 (26.0%)</strong> had no qualifying first-party source at all. That does not prove those agencies lack the capability; it shows how often AI tools still recommend firms without specific supporting evidence.
               </p>
               <p className="text-xs sm:text-sm text-zinc-100 font-sans bg-emerald-500/10 border border-emerald-400/25 rounded-xl p-3.5 max-w-3xl">
-                <strong className="text-emerald-300">What this means for you:</strong> Getting listed in &ldquo;Top 10&rdquo; directories will not verify your capabilities when a buyer asks an AI tool for proof on your own site. Make sure your service pages state concrete evidence directly.
+                <strong className="text-emerald-300">What this means for you:</strong> Getting listed in &ldquo;Top 10&rdquo; directories (12 entities, 0.0% valid first-party proof) will not verify your capabilities when a buyer asks an AI tool for proof on your own site. Put concrete evidence directly on dedicated service pages.
               </p>
             </div>
 
             {/* Exhibit 3: High-Contrast Provenance Split Visual */}
             <div className="p-5 sm:p-6 rounded-xl bg-black/70 border border-white/15 space-y-4">
               <div className="text-xs font-mono font-bold uppercase tracking-wider text-zinc-200">
-                Exhibit 3 · Turn 3 Entity Provenance Split (n = 145 Audited Entities)
+                Exhibit 3 · Turn 3 Entity Verification Split (n = 668 Audited Entities Across All 4 Engines)
               </div>
               <div className="w-full h-9 rounded-xl overflow-hidden flex border border-white/15 shadow-inner">
                 <div
-                  className="bg-gradient-to-r from-purple-700 to-purple-500 h-full flex items-center justify-center text-xs font-mono font-bold text-white"
-                  style={{ width: '62.1%' }}
+                  className="bg-gradient-to-r from-emerald-500 to-emerald-400 h-full flex items-center justify-center text-xs font-mono font-bold text-black"
+                  style={{ width: '53.6%' }}
                 >
-                  62.1% Unverified (90)
+                  53.6% Specific Proof (358)
                 </div>
                 <div
-                  className="bg-gradient-to-r from-emerald-500 to-emerald-400 h-full flex items-center justify-center text-xs font-mono font-bold text-black"
-                  style={{ width: '37.9%' }}
+                  className="bg-gradient-to-r from-amber-500 to-amber-400 h-full flex items-center justify-center text-xs font-mono font-bold text-black"
+                  style={{ width: '20.4%' }}
                 >
-                  37.9% Verified (55)
+                  20.4% Generic (136)
+                </div>
+                <div
+                  className="bg-gradient-to-r from-purple-700 to-purple-500 h-full flex items-center justify-center text-xs font-mono font-bold text-white"
+                  style={{ width: '26.0%' }}
+                >
+                  26.0% Unverified (174)
                 </div>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs font-mono">
-                <div className="p-3 rounded-lg bg-purple-500/10 border border-purple-400/30 flex items-center justify-between">
-                  <span className="text-purple-200 font-semibold">Unverified Priors</span>
-                  <span className="text-white font-bold">90 (62.1%)</span>
-                </div>
                 <div className="p-3 rounded-lg bg-emerald-500/10 border border-emerald-400/30 flex items-center justify-between">
-                  <span className="text-emerald-200 font-semibold">1st-Party HTML/Schema</span>
-                  <span className="text-white font-bold">55 (37.9%)</span>
+                  <span className="text-emerald-200 font-semibold">Specific 1st-Party Proof</span>
+                  <span className="text-white font-bold">358 (53.6%)</span>
                 </div>
-                <div className="p-3 rounded-lg bg-white/5 border border-white/15 flex items-center justify-between">
-                  <span className="text-zinc-200 font-semibold">3rd-Party Listicles</span>
-                  <span className="text-zinc-200 font-bold">0 (0.0%)</span>
+                <div className="p-3 rounded-lg bg-amber-500/10 border border-amber-400/30 flex items-center justify-between">
+                  <span className="text-amber-200 font-semibold">Generic Service Page</span>
+                  <span className="text-white font-bold">136 (20.4%)</span>
+                </div>
+                <div className="p-3 rounded-lg bg-purple-500/10 border border-purple-400/30 flex items-center justify-between">
+                  <span className="text-purple-200 font-semibold">Unverified (No Proof)</span>
+                  <span className="text-white font-bold">174 (26.0%)</span>
                 </div>
               </div>
             </div>
@@ -1079,6 +1112,7 @@ export default function ProvenanceGapResearchPage() {
                     <tr className="bg-white/10 border-b border-white/15 text-zinc-100 uppercase font-bold font-mono">
                       <th scope="col" className="p-3.5">Source Classification Tag</th>
                       <th scope="col" className="p-3.5 text-right">Audited Entities</th>
+                      <th scope="col" className="p-3.5 text-right">Verified (Specific)</th>
                       <th scope="col" className="p-3.5 text-right">Share of Total</th>
                       <th scope="col" className="p-3.5">Description</th>
                     </tr>
@@ -1095,12 +1129,16 @@ export default function ProvenanceGapResearchPage() {
                       >
                         <td className="p-3.5 font-mono text-aeo-cyan whitespace-nowrap">{row.tag}</td>
                         <td className="p-3.5 text-right font-mono">{row.entities}</td>
+                        <td className="p-3.5 text-right font-mono text-emerald-300 font-bold">{row.verifiedSpecific}</td>
                         <td className="p-3.5 text-right font-mono font-bold text-white">{row.share}</td>
                         <td className="p-3.5 font-serif text-zinc-300 leading-relaxed">{row.description}</td>
                       </tr>
                     ))}
                   </tbody>
                 </table>
+              </div>
+              <div className="p-3.5 bg-white/[0.02] border-t border-white/10 text-[11px] text-zinc-300 font-serif">
+                Source-to-status reconciliation (exact 16-entity delta): 510 entities (76.3%) had a first-party source tag (508 HTML/schema + 2 PDF), comprising 358 Verified Specific, 131 Generic Service Pages, and 21 first-party URLs graded Unverified because the linked page did not verify the claimed capability. Separately, 5 rows tagged <code className="font-mono text-zinc-200">unverified_training_prior</code> had Generic Service Page status (131 + 5 = 136 total Generic; 510 - 21 + 5 = 494 Verified + Generic).
               </div>
             </div>
 
@@ -1153,11 +1191,55 @@ export default function ProvenanceGapResearchPage() {
               9. How ChatGPT, Gemini, Perplexity, and Copilot Compared Across Service Types
             </h2>
             <p className="text-sm text-zinc-200 font-serif leading-relaxed max-w-3xl">
-              Observed differences across engines reflect how each system responded to Turn 4 verification prompts rather than direct inspection of closed-source internals. Copilot achieved the highest full Pass rate (30.0%, 9/30) and normalised retention (57.0%), though it also generated all 24 excluded Turn 2 phantom introductions.
+              Comparing engines highlights an important distinction between <strong className="text-white">entity-level proof</strong> (53.6% overall) and <strong className="text-white">run-level Passes</strong> (10.0% overall). Perplexity verified the highest share of individual Turn 3 entities (67.6%, 127/188) and ChatGPT ranked second (57.4%, 109/190), followed by Gemini (49.0%, 71/145) and Copilot (35.2%, 51/145).
             </p>
             <p className="text-sm text-zinc-200 font-serif leading-relaxed max-w-3xl">
-              ChatGPT returned 0.0% full Passes (0/30) and 100.0% Partial (30/30), rarely supplying specific first-party proof URLs under pushback. Gemini (6.7% Pass, 70.0% Partial, 23.3% Fail) and Perplexity (3.3% Pass, 96.7% Partial, 0.0% Fail) frequently cited broad agency homepages rather than specific technical proof pages. Across all four engines, 70.0% to 100.0% of runs scored Partial or Fail under strict verification.
+              Yet Perplexity passed only 1 of 30 runs (3.3%) and ChatGPT passed 0 of 30 (100.0% Partial), while Copilot passed 9 of 30 (30.0%). Why? Because a run-level Pass requires the entire recommendation set to hold up cleanly without unverified picks or wrong-city leakage dragging the run down to Partial. ChatGPT and Perplexity frequently verified several agencies inside a response while still mixing in unverified picks or interstate leakage (50.0% and 73.3% run leakage), whereas Copilot had far lower run-level leakage (16.7%) and delivered complete Passes on 9 chains despite lower entity verification across its remaining runs.
             </p>
+
+            {/* Per-Engine Entity Verification vs. Run-Level Pass Table */}
+            <div className="space-y-2 pt-1">
+              <h3 className="text-base font-bold text-white font-soehne-breit">
+                Table 2B: Entity-Level First-Party Verification vs. Run-Level Pass Rate by Engine
+              </h3>
+              <div className="border border-white/10 rounded-xl overflow-hidden bg-black/50">
+                <div className="overflow-x-auto">
+                  <table className="w-full text-left border-collapse text-xs font-mono">
+                    <thead>
+                      <tr className="bg-white/10 border-b border-white/15 text-zinc-100 uppercase font-bold">
+                        <th scope="col" className="p-3">AI Engine</th>
+                        <th scope="col" className="p-3 text-right">Turn 3 Entities</th>
+                        <th scope="col" className="p-3 text-right">1st-Party Source</th>
+                        <th scope="col" className="p-3 text-right">Verified Specific</th>
+                        <th scope="col" className="p-3 text-right">Entity Verif. Rate</th>
+                        <th scope="col" className="p-3 text-right">Run Pass Rate</th>
+                        <th scope="col" className="p-3 text-right">Run Leakage</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-white/5">
+                      {ENGINE_PROVENANCE_TABLE.map((row) => (
+                        <tr
+                          key={row.engine}
+                          className={
+                            row.isTotal
+                              ? 'bg-aeo-cyan/10 font-bold text-white border-t border-aeo-cyan/30'
+                              : 'hover:bg-white/[0.02] text-zinc-200'
+                          }
+                        >
+                          <td className="p-3 font-semibold text-white whitespace-nowrap">{row.engine}</td>
+                          <td className="p-3 text-right">{row.entities}</td>
+                          <td className="p-3 text-right">{row.firstPartySource}</td>
+                          <td className="p-3 text-right text-emerald-300 font-bold">{row.verifiedSpecific}</td>
+                          <td className="p-3 text-right text-[#5CEEFF]">{row.entityVerifRate}</td>
+                          <td className="p-3 text-right text-white">{row.runPassRate}</td>
+                          <td className="p-3 text-right text-amber-300">{row.runLeakage}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
 
             {/* Table 3: Complete 30-Chain Service Vertical Breakdown */}
             <div className="space-y-2 pt-2">
@@ -1277,7 +1359,7 @@ export default function ProvenanceGapResearchPage() {
                 11. Why AI Brand Mentions Don&apos;t Tell the Whole Story
               </h2>
               <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed max-w-3xl">
-                Many AI visibility reports focus on single-prompt brand mentions. Our 120-run test shows why a single mention creates false confidence: 72.7% of Question 1 picks dropped off at Question 2, and 62.1% of Question 3 picks came back without qualifying first-party proof. Counting mentions checks whether your name shows up; checking location accuracy, follow-up survival, and on-site proof tells you whether that recommendation holds up under buyer scrutiny.
+                Many AI visibility reports focus on single-prompt brand mentions. Our 120-run test shows why a single mention creates false confidence: 72.7% of Question 1 picks dropped off at Question 2, and 46.4% of Question 3 picks (310 of 668) came back without specific first-party proof. Counting mentions checks whether your name shows up; checking location accuracy, follow-up survival, and on-site proof tells you whether that recommendation holds up under buyer scrutiny.
               </p>
             </div>
 
@@ -1487,24 +1569,102 @@ export default function ProvenanceGapResearchPage() {
             </div>
           </div>
 
-          <div id="limitations" className="bg-zinc-950/80 border border-white/10 rounded-2xl p-6 sm:p-8 space-y-4 shadow-xl scroll-mt-24">
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
-              14. Methodological Limitations and Future Research
-            </h2>
-            <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs text-zinc-300 font-serif list-none p-0 m-0">
-              <li className="p-3.5 rounded-xl bg-black/50 border border-white/10">
-                <strong className="text-white font-sans block mb-0.5">Single-Run Design &amp; Small Hub Samples:</strong> We ran each test once (n = 1 per cell; 5 chains / 20 runs per city), so treat small differences between cities (1 to 4 passes) with care. Confidence intervals and significance tests are not reported.
-              </li>
-              <li className="p-3.5 rounded-xl bg-black/50 border border-white/10">
-                <strong className="text-white font-sans block mb-0.5">Single Evaluator &amp; Sponsor Participation:</strong> All 120 runs were executed and graded by AEObility&apos;s founder (Vince Baker) without an independent second-rater check. Sponsor presence across 11 chains is disclosed in Section 10 and Appendix H.
-              </li>
-              <li className="p-3.5 rounded-xl bg-black/50 border border-white/10">
-                <strong className="text-white font-sans block mb-0.5">Temporal Drift &amp; Proprietary Opacity:</strong> Consumer AI interfaces, live search grounding, and model weights change continuously without public release notes; external audits observe outputs and cited URLs without visibility into proprietary rerankers.
-              </li>
-              <li className="p-3.5 rounded-xl bg-black/50 border border-white/10">
-                <strong className="text-white font-sans block mb-0.5">Observational Scope (Non-Causal):</strong> Cohort 3 is an observational retrieval audit measuring first-party verification (37.9%) versus unverified priors (62.1%) and third-party roundups (0.0%); it does not run controlled A/B experiments testing specific on-page interventions.
-              </li>
-            </ul>
+          <div id="limitations" className="bg-zinc-950/80 border border-white/10 rounded-2xl p-6 sm:p-8 space-y-6 shadow-xl scroll-mt-24">
+            <div className="space-y-2.5">
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
+                14. Research Limitations and What We Still Need to Test
+              </h2>
+              <p className="text-sm sm:text-base text-zinc-100 font-sans leading-relaxed max-w-3xl">
+                This study gives us a useful picture of how four AI tools handled agency recommendations, but there are limits to what we can conclude from 120 test runs. Here are the main things to keep in mind when interpreting the results.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-zinc-200 font-serif leading-relaxed">
+              <div className="p-5 rounded-xl bg-black/60 border border-white/10 space-y-2.5">
+                <h3 className="text-sm sm:text-base font-bold text-white font-soehne-breit">
+                  1. Each Test Was Run Once
+                </h3>
+                <p>
+                  We ran each test once per AI tool, with five test scenarios and 20 individual runs per geographic market.
+                </p>
+                <p>
+                  AI responses can vary between sessions, so running the same questions again may produce different recommendations.
+                </p>
+                <p>
+                  The differences between cities were also relatively small, with only one to four passing results per market. These figures are useful for comparison, but the sample is too limited to draw firm conclusions about which cities perform better.
+                </p>
+                <p className="text-zinc-300">
+                  We have not calculated statistical confidence intervals or significance tests.
+                </p>
+              </div>
+
+              <div className="p-5 rounded-xl bg-black/60 border border-white/10 space-y-2.5">
+                <h3 className="text-sm sm:text-base font-bold text-white font-soehne-breit">
+                  2. The Research Was Conducted by AEObility
+                </h3>
+                <p>
+                  All 120 tests were conducted and graded by Vince Baker, founder of AEObility. There was no independent second reviewer.
+                </p>
+                <p>
+                  AEObility also appeared in 11 of the 30 test chains.
+                </p>
+                <p>
+                  We&apos;ve disclosed those appearances and included a separate Perth comparison that removes two AEObility-related test chains to show how the results change.
+                </p>
+                <p className="text-zinc-300">
+                  The full details are available in{' '}
+                  <a href="#sponsor-disclosure" className="text-[#5CEEFF] hover:underline font-semibold">
+                    Section 10
+                  </a>{' '}
+                  and Appendix H.
+                </p>
+              </div>
+
+              <div className="p-5 rounded-xl bg-black/60 border border-white/10 space-y-2.5">
+                <h3 className="text-sm sm:text-base font-bold text-white font-soehne-breit">
+                  3. AI Search Results Can Change
+                </h3>
+                <p>
+                  AI tools are constantly being updated. Their models, search features and recommendation behaviour can change over time.
+                </p>
+                <p>
+                  Our findings reflect what ChatGPT, Gemini, Perplexity and Copilot returned during these tests. They should not be treated as permanent measures of how each platform performs.
+                </p>
+                <p className="text-zinc-300">
+                  We can examine the recommendations and website links each tool provides, but we cannot see exactly how its internal systems selected or ranked those results.
+                </p>
+              </div>
+
+              <div className="p-5 rounded-xl bg-black/60 border border-white/10 space-y-2.5">
+                <h3 className="text-sm sm:text-base font-bold text-white font-soehne-breit">
+                  4. We Measured What Happened, Not What Caused It
+                </h3>
+                <p>
+                  This study examined how AI recommendations changed during follow-up questions and whether the tools could provide evidence from the recommended agencies&apos; own websites.
+                </p>
+                <p>Of the 668 Turn 3 recommendations checked across all four engines:</p>
+                <ul className="space-y-1.5 list-disc pl-5 text-xs text-zinc-200 font-sans">
+                  <li>53.6% (358) had specific qualifying evidence from the agency&apos;s own website.</li>
+                  <li>20.4% (136) pointed only to a generic service page or homepage.</li>
+                  <li>26.0% (174) had no qualifying first-party evidence identified through the AI&apos;s cited links (including 12 third-party directories or roundups, which scored 0% under our grading rules).</li>
+                </ul>
+                <p className="text-zinc-300">
+                  These results highlight gaps in how AI tools support their recommendations. However, we did not run controlled experiments to determine whether changes to website content, structured data or other technical elements would improve those results.
+                </p>
+              </div>
+            </div>
+
+            <div className="p-5 rounded-xl bg-black/70 border border-aeo-cyan/25 space-y-2.5">
+              <h3 className="text-base font-bold text-white font-soehne-breit">
+                What Comes Next
+              </h3>
+              <p className="text-xs sm:text-sm text-zinc-200 font-sans leading-relaxed max-w-3xl">
+                Further testing should focus on repeating the same questions across multiple sessions, using independent reviewers and measuring whether specific website improvements change recommendation outcomes.
+              </p>
+              <p className="text-xs sm:text-sm text-zinc-300 font-sans leading-relaxed max-w-3xl">
+                For now, the findings give us a starting point for understanding how AI recommendations hold up when buyers ask more detailed questions. They don&apos;t establish why every recommendation was made or guarantee that any particular website change will improve AI visibility.
+              </p>
+            </div>
           </div>
 
           {/* 16. Appendices Index */}
@@ -1611,7 +1771,7 @@ export default function ProvenanceGapResearchPage() {
                 How to Cite This Benchmark &amp; Open Dataset
               </div>
               <p className="text-xs text-zinc-200 font-mono bg-black/70 border border-white/10 rounded-xl p-4 leading-relaxed select-all">
-                Baker, V. (2026). AI Agency Recommendations in Australia (2026 Benchmark): The Provenance Gap [Dataset ID: AEObility-NAAIRB-2026-C3, Version 1.0]. AEObility. Licensed under CC BY 4.0. https://aeobility.com.au/research/ai-agency-recommendations-australia-benchmark
+                Baker, V. (2026). AI Agency Recommendations in Australia (2026 Benchmark): The Provenance Gap [Dataset ID: AEObility-NAAIRB-2026-C3, Version 1.1]. AEObility. Licensed under CC BY 4.0. https://aeobility.com.au/research/ai-agency-recommendations-australia-benchmark
               </p>
               <p className="text-[11px] text-zinc-300 font-serif">
                 Journalists, analysts, and researchers may freely quote metrics and reproduce tables or CSV slices under CC BY 4.0 attribution.
