@@ -274,7 +274,7 @@ const APPENDICES = [
   { code: 'Appendix F', title: 'Retrieval Persistence Calculations', detail: 'Turn 1 and Turn 2 set-intersection math, phantom survivor exclusions, and 72.7% reconciled attrition.' },
   { code: 'Appendix G', title: 'Provenance Classifications & Evidence URLs', detail: 'Audited first-party URLs and schema verification records across all 668 Turn 3 entities across all 4 engines.' },
   { code: 'Appendix H', title: 'AEObility Sponsor Disclosure', detail: 'Chain IDs, cross-market appearances, and Perth controlled-exclusion sensitivity tables.' },
-  { code: 'Appendix I', title: 'Calculation Definitions & Reproducibility Notes', detail: 'Version 1.1 methodology notes and CC BY 4.0 dataset reconciliation formulas.' },
+  { code: 'Appendix I', title: 'Calculation Definitions & Reproducibility Notes', detail: 'Methodology v1.0 protocol definitions and Dataset v1.1 CC BY 4.0 reconciliation formulas.' },
 ];
 
 export default function ProvenanceGapResearchPage() {
@@ -1138,7 +1138,7 @@ export default function ProvenanceGapResearchPage() {
                 </table>
               </div>
               <div className="p-3.5 bg-white/[0.02] border-t border-white/10 text-[11px] text-zinc-300 font-serif">
-                Source-to-status reconciliation (exact 16-record delta): Source classification tags and verification status are separate fields. Across the 668 audited entities, 510 carried a first-party source tag (508 <code className="font-mono text-zinc-200">1st_party_html_schema</code> + 2 <code className="font-mono text-zinc-200">1st_party_pdf</code>): 358 were graded Verified Specific, 131 Generic Service Page, and 21 first-party URLs were graded Unverified because the linked page did not verify the claimed capability. Separately, 5 rows tagged <code className="font-mono text-zinc-200">unverified_training_prior</code> were graded Generic Service Page (131 + 5 = 136 total Generic). Net math: 510 - 21 + 5 = 494 (358 Specific + 136 Generic).
+                Source-to-status reconciliation (exact 16-record delta): Source classification tags and verification status are separate fields. Across the 668 audited entities, 510 carried a first-party source tag (508 <code className="font-mono text-zinc-200">1st_party_html_schema</code> + 2 <code className="font-mono text-zinc-200">1st_party_pdf</code>): 358 were graded Verified Specific, 131 Generic Service Page, and 21 first-party URLs were graded Unverified because the linked page did not verify the claimed capability. Separately, 5 rows tagged <code className="font-mono text-zinc-200">unverified_training_prior</code> were graded Generic Service Page (131 + 5 = 136 total Generic). Net math: 510 - 21 + 5 = 494 (358 Specific + 136 Generic). The 174 Unverified records comprise 21 first-party URLs that did not substantiate the claimed capability, 12 third-party directory or listicle sources, and 141 records without qualifying first-party evidence. Source classification and verification status are separate dimensions, reconciled against the same 668 audited entities.
               </div>
             </div>
 
@@ -1400,7 +1400,7 @@ export default function ProvenanceGapResearchPage() {
               12. Being Recommended Isn&apos;t the Same as Being Verified
             </h2>
             <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed max-w-3xl">
-              Across 120 runs, three patterns stood out: local intent did not reliably produce local recommendations, initial shortlists turned over sharply under technical questioning, and most final picks arrived without qualifying first-party proof from the URLs the models cited.
+              Across 120 runs, three patterns stood out: local intent did not reliably produce local recommendations, initial shortlists turned over sharply under technical questioning, and nearly half of the final recommendations lacked specific first-party proof from the URLs the models cited.
             </p>
             <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed max-w-3xl">
               If you only measure whether an AI tool mentions your name once, you miss most of what happens when a real buyer asks harder questions. Testing across multiple engines, multiple turns, and verifiable on-site proof gives you a much clearer picture of where your business actually stands.
@@ -1413,7 +1413,7 @@ export default function ProvenanceGapResearchPage() {
             className="bg-zinc-950/80 border border-white/10 rounded-2xl p-6 sm:p-8 space-y-5 shadow-xl scroll-mt-24"
           >
             <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
-              13. Technical Methodology &amp; Data Definitions (Version 1.1)
+              13. Technical Methodology &amp; Data Definitions (Methodology v1.0, Dataset v1.1)
             </h2>
             <p className="text-sm sm:text-base text-zinc-100 font-sans leading-relaxed max-w-3xl">
               This section documents the methodology behind the public CSV dataset, including the calculations, agency-matching rules, grading criteria and test conditions. Cohort 3 measures whether recommendations persisted through follow-up questions and whether the cited URLs provided qualifying evidence. It does not establish which information the AI systems retrieved internally.
