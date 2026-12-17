@@ -1,9 +1,9 @@
-Engine,Turn 1 Recs,Raw Turn 2 Count,"Unrecommended ""Phantoms""",Valid Exact-Name Survivors,Exact Retention %,Normalized Canonical Survivors,Normalized Retention %,Normalized Attrition %
+Engine,Turn 1 Recs,Pre-Exclusion Turn 2 Count,"Excluded ""Phantoms""",Valid Exact-Name Survivors,Exact Retention %,Normalised Canonical Survivors,Normalised Retention %,Normalised Attrition %
 ChatGPT,210,54,0,54,25.7%,58,27.6%,72.4%
 Gemini,178,42,0,42,23.6%,47,26.4%,73.6%
 Perplexity,320,28,0,28,8.8%,29,9.1%,90.9%
-Copilot,200,111,24,111,55.5%,114,57.0%,43.0%
-Total / Weighted,908,235,24,235,25.9%,248,27.3%,72.7%
+Copilot,200,135,24,111,55.5%,114,57.0%,43.0%
+Total / Weighted,908,259,24,235,25.9%,248,27.3%,72.7%
 ,,,,,,,,
 ,,,,,,,,
 Key Attrition Summary,Rate,,,,,,,

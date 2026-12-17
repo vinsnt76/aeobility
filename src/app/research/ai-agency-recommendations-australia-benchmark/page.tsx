@@ -1138,7 +1138,7 @@ export default function ProvenanceGapResearchPage() {
                 </table>
               </div>
               <div className="p-3.5 bg-white/[0.02] border-t border-white/10 text-[11px] text-zinc-300 font-serif">
-                Source-to-status reconciliation (exact 16-entity delta): 510 entities (76.3%) had a first-party source tag (508 HTML/schema + 2 PDF), comprising 358 Verified Specific, 131 Generic Service Pages, and 21 first-party URLs graded Unverified because the linked page did not verify the claimed capability. Separately, 5 rows tagged <code className="font-mono text-zinc-200">unverified_training_prior</code> had Generic Service Page status (131 + 5 = 136 total Generic; 510 - 21 + 5 = 494 Verified + Generic).
+                Source-to-status reconciliation (exact 16-record delta): Source classification tags and verification status are separate fields. Across the 668 audited entities, 510 carried a first-party source tag (508 <code className="font-mono text-zinc-200">1st_party_html_schema</code> + 2 <code className="font-mono text-zinc-200">1st_party_pdf</code>): 358 were graded Verified Specific, 131 Generic Service Page, and 21 first-party URLs were graded Unverified because the linked page did not verify the claimed capability. Separately, 5 rows tagged <code className="font-mono text-zinc-200">unverified_training_prior</code> were graded Generic Service Page (131 + 5 = 136 total Generic). Net math: 510 - 21 + 5 = 494 (358 Specific + 136 Generic).
               </div>
             </div>
 
@@ -1309,7 +1309,7 @@ export default function ProvenanceGapResearchPage() {
               10. Full Disclosure: AEObility&apos;s Role and Controlled Perth Check
             </h2>
             <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed">
-              In the interest of full methodological transparency, AEObility funded and executed Cohort 3 and also operates as a Perth-headquartered AEO consultancy within the audited category. Across the 30 prompt chains in <code className="font-mono text-zinc-200">02_Agency_Test_Matrix_120Runs.csv</code>, AEObility appeared in exactly 11 unique chains spanning Perth (<code className="font-mono text-aeo-cyan">AIB-SEO-016, 018, 019</code>), Adelaide (<code className="font-mono text-aeo-cyan">AIB-SEO-021, 023</code>), Melbourne (<code className="font-mono text-aeo-cyan">AIB-SEO-007, 010</code>), Brisbane (<code className="font-mono text-aeo-cyan">AIB-SEO-012</code>), and National B2B (<code className="font-mono text-aeo-cyan">AIB-SEO-027, 028, 029</code>). Two Perth chains (<code className="font-mono text-aeo-cyan">AIB-SEO-016</code> and <code className="font-mono text-aeo-cyan">AIB-SEO-018</code>) were identified as AEObility-anchored and evaluated under the controlled exclusion sensitivity check below using the exact same uniform leakage rule applied across all six hubs.
+              In the interest of full methodological transparency, AEObility funded and executed Cohort 3 and also operates as a Perth-headquartered AEO consultancy within the audited category. Across the 30 prompt chains in <code className="font-mono text-zinc-200">02_Agency_Test_Matrix_120Runs.csv</code>, AEObility appeared in exactly 11 unique chains (across 20 engine runs) spanning Perth (<code className="font-mono text-aeo-cyan">AIB-SEO-016, 018, 019</code>), Adelaide (<code className="font-mono text-aeo-cyan">AIB-SEO-021, 023</code>), Melbourne (<code className="font-mono text-aeo-cyan">AIB-SEO-007, 010</code>), Brisbane (<code className="font-mono text-aeo-cyan">AIB-SEO-012</code>), and National B2B (<code className="font-mono text-aeo-cyan">AIB-SEO-027, 028, 029</code>). Two Perth chains (<code className="font-mono text-aeo-cyan">AIB-SEO-016</code> and <code className="font-mono text-aeo-cyan">AIB-SEO-018</code>) were identified as AEObility-anchored and evaluated under the controlled exclusion sensitivity check below using the exact same uniform leakage rule applied across all six hubs.
             </p>
           </div>
 
@@ -1435,11 +1435,11 @@ export default function ProvenanceGapResearchPage() {
                         Exact Name Matches (25.9%)
                       </h4>
                       <p className="text-xs text-zinc-300 leading-relaxed">
-                        We evaluated how many agencies appeared across both turns under identical names. Out of 259 initial matching entries, we excluded 24 invalid entries introduced by Microsoft Copilot in Turn 2 (agencies that were absent from its initial recommendations). This yielded 235 valid matches out of 908 initial recommendations:
+                        We evaluated how many agencies appeared across both turns under identical names. Across the pre-exclusion exact-match Turn 2 count of 259 (ChatGPT 54, Gemini 42, Perplexity 28, Copilot 135), we excluded 24 Copilot phantom additions that were absent from Turn 1, yielding 235 post-exclusion valid exact-name survivors (T1 &cap; T2) out of 908 initial recommendations:
                       </p>
                     </div>
                     <div className="p-2.5 rounded-lg bg-black border border-white/10 font-mono text-xs text-white text-center">
-                      Exact Retention Rate = 235 / 908 = <span className="text-[#5CEEFF] font-bold">25.9%</span>
+                      259 - 24 = 235 &rarr; 235 / 908 = <span className="text-[#5CEEFF] font-bold">25.9%</span>
                     </div>
                   </div>
 
