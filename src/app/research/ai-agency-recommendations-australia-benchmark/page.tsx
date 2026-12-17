@@ -274,7 +274,7 @@ const APPENDICES = [
   { code: 'Appendix F', title: 'Retrieval Persistence Calculations', detail: 'Turn 1 and Turn 2 set-intersection math, phantom survivor exclusions, and 72.7% reconciled attrition.' },
   { code: 'Appendix G', title: 'Provenance Classifications & Evidence URLs', detail: 'Audited first-party URLs and schema verification records across all 668 Turn 3 entities across all 4 engines.' },
   { code: 'Appendix H', title: 'AEObility Sponsor Disclosure', detail: 'Chain IDs, cross-market appearances, and Perth controlled-exclusion sensitivity tables.' },
-  { code: 'Appendix I', title: 'Calculation Definitions & Reproducibility Notes', detail: 'Version 1.0 methodology notes and CC BY 4.0 dataset reconciliation formulas.' },
+  { code: 'Appendix I', title: 'Calculation Definitions & Reproducibility Notes', detail: 'Version 1.1 methodology notes and CC BY 4.0 dataset reconciliation formulas.' },
 ];
 
 export default function ProvenanceGapResearchPage() {
@@ -1413,7 +1413,7 @@ export default function ProvenanceGapResearchPage() {
             className="bg-zinc-950/80 border border-white/10 rounded-2xl p-6 sm:p-8 space-y-5 shadow-xl scroll-mt-24"
           >
             <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
-              13. Technical Methodology &amp; Data Definitions (Version 1.0)
+              13. Technical Methodology &amp; Data Definitions (Version 1.1)
             </h2>
             <p className="text-sm sm:text-base text-zinc-100 font-sans leading-relaxed max-w-3xl">
               This section documents the methodology behind the public CSV dataset, including the calculations, agency-matching rules, grading criteria and test conditions. Cohort 3 measures whether recommendations persisted through follow-up questions and whether the cited URLs provided qualifying evidence. It does not establish which information the AI systems retrieved internally.
