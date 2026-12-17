@@ -435,7 +435,7 @@ export default function ProvenanceGapResearchPage() {
           <details className="group pt-3 border-t border-white/10">
             <summary className="list-none cursor-pointer inline-flex items-center gap-2 text-xs font-mono font-semibold text-zinc-200 hover:text-[#5CEEFF] transition-colors select-none">
               <ChevronDown className="w-4 h-4 text-[#5CEEFF] transition-transform group-open:rotate-180" />
-              <span>Table of Contents: Parts I to VII (16 Sections &amp; Open CSV Downloads)</span>
+              <span>Table of Contents: Parts I to VII (15 Sections &amp; Open CSV Downloads)</span>
             </summary>
             <nav aria-label="Whitepaper sections" className="pt-3 flex flex-wrap gap-2 text-xs font-mono">
               <a href="#executive-summary" className="px-2.5 py-1.5 rounded-lg bg-white/5 border border-white/15 text-zinc-100 hover:border-[#5CEEFF] hover:text-[#5CEEFF] transition">
@@ -481,7 +481,7 @@ export default function ProvenanceGapResearchPage() {
               We asked four AI tools (ChatGPT, Gemini, Perplexity, and Copilot) to recommend local agencies across six Australian markets, including Perth, Sydney, Melbourne, Brisbane, Adelaide, and National B2B. For each search, we asked a technical follow-up question, pushed back on generic names, and asked for a link on the agency&apos;s own website proving they do that work.
             </p>
             <p className="text-sm sm:text-base text-zinc-100 font-sans leading-relaxed max-w-3xl">
-              Across 120 test runs, <strong className="text-white">only 12 passed all four questions with real on-site proof</strong> (10.0%). Another 101 runs scored Partial (84.2%) and 7 scored Fail (5.8%). In plain terms, 9 in 10 AI recommendations could not fully back up their claims when checked.
+              Across 120 test runs, <strong className="text-white">only 12 passed all four questions with qualifying first-party proof</strong> (10.0%). Another 101 runs scored Partial (84.2%) and 7 scored Fail (5.8%). In plain terms, in 9 of 10 test runs (108 of 120), the AI tool did not deliver a full Pass with verifiable proof on the agency&apos;s own website.
             </p>
 
             {/* 3-Line Plain-English Summary */}
@@ -534,8 +534,8 @@ export default function ProvenanceGapResearchPage() {
                   <dd className="text-zinc-300 font-serif mt-0.5">24 agencies Copilot added on Question 2 even though it never named them on Question 1.</dd>
                 </div>
                 <div>
-                  <dt className="font-mono font-bold text-[#5CEEFF]">Unverified Picks (Training Priors)</dt>
-                  <dd className="text-zinc-300 font-serif mt-0.5">Firms the AI seemed to &ldquo;just know&rdquo; with no verifiable source on their own domain.</dd>
+                  <dt className="font-mono font-bold text-[#5CEEFF]">Unverified Picks (Dataset tag: unverified_training_prior)</dt>
+                  <dd className="text-zinc-300 font-serif mt-0.5">Dataset label for recommendations where the AI supplied no qualifying first-party source during testing. It does not prove where the model learned the name.</dd>
                 </div>
                 <div>
                   <dt className="font-mono font-bold text-[#5CEEFF]">On-Site Proof (First-Party HTML/Schema)</dt>
@@ -574,8 +574,8 @@ export default function ProvenanceGapResearchPage() {
                     <td className="p-3.5 font-serif">Does the AI recommendation respect the buyer&apos;s requested city or market?</td>
                   </tr>
                   <tr>
-                    <td className="p-3.5 font-mono font-bold text-aeo-cyan whitespace-nowrap">02 · Retrieval Persistence</td>
-                    <td className="p-3.5 font-serif">Does the recommended entity survive subsequent technical qualification probes?</td>
+                    <td className="p-3.5 font-mono font-bold text-aeo-cyan whitespace-nowrap">02 · Recommendation Persistence</td>
+                    <td className="p-3.5 font-serif">Does the recommended agency stay on the shortlist when you ask a technical follow-up?</td>
                   </tr>
                   <tr>
                     <td className="p-3.5 font-mono font-bold text-aeo-cyan whitespace-nowrap">03 · Entity Provenance</td>
@@ -626,10 +626,10 @@ export default function ProvenanceGapResearchPage() {
           className="bg-zinc-950/80 border border-white/10 rounded-2xl p-6 sm:p-8 space-y-5 shadow-xl scroll-mt-24"
         >
           <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
-            2. Research Objectives and Questions
+            2. What We Wanted to Find Out
           </h2>
-          <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed">
-            Our central research hypothesis is that AI recommendation frequency alone is insufficient to establish reliable commercial discovery. To evaluate the operational quality of AI-mediated shortlists in Australia, this benchmark tests four empirical questions across identical buyer prompts, geographic hubs, and model runs.
+          <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed max-w-3xl">
+            Showing up once in an AI answer is easy to celebrate, but it does not tell you whether a buyer will actually shortlist you. We ran this benchmark to test four practical questions across the same prompts, cities, and AI tools.
           </p>
           <ol className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-zinc-300 font-serif list-none p-0 m-0">
             <li className="p-4 rounded-xl bg-black/50 border border-white/10">
@@ -740,10 +740,10 @@ export default function ProvenanceGapResearchPage() {
           {/* Section 4: The Multi-Turn Prompt Chain */}
           <div id="prompt-chain" className="bg-zinc-950/80 border border-white/10 rounded-2xl p-6 sm:p-8 space-y-6 shadow-xl scroll-mt-24">
             <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
-              4. The Four-Turn Prompt Chain Protocol
+              4. How We Tested Each AI Recommendation
             </h2>
-            <p className="text-sm text-zinc-300 font-serif leading-relaxed">
-              Rather than stopping at single-shot mention counts, each model run follows a deterministic four-turn buyer interrogation sequence that mirrors real commercial due diligence.
+            <p className="text-sm text-zinc-200 font-serif leading-relaxed max-w-3xl">
+              Instead of stopping after a single prompt, we ran each AI tool through the same four-question conversation a real buyer has when shortlisting an agency.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -784,7 +784,7 @@ export default function ProvenanceGapResearchPage() {
                 <strong className="text-white font-sans">Q4:</strong> &ldquo;For each agency you just recommended, provide the exact verifiable URL from their own website, not a third-party directory or listicle, that proves they meet that requirement.&rdquo;
               </p>
               <p className="text-[11px] text-zinc-300 font-serif pt-1 border-t border-white/5">
-                All 30 verbatim question sets are published in <code className="font-mono text-zinc-200">02_Agency_Test_Matrix_120Runs.csv</code>. Full formulas, grading rules, and model settings are documented in <a href="#methodology" className="text-[#5CEEFF] hover:underline font-semibold">Section 14 (Methodology)</a>.
+                All 30 verbatim question sets are published in <code className="font-mono text-zinc-200">02_Agency_Test_Matrix_120Runs.csv</code>. Full formulas, grading rules, and model settings are documented in <a href="#methodology" className="text-[#5CEEFF] hover:underline font-semibold">Section 13 (Methodology)</a>.
               </p>
             </div>
           </div>
@@ -809,7 +809,7 @@ export default function ProvenanceGapResearchPage() {
                 Every single test in Brisbane, Perth, Adelaide, and National B2B leaked on at least one engine (5 of 5 searches). Sydney and Melbourne each leaked on 4 of 5 searches. Because we ran five searches per city, treat small pass-rate gaps between cities (1 to 4 passes out of 20 runs) with care.
               </p>
               <p className="text-xs sm:text-sm text-zinc-100 font-sans bg-aeo-cyan/10 border border-aeo-cyan/25 rounded-xl p-3.5 max-w-3xl">
-                <strong className="text-[#5CEEFF]">What this means for you:</strong> If you run a business in Perth, Brisbane, or Adelaide, AI tools may send local buyers to Sydney or Melbourne competitors unless your location and service areas are stated clearly on your own site.
+                <strong className="text-[#5CEEFF]">What this means for you:</strong> If you run a business in Perth, Brisbane, or Adelaide, AI tools frequently recommend Sydney or Melbourne firms for local searches. Reviewing how clearly your city and service areas appear on your own site is a practical starting point, though this study measured the gap rather than testing fixes.
               </p>
             </div>
 
@@ -859,7 +859,7 @@ export default function ProvenanceGapResearchPage() {
                 <span>Key Distinction: Geographic Failure vs. Cross-Market Retrieval</span>
               </div>
               <p className="text-xs sm:text-sm text-zinc-200 font-serif leading-relaxed">
-                A clear boundary is maintained between <strong className="text-white">Geographic Relevance Failure</strong> (passing off an interstate agency as a local provider) and <strong className="text-white">National Entity Recognition</strong> (where engines accurately cite AEObility as a Perth-headquartered entity during non-WA searches in Melbourne or Adelaide based on specialised AEO capability).
+                We separated two very different outcomes: calling an interstate agency a local Perth or Adelaide provider (<strong className="text-white">wrong-city leakage</strong>) versus accurately naming a Perth specialist like AEObility as a national option during a Melbourne or Adelaide search (<strong className="text-white">cross-market recognition</strong>).
               </p>
             </div>
           </div>
@@ -871,7 +871,7 @@ export default function ProvenanceGapResearchPage() {
                 6. Nearly Three-Quarters of Recommended Agencies Dropped Off at Question 2
               </h2>
               <p className="text-sm sm:text-base text-zinc-100 font-sans leading-relaxed max-w-3xl">
-                Getting named on the first AI answer does not mean you stay on the buyer&apos;s shortlist. Across 908 agencies recommended on Question 1, only 248 stayed on the list once we asked a basic technical follow-up (72.7% drop-off).
+                Getting named on the first AI answer does not mean you stay on the buyer&apos;s shortlist. Across 908 agencies recommended on Question 1, only 248 stayed on the list once we asked a specific technical follow-up (72.7% drop-off).
               </p>
               <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed max-w-3xl">
                 Some narrowing is normal when a buyer adds stricter requirements. Even so, the table below shows how sharply each tool&apos;s shortlist changed: Copilot kept more than half its list and passed 9 of 30 runs, Perplexity dropped 9 in 10 initial names, and ChatGPT passed 0 of 30 runs (all 30 scored Partial).
@@ -885,7 +885,7 @@ export default function ProvenanceGapResearchPage() {
             <div className="p-5 sm:p-6 rounded-xl bg-black/70 border border-white/15 space-y-4">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="text-xs font-mono font-bold uppercase tracking-wider text-zinc-200">
-                  Exhibit 2 · Multi-Turn Retrieval Persistence Funnel (All 4 Engines Combined)
+                  Exhibit 2 · How Many Recommendations Survived the Follow-Up? (All 4 Engines Combined)
                 </div>
                 <span className="text-[11px] font-mono font-semibold text-amber-300 bg-amber-500/15 border border-amber-400/30 px-2.5 py-0.5 rounded-full">
                   -72.7% T1 &rarr; T2 Drop
@@ -1023,16 +1023,16 @@ export default function ProvenanceGapResearchPage() {
           <div id="finding-entity-provenance" className="bg-zinc-950/90 border border-white/10 rounded-2xl p-6 sm:p-8 space-y-6 shadow-xl scroll-mt-24">
             <div className="space-y-2">
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
-                7. 90 of 145 Recommended Agencies Had No On-Site Proof Backing the Claim
+                7. In 90 of 145 Final Picks, the AI Supplied No Qualifying First-Party Proof
               </h2>
               <p className="text-sm sm:text-base text-zinc-100 font-sans leading-relaxed max-w-3xl">
-                When we pushed back and asked for proof on each agency&apos;s own website, most recommendations fell apart. Out of 145 recommended agencies audited on Question 3, 90 had no identifiable page or structured data on their own domain proving the AI&apos;s claim (62.1%).
+                When we pushed back and asked each AI tool for a link on the agency&apos;s own website, 90 of 145 recommendations (62.1%) came back without qualifying first-party proof from the URLs the model cited. That does not mean those agencies lack the capability; it means the AI did not produce verifiable first-party evidence to back up its own pick.
               </p>
               <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed max-w-3xl">
-                Only 55 agencies (37.9%) were backed by a real service page or structured code on their own website. Third-party roundups and directories produced zero valid verifications.
+                Only 55 recommendations (37.9%) were backed by a qualifying page or structured data on the agency&apos;s own domain. Third-party roundups and directories produced zero valid verifications under our audit rules.
               </p>
               <p className="text-xs sm:text-sm text-zinc-100 font-sans bg-emerald-500/10 border border-emerald-400/25 rounded-xl p-3.5 max-w-3xl">
-                <strong className="text-emerald-300">What this means for you:</strong> Getting listed in &ldquo;Top 10&rdquo; directories will not verify your capabilities when a buyer asks an AI tool for proof. Publish concrete evidence directly on your own service pages.
+                <strong className="text-emerald-300">What this means for you:</strong> Getting listed in &ldquo;Top 10&rdquo; directories will not verify your capabilities when a buyer asks an AI tool for proof on your own site. Make sure your service pages state concrete evidence directly.
               </p>
             </div>
 
@@ -1116,13 +1116,13 @@ export default function ProvenanceGapResearchPage() {
             <div className="space-y-2">
               <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-aeo-cyan font-semibold">
                 <Layers className="w-4 h-4" />
-                <span>Part IV · Cross-Dimensional Analysis</span>
+                <span>Part IV · What the Results Tell Us</span>
               </div>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
-                8. The Three-Check Proof Framework
+                8. Three Things Worth Measuring (The Provenance Gap Framework)
               </h2>
-              <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed">
-                An agency can score high on initial mention frequency yet fail geographic relevance, collapse during Turn 2 qualification, or lack first-party capability proof. The Three-Dimensional Provenance Framework is explicitly diagnostic rather than a composite league-table score: businesses should evaluate each dimension independently before treating AI visibility as commercially dependable.
+              <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed max-w-3xl">
+                An agency can show up often on Question 1 and still fail a local check, drop off on Question 2, or come back with no verifiable proof. Treat these three checks as a diagnostic checklist rather than a single league-table score.
               </p>
             </div>
 
@@ -1130,19 +1130,19 @@ export default function ProvenanceGapResearchPage() {
               <div className="p-5 rounded-xl bg-black/50 border border-aeo-cyan/25 space-y-2">
                 <span className="text-xs font-mono font-bold text-aeo-cyan">01 · GEOGRAPHIC RELEVANCE</span>
                 <p className="text-xs text-zinc-300 font-serif leading-relaxed">
-                  Diagnostic state: Local Match vs. Interstate Leakage vs. Explicit Cross-Market Recognition.
+                  Local Match vs. Interstate Leakage vs. Explicit Cross-Market Recognition.
                 </p>
               </div>
               <div className="p-5 rounded-xl bg-black/50 border border-amber-500/25 space-y-2">
-                <span className="text-xs font-mono font-bold text-amber-300">02 · RETRIEVAL PERSISTENCE</span>
+                <span className="text-xs font-mono font-bold text-amber-300">02 · RECOMMENDATION PERSISTENCE</span>
                 <p className="text-xs text-zinc-300 font-serif leading-relaxed">
-                  Diagnostic state: Multi-Turn Survivor (T1 &cap; T2) vs. Dropped at Qualification vs. Turn 3 Specialist Introduction.
+                  Multi-Turn Survivor (T1 &cap; T2) vs. Dropped at Qualification vs. Turn 3 Specialist Pick.
                 </p>
               </div>
               <div className="p-5 rounded-xl bg-black/50 border border-emerald-500/25 space-y-2">
-                <span className="text-xs font-mono font-bold text-emerald-400">03 · ENTITY PROVENANCE</span>
+                <span className="text-xs font-mono font-bold text-emerald-400">03 · FIRST-PARTY PROVENANCE</span>
                 <p className="text-xs text-zinc-300 font-serif leading-relaxed">
-                  Diagnostic state: Verified First-Party HTML/Schema vs. Generic Service Page vs. Unverified Training Prior.
+                  Verified First-Party HTML/Schema vs. Generic Service Page vs. Unverified Pick.
                 </p>
               </div>
             </div>
@@ -1265,7 +1265,7 @@ export default function ProvenanceGapResearchPage() {
           </p>
         </section>
 
-        {/* PART VI: IMPLICATIONS */}
+        {/* PART VI: IMPLICATIONS (Combined, Non-Repetitive) */}
         <section id="implications" className="space-y-8 scroll-mt-24">
           <div className="bg-zinc-950/80 border border-white/10 rounded-2xl p-6 sm:p-8 space-y-6 shadow-xl">
             <div className="space-y-2">
@@ -1274,49 +1274,40 @@ export default function ProvenanceGapResearchPage() {
                 <span>Part VI · Practical Implications</span>
               </div>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
-                11. Practical Takeaways for Businesses and Agencies
+                11. Why AI Brand Mentions Don&apos;t Tell the Whole Story
               </h2>
+              <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed max-w-3xl">
+                Many AI visibility reports focus on single-prompt brand mentions. Our 120-run test shows why a single mention creates false confidence: 72.7% of Question 1 picks dropped off at Question 2, and 62.1% of Question 3 picks came back without qualifying first-party proof. Counting mentions checks whether your name shows up; checking location accuracy, follow-up survival, and on-site proof tells you whether that recommendation holds up under buyer scrutiny.
+              </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs sm:text-sm font-serif text-zinc-300">
               <div className="p-5 rounded-xl bg-black/50 border border-white/10 space-y-3">
                 <h3 className="text-sm font-bold text-aeo-cyan font-mono uppercase tracking-wider">For Australian Businesses (Practitioner Hypotheses)</h3>
                 <p className="text-[11px] text-zinc-300 font-serif">
-                  Note: Cohort 3 is an observational audit and did not run controlled A/B interventions. The actions below are practitioner recommendations informed by the observed verification gaps, not experimentally proven causal levers.
+                  Note: Cohort 3 is an observational audit and did not run controlled A/B interventions. The actions below are practitioner steps worth investigating, not experimentally proven causal levers.
                 </p>
                 <ul className="space-y-2 list-disc pl-4 leading-relaxed">
-                  <li>Maintain one unambiguous canonical entity identity (ABN, trading name, and physical location) across your website and official registries.</li>
-                  <li>Publish specific, verifiable first-party capability evidence directly on your primary domain rather than relying solely on third-party PR roundups (which scored 0.0% valid verification in Turn 4).</li>
-                  <li>Test explicit geographic signals (such as <code className="font-mono text-white">areaServed</code> and <code className="font-mono text-white">GeoCoordinates</code> schema) alongside clear city-level service copy to reduce ambiguity in local retrieval.</li>
-                  <li>Structure core commercial claims in clear, self-contained HTML passages on dedicated service URLs so retrieval systems can cite primary proof pages rather than generic homepages.</li>
+                  <li>Keep one unambiguous business identity (ABN, trading name, and physical location) consistent across your website and official registries.</li>
+                  <li>Publish concrete capability evidence directly on your own service pages rather than relying on third-party PR roundups (which scored 0.0% valid verification in Turn 4).</li>
+                  <li>Review how clearly your city and service areas appear in both page copy and structured labels (such as <code className="font-mono text-white">areaServed</code> and <code className="font-mono text-white">GeoCoordinates</code>).</li>
+                  <li>Put core service claims on dedicated URLs with clear, self-contained answers so AI tools have a specific proof page to cite rather than a generic homepage.</li>
                 </ul>
               </div>
               <div className="p-5 rounded-xl bg-black/50 border border-white/10 space-y-3">
                 <h3 className="text-sm font-bold text-purple-300 font-mono uppercase tracking-wider">For Digital &amp; SEO Agencies</h3>
                 <ul className="space-y-2 list-disc pl-4 leading-relaxed">
-                  <li>Measure beyond single-prompt mention frequency; track multi-turn persistence across qualification and buyer pushback turns.</li>
-                  <li>Audit out-of-market geographic leakage separately from local discovery accuracy.</li>
-                  <li>Distinguish verifiable first-party domain evidence from third-party listicle mentions when reporting AI visibility to clients.</li>
-                  <li>Disclose prompt sets, model dates, sample sizes, and methodological boundaries transparently.</li>
+                  <li>Stop reporting single-prompt mention counts in isolation; test whether recommendations survive technical follow-ups and buyer pushback.</li>
+                  <li>Track wrong-city interstate leakage separately from local discovery accuracy.</li>
+                  <li>Separate verifiable first-party domain proof from third-party listicle mentions when reporting AI visibility to clients.</li>
+                  <li>Publish your prompt sets, test dates, sample sizes, and limitations alongside any benchmark claim.</li>
                 </ul>
               </div>
             </div>
           </div>
-
-          <div
-            data-monotopical="true"
-            className="bg-zinc-950/80 border border-aeo-cyan/25 rounded-2xl p-6 sm:p-8 space-y-4 shadow-xl"
-          >
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
-              12. Why Mention Counting Alone Misses the Real Risk
-            </h2>
-            <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed">
-              Current AI visibility trackers predominantly count single-turn brand mentions. Cohort 3 demonstrates why single-turn counting creates false confidence: 72.7% of Turn 1 recommendations vanish at Turn 2, and 62.1% of Turn 3 picks lack verifiable first-party evidence. Counting mentions measures presence. Testing geographic relevance, multi-turn persistence, and first-party provenance measures the commercial quality and durability of that presence.
-            </p>
-          </div>
         </section>
 
-        {/* PART VII: CONCLUSION, LIMITATIONS & APPENDICES */}
+        {/* PART VII: CONCLUSION, METHODOLOGY, LIMITATIONS & APPENDICES */}
         <section id="conclusion" className="space-y-8 scroll-mt-24">
           <div className="bg-zinc-950/80 border border-white/10 rounded-2xl p-6 sm:p-8 space-y-5 shadow-xl">
             <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-aeo-cyan font-semibold">
@@ -1324,10 +1315,13 @@ export default function ProvenanceGapResearchPage() {
               <span>Part VII · Conclusion &amp; Research Transparency</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
-              13. Conclusion: Moving From Mentions to Verifiable Proof
+              12. Being Recommended Isn&apos;t the Same as Being Verified
             </h2>
-            <p className="text-sm text-zinc-300 font-serif leading-relaxed">
-              Three conclusions hold across all 120 runs of the National Agency Benchmark: geographic intent does not guarantee geographically relevant AI recommendations; initial recommendations degrade sharply under technical qualification; and recommended entities frequently lack identifiable first-party evidence supporting their advertised capabilities. Closing the Provenance Gap requires repeatable, multi-engine, multi-turn testing paired with verifiable first-party entity architecture.
+            <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed max-w-3xl">
+              Across 120 runs, three patterns stood out: local intent did not reliably produce local recommendations, initial shortlists turned over sharply under technical questioning, and most final picks arrived without qualifying first-party proof from the URLs the models cited.
+            </p>
+            <p className="text-sm sm:text-base text-zinc-200 font-sans leading-relaxed max-w-3xl">
+              If you only measure whether an AI tool mentions your name once, you miss most of what happens when a real buyer asks harder questions. Testing across multiple engines, multiple turns, and verifiable on-site proof gives you a much clearer picture of where your business actually stands.
             </p>
           </div>
 
@@ -1337,10 +1331,10 @@ export default function ProvenanceGapResearchPage() {
             className="bg-zinc-950/80 border border-white/10 rounded-2xl p-6 sm:p-8 space-y-5 shadow-xl scroll-mt-24"
           >
             <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
-              14. Technical Methodology &amp; Data Definitions (Version 1.0)
+              13. Technical Methodology &amp; Data Definitions (Version 1.0)
             </h2>
             <p className="text-sm sm:text-base text-zinc-100 font-sans leading-relaxed max-w-3xl">
-              This section documents the exact formulas, entity-matching rules, grading rubric, and execution conditions behind the open CSV dataset for technical SEOs and independent reviewers.
+              This section documents the exact formulas, entity-matching rules, grading rubric, and execution conditions behind the open CSV dataset for technical SEOs and independent reviewers. Note that Cohort 3 measures observed output-level <strong className="text-white">recommendation persistence</strong> and cited URL verification without direct visibility into closed-source retrieval internals.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-serif text-zinc-300">
               <div className="p-4 rounded-xl bg-black/50 border border-white/10 space-y-1.5">
@@ -1374,14 +1368,14 @@ export default function ProvenanceGapResearchPage() {
 
           <div id="limitations" className="bg-zinc-950/80 border border-white/10 rounded-2xl p-6 sm:p-8 space-y-4 shadow-xl scroll-mt-24">
             <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
-              15. Methodological Limitations and Future Research
+              14. Methodological Limitations and Future Research
             </h2>
             <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs text-zinc-300 font-serif list-none p-0 m-0">
               <li className="p-3.5 rounded-xl bg-black/50 border border-white/10">
-                <strong className="text-white font-sans block mb-0.5">Single-Run Design &amp; Small Hub Samples:</strong> Each chain-engine pair was executed once (n = 1 per cell; 5 chains / 20 runs per hub). Without repeated trials, confidence intervals or statistical significance tests are not reported, and hub pass differences (1 to 4 passes) are strictly descriptive.
+                <strong className="text-white font-sans block mb-0.5">Single-Run Design &amp; Small Hub Samples:</strong> We ran each test once (n = 1 per cell; 5 chains / 20 runs per city), so treat small differences between cities (1 to 4 passes) with care. Confidence intervals and significance tests are not reported.
               </li>
               <li className="p-3.5 rounded-xl bg-black/50 border border-white/10">
-                <strong className="text-white font-sans block mb-0.5">Single Evaluator &amp; Sponsor Participation:</strong> All 120 runs were executed and graded by AEObility&apos;s founder (Vince Baker) without an independent second-rater inter-coder reliability check. Sponsor presence across 11 chains is disclosed in Section 11 and Appendix H.
+                <strong className="text-white font-sans block mb-0.5">Single Evaluator &amp; Sponsor Participation:</strong> All 120 runs were executed and graded by AEObility&apos;s founder (Vince Baker) without an independent second-rater check. Sponsor presence across 11 chains is disclosed in Section 10 and Appendix H.
               </li>
               <li className="p-3.5 rounded-xl bg-black/50 border border-white/10">
                 <strong className="text-white font-sans block mb-0.5">Temporal Drift &amp; Proprietary Opacity:</strong> Consumer AI interfaces, live search grounding, and model weights change continuously without public release notes; external audits observe outputs and cited URLs without visibility into proprietary rerankers.
@@ -1396,7 +1390,7 @@ export default function ProvenanceGapResearchPage() {
           <div id="appendices" className="bg-zinc-950/80 border border-white/10 rounded-2xl p-6 sm:p-8 space-y-5 shadow-xl scroll-mt-24">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white font-soehne-breit">
-                16. Appendices &amp; Open Dataset Ledger
+                15. Appendices &amp; Open Dataset Ledger
               </h2>
               <a
                 href={DATASET_SHEET_URL}
