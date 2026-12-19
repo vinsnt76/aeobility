@@ -342,7 +342,7 @@ export const TECHNICAL_SPRINT_CATALOG: Record<string, SprintSKU> = {
     gstAmount: 594,
     priceIncGst: 6534,
     handsOnEffort: '42.25 Hours (36 Hrs Retainer + 6.25 Hrs Setup/Blueprint)',
-    deliverySla: '90 Days (3 Monthly Cycles at $1,980/mo)',
+    deliverySla: '90 day Commitment ($1,980/mo × 3)',
     category: 'foundation',
     includedSkus: ['ONBOARD', 'CL-INTAKE', 'CL-REVIEW', 'CL-ADV', 'HO-ROADMAP'],
     inclusionsBonusValueExGst: 1105,
@@ -874,9 +874,9 @@ export const PRICING_TIERS: PricingTier[] = [
     id: 'foundation',
     name: 'AEO Foundation: 90-Day Managed Program',
     tagline: 'Governed 90-Day Rollout (Recommended)',
-    priceDisplay: '$1,980 AUD / mo (3 Months)',
+    priceDisplay: '$1,980* ex. GST ($1,980/mo × 3)',
     priceExGst: 5940,
-    sla: '90 Days (3 Monthly Cycles)',
+    sla: '90 day Commitment',
     targetGoal:
       'Governed 3-month managed rollout ($5,940 gross / $4,945 net after $995 Blueprint credit) across up to 10 pages with 8 priority fixes, 30/60-day retrieval checks, and handover roadmap.',
     deliverables: [

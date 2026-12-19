@@ -78,9 +78,9 @@ export default function AeoStartingPointGrid({
       icon: <Boxes className="w-5 h-5 text-aeo-cyan" />,
       category: "90-Day Managed Program (Recommended)",
       title: tier2.name,
-      price: "$1,980 AUD",
-      priceSub: "/ mo x 3 ($5,940 gross • $4,945 net)",
-      scopeSub: "90-day managed rollout • Up to 10 core pages • $1,105 sessions included ($0.00) • Or standalone 4-week Macro Sprint ($1,990)",
+      price: "$1,980*",
+      priceSub: "ex. GST ($1,980/mo × 3)",
+      scopeSub: "90 day Commitment • ($4,945 Net after -$995 BP Credit) • Up to 10 core pages • $1,105 sessions included ($0.00)",
       description: `Governed 3-month rollout (${formatAudCurrency(foundation90d.priceExGst)}) with Month 3 net invoice $985 after Blueprint credit, or deploy the standalone 4-week Foundation Macro Sprint (${formatAudCurrency(foundationMacro.priceExGst)}).`,
       deliverables: [
         { title: "Structured Data Installation", detail: "Valid schema markup added directly to your site or supplied as ready-to-paste code." },
@@ -88,7 +88,7 @@ export default function AeoStartingPointGrid({
         { title: "Internal Page Linking", detail: "Connects core services to relevant proof points and case studies." },
         { title: "Directory Alignment & Retrieval Checks", detail: "Syncs NAP across Google, Apple Maps, and Bing plus 30/60-day retrieval checks." }
       ],
-      turnaround: "90 days (3 cycles) or 4-week Macro Sprint",
+      turnaround: "90 day Commitment",
       delivery: "Direct CMS installation or code files for your developer",
       ctaLabel: "Start AEO Foundation"
     },

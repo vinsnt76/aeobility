@@ -122,10 +122,19 @@ export function SkuPricingTable({
                       <div className="text-[10px] text-zinc-400 mt-0.5">{sku.handsOnEffort}</div>
                     </td>
                     <td className="p-3.5 text-right font-mono font-bold text-white whitespace-nowrap align-top">
-                      {formatAudCurrency(sku.priceExGst, {
-                        includeTaxSuffix: false,
-                        includeAudCode: false,
-                      })}
+                      {sku.code === 'AEO-90D-PRGM' ? (
+                        <div>
+                          <div>$1,980* ex. GST</div>
+                          <div className="text-[10px] font-normal text-[#5CEEFF] mt-0.5">
+                            ($1,980/mo × 3 · $5,940 gross)
+                          </div>
+                        </div>
+                      ) : (
+                        formatAudCurrency(sku.priceExGst, {
+                          includeTaxSuffix: false,
+                          includeAudCode: false,
+                        })
+                      )}
                       {sku.onboardingFeeExGst ? (
                         <div className="text-[10px] font-normal text-amber-300 mt-0.5">
                           +${sku.onboardingFeeExGst} setup if standalone

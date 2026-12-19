@@ -237,9 +237,9 @@ export default function SolutionsPage() {
       icon: <Boxes className="w-5 h-5 text-aeo-cyan" />,
       category: "Core Setup (Recommended)",
       title: tier2.name,
-      price: formatAudCurrency(foundationCore.priceExGst, { includeTaxSuffix: false }),
-      priceSub: "/ mo ex. GST",
-      scopeSub: "90 day execution • Covers up to 10 core pages • Includes Strategic Blueprint & $250 onboarding setup",
+      price: "$1,980*",
+      priceSub: "ex. GST ($1,980/mo × 3)",
+      scopeSub: "90 day Commitment • ($4,945 Net after -$995 BP Credit) • Covers up to 10 core pages • $1,105 sessions included ($0.00)",
       description: "Hands-on technical implementation to resolve code errors, rewrite key pages for direct-answer search, and align your business listings.",
       deliverables: [
         { title: "Structured Data Installation", detail: "Valid schema markup added directly to your site or supplied as ready-to-paste code." },
@@ -247,7 +247,7 @@ export default function SolutionsPage() {
         { title: "Internal Page Linking", detail: "Connects core services to relevant proof points and case studies." },
         { title: "Directory Alignment", detail: "Syncs name, address, phone number, and services across Google, Apple Maps, and Bing." }
       ],
-      turnaround: "90 days in staged milestones",
+      turnaround: "90 day Commitment",
       delivery: "Direct CMS installation or code files for your developer",
       ctaLabel: "Deploy AEO Foundation"
     },

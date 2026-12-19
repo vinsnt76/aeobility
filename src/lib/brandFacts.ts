@@ -603,9 +603,9 @@ export const PRICING_CONFIG = {
     name: TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'].name,
     priceFromAUD: TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'].priceExGst,
     priceAUD: TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'].priceExGst,
-    priceDisplay: '$1,980*',
-    priceSubtext: '$1,980/mo x 3 ($4,945 Net after -$995 BP Credit)',
-    duration: '90-day commitment',
+    priceDisplay: '$1,980* ex. GST',
+    priceSubtext: '($1,980/mo × 3) · ($4,945 Net after -$995 BP Credit)',
+    duration: '90 day Commitment',
     description: 'Best if: You want us to roll out, test, and fine-tune all 8 priority fixes across 10 core pages over three months, and use your Blueprint credit.',
     deliverables: [
       'Month 1 ($1,980): Production JSON-LD schema graph, syntax repairs, and answer-first copy restructuring (Fixes 1-4).',
@@ -772,7 +772,7 @@ export const BRAND_PRICING_SCHEMA = {
           price: 5940,
           priceCurrency: 'AUD',
           valueAddedTaxIncluded: false,
-          unitText: '90-day commitment'
+          unitText: '90 day Commitment'
         },
         seller: {
           '@type': 'ProfessionalService',

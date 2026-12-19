@@ -162,9 +162,9 @@ export function CoreEngagementsGrid() {
                   <h3 className="text-xl sm:text-2xl font-bold text-white leading-snug tracking-tight">{tier2.name}</h3>
                   <p className="flex flex-wrap items-baseline gap-x-2 gap-y-1 mt-1">
                     <span className="text-2xl font-extrabold text-white font-mono">
-                      $1,980 AUD
+                      $1,980* ex. GST
                     </span>
-                    <span className="font-mono text-xs text-slate-400 uppercase tracking-wider">/ MO x 3 ($5,940 GROSS • $4,945 NET WITH BP CREDIT)</span>
+                    <span className="font-mono text-xs text-slate-400 uppercase tracking-wider">($1,980/MO × 3) • 90 DAY COMMITMENT • ($4,945 NET AFTER -$995 BP CREDIT)</span>
                   </p>
                 </div>
               </header>
