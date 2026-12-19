@@ -514,10 +514,10 @@ export default function HumanBrandFactsPage() {
         <section className="space-y-4">
           <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-aeo-cyan">
             <Tag className="w-4 h-4" />
-            <span>4. Commercial Facts &amp; Service Architecture</span>
+            <span>4. AEObility Packages &amp; Pricing</span>
           </div>
-          <p className="text-xs text-white/70 font-serif leading-relaxed">
-            All service tiers are deterministic, fixed-scope engineering and structural deliverables with clear outputs and zero contract lock-in.
+          <p className="text-xs sm:text-sm text-zinc-200 font-serif leading-relaxed">
+            Fixed-scope projects with clear deliverables, zero lock-in contracts, and upfront pricing in AUD (ex. GST).
           </p>
           <div className="border border-white/10 rounded-2xl overflow-hidden bg-zinc-950/80 shadow-xl">
             <div className="overflow-x-auto">
@@ -573,18 +573,27 @@ export default function HumanBrandFactsPage() {
                         )}
                       </td>
                       <td className="p-4 text-zinc-300 font-mono text-xs align-top">{item.duration}</td>
-                      <td className="p-4 text-right font-bold text-white text-base align-top">
-                        {item.priceFromAUD && item.sku.includes('MICRO')
-                          ? `From $${item.priceFromAUD.toLocaleString()}*`
-                          : `$${item.priceAUD.toLocaleString()}*`}
+                      <td className="p-4 text-right font-bold text-white text-base align-top whitespace-nowrap">
+                        <div>
+                          {item.priceDisplay
+                            ? item.priceDisplay
+                            : item.priceFromAUD && item.sku.includes('MICRO')
+                              ? `From $${item.priceFromAUD.toLocaleString()}*`
+                              : `$${item.priceAUD.toLocaleString()}*`}
+                        </div>
+                        {item.priceSubtext && (
+                          <div className="text-[11px] font-mono font-normal text-aeo-cyan mt-1 whitespace-normal max-w-[180px] ml-auto">
+                            {item.priceSubtext}
+                          </div>
+                        )}
                       </td>
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
-            <div className="bg-white/[0.02] p-4 border-t border-white/10 text-xs text-zinc-400 font-serif">
-              * All commercial configurations are quoted exclusive of GST. Standalone diagnostic review costs are credited back 100% into implementation sprints if booked within 60 days.
+            <div className="bg-white/[0.02] p-4 border-t border-white/10 text-xs text-zinc-300 font-serif">
+              *All prices are quoted in AUD exclusive of GST. Your $995 Strategic Blueprint fee is 100% credited if you book the 90-Day Managed Program within 60 calendar days.
             </div>
           </div>
         </section>

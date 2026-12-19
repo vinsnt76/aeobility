@@ -503,6 +503,8 @@ export interface PricingConfigItem {
   readonly name: string;
   readonly priceAUD: number;
   readonly priceFromAUD?: number;
+  readonly priceDisplay?: string;
+  readonly priceSubtext?: string;
   readonly duration: string;
   readonly creditBackEligible?: boolean;
   readonly description?: string;
@@ -545,12 +547,15 @@ export const PRICING_CONFIG = {
     canonicalSku: 'GEO-DIAGNOSTIC-AUDIT',
     name: TECHNICAL_SPRINT_CATALOG['BPSTRAT'].name,
     priceAUD: TECHNICAL_SPRINT_CATALOG['BPSTRAT'].priceExGst,
-    duration: TECHNICAL_SPRINT_CATALOG['BPSTRAT'].deliverySla,
+    duration: '5 business days',
     creditBackEligible: true,
-    description: `Standalone 90-day operational roadmap, technical gap analysis, entity optimisation review, and local tracking audit. 100% credited toward AEO Foundation within ${GOVERNANCE_RULES.creditWindowDays} calendar days.`,
+    description: 'Best if: You want to know what is holding your site back in AI search before spending money on fixes.',
     deliverables: [
-      ...TECHNICAL_SPRINT_CATALOG['BPSTRAT'].deliverables,
-      `100% credited back into AEO Foundation if booked within ${GOVERNANCE_RULES.creditWindowDays} days`
+      'Know where you stand: A 5-check, 15-point AEO and GEO audit report that flags the real gaps without the jargon.',
+      'Clear technical map: Ready-to-use @id entity mapping, code notes, and schema recommendations for your dev team (or us).',
+      'Prioritised 90-day plan: A step-by-step roadmap so you fix the highest-impact pages first.',
+      '30-minute walkthrough call: We talk you through the findings in plain English with minimal disruption to your week.',
+      '100% credited back: Your $995 goes straight toward the 90-Day Managed Program if you book within 60 calendar days.'
     ],
     commercialPaths: [
       { label: 'Strategic Blueprint', href: '/solutions/aeo-blueprint' },
@@ -563,10 +568,15 @@ export const PRICING_CONFIG = {
     name: TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].name,
     priceFromAUD: TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].priceExGst,
     priceAUD: TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].priceExGst,
-    duration: TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].deliverySla,
-    description: TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].purpose,
+    duration: '4 weeks (one-off sprint)',
+    description: 'Best if: You want all four core foundations built across your top 10 pages in one month, with no ongoing retainer.',
     deliverables: [
-      ...TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].deliverables,
+      'Help AI verify who you are: Nested JSON-LD schema across priority pages (Organisation, LocalBusiness, Service, GeoCoordinates, FAQPage).',
+      'Get quoted directly in answers: Answer-first page rewrites across up to 10 core commercial pages so search and AI tools pull the right info.',
+      'Make your site easy to follow: A hub-and-spoke internal linking structure that connects your services clearly.',
+      'Lock in local consistency: A canonical Brand Facts page plus matching Name, Address, and Phone details across Google Business Profile, Apple Maps, and Bing Places.',
+      'Included sessions & setup: Architecture & Discovery Kickoff, Technical Onboarding & Setup, and Handover & Strategy Debrief.',
+      'Good to know: Standalone pricing. Not eligible for the 60-day $995 Blueprint credit.'
     ],
     commercialPaths: [
       { label: 'Solutions & Pricing', href: '/solutions' },
@@ -593,10 +603,16 @@ export const PRICING_CONFIG = {
     name: TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'].name,
     priceFromAUD: TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'].priceExGst,
     priceAUD: TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'].priceExGst,
-    duration: TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'].deliverySla,
-    description: TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'].purpose,
+    priceDisplay: '$1,980*',
+    priceSubtext: '$1,980/mo x 3 ($4,945 Net after -$995 BP Credit)',
+    duration: '90-day commitment',
+    description: 'Best if: You want us to roll out, test, and fine-tune all 8 priority fixes across 10 core pages over three months, and use your Blueprint credit.',
     deliverables: [
-      ...TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'].deliverables,
+      'Month 1 ($1,980): Production JSON-LD schema graph, syntax repairs, and answer-first copy restructuring (Fixes 1-4).',
+      'Month 2 ($1,980): Two-way internal entity linking, anchor text updates, Brand Facts page, and local directory parity (Fixes 5-8).',
+      'Month 3 ($1,980 gross / $985 net with Blueprint credit): 30- and 60-day AI retrieval checks, crawl tracking, and your HO-ROADMAP handover plan.',
+      'Included sessions & setup: Architecture & Discovery Kickoff, Technical Onboarding & Setup, and Handover & Strategy Debrief.',
+      'Blueprint credit eligible: This is the only package where your 60-day $995 Strategic Blueprint credit applies, taken straight off your Month 3 invoice ($4,945 net total).'
     ],
     commercialPaths: [
       { label: 'AI Search Agency', href: '/services/ai-search-agency' },
@@ -608,14 +624,16 @@ export const PRICING_CONFIG = {
     name: 'AEO Technical Macro Sprints (4-Pillar Bundles)',
     priceFromAUD: TECHNICAL_SPRINT_CATALOG['SS1MACRO'].priceExGst,
     priceAUD: TECHNICAL_SPRINT_CATALOG['SS1MACRO'].priceExGst,
+    priceDisplay: '$1,980* each',
     duration: '10 business days',
-    description: `Fixed-scope 10-day macro sprints (${formatAudCurrency(TECHNICAL_SPRINT_CATALOG['SS1MACRO'].priceExGst)} each) bundling 4 micro-sprints up to 5 pages across Identity & Schema, Answer Architecture, Semantic Lattice, or Brand Facts & Trust. Includes $885 complimentary setup & sessions ($0.00; excludes CL-INTAKE). Standalone; not eligible for 60-day Blueprint credit.`,
+    description: 'Best if: You already have the basics sorted and want to knock out one specific technical pillar across up to 5 pages.',
     deliverables: [
-      'SS1MACRO: Identity & Schema Architecture (10 days)',
-      'SS2MACRO: Answer Engine Architecture (10 days)',
-      'SS3MACRO: Semantic Lattice & Internal Linking (10 days)',
-      'SS4MACRO: Brand Facts & External Trust Consensus (10 days)',
-      'Complimentary $885 Setup & Session Package ($0.00): ONBOARD ($250), CL-REVIEW ($285), and CL-ADV ($350)'
+      'SS1MACRO - Identity & Schema Architecture: Clean up how search and AI systems verify your business entity.',
+      'SS2MACRO - Answer Engine Architecture: Restructure copy so AI tools extract accurate answers fast.',
+      'SS3MACRO - Semantic Lattice & Internal Linking: Connect related pages so authority flows where it matters.',
+      'SS4MACRO - Brand Facts & External Trust Consensus: Build a single source of truth and tighten external citations.',
+      'Included sessions & setup: Technical Onboarding & Setup, plus Handover & Strategy Debrief.',
+      'Good to know: Standalone pricing. Not eligible for the 60-day $995 Blueprint credit.'
     ],
     commercialPaths: [
       { label: 'AEO Sprints', href: '/solutions/aeo-sprint' }
@@ -626,13 +644,14 @@ export const PRICING_CONFIG = {
     name: 'AEO Technical Micro-Sprints',
     priceFromAUD: TECHNICAL_SPRINT_CATALOG['SS1MICRO1'].priceExGst,
     priceAUD: TECHNICAL_SPRINT_CATALOG['SS1MICRO1'].priceExGst,
+    priceDisplay: 'From $495* each',
     duration: '3 business days (half-day units)',
-    description: `Rapid modular engineering sprints (${formatAudCurrency(TECHNICAL_SPRINT_CATALOG['SS1MICRO1'].priceExGst)} AUD ex. GST each) targeting a single agreed priority with clear deliverables and zero lock-in contracts.`,
+    description: 'Best if: You need one quick, targeted fix done properly without committing to a full build.',
     deliverables: [
-      'SS1MICRO: Schema injection, validation & NAP standardisation',
-      'SS2MICRO: Single-page atomic rewrites & query intent mapping',
-      'SS3MICRO: Semantic lattice patches & anchor optimisation',
-      'SS4MICRO: Citation cleanup & Brand Facts page creation'
+      'SS1MICRO: Schema injection, validation, and NAP standardisation.',
+      'SS2MICRO: Single-page answer-first rewrites and query intent mapping.',
+      'SS3MICRO: Internal linking patches and anchor text updates.',
+      'SS4MICRO: Citation cleanup and Brand Facts page creation.'
     ],
     commercialPaths: [
       { label: 'AEO Sprints', href: '/solutions/aeo-sprint' }
@@ -753,7 +772,7 @@ export const BRAND_PRICING_SCHEMA = {
           price: 5940,
           priceCurrency: 'AUD',
           valueAddedTaxIncluded: false,
-          unitText: '4-week structured deployment'
+          unitText: '90-day commitment'
         },
         seller: {
           '@type': 'ProfessionalService',
@@ -766,7 +785,7 @@ export const BRAND_PRICING_SCHEMA = {
       '@id': 'https://aeobility.com.au/solutions/aeo-sprint#macro-product',
       sku: 'SS1-SS4-MACRO',
       name: 'AEO Technical Macro Sprints (4-Pillar Bundles)',
-      description: 'Fixed-scope 10-day macro sprints ($1,980 AUD ex. GST each) bundling 4 micro-sprints across Identity & Schema, Answer Architecture, Semantic Lattice, or Brand Facts & Trust. Includes complimentary Technical Onboarding ($250 value waived).',
+      description: 'Fixed-scope 10-business-day macro sprints ($1,980 AUD ex. GST each) bundling 4 micro-sprints up to 5 pages across Identity & Schema, Answer Architecture, Semantic Lattice, or Brand Facts & Trust. Includes Technical Onboarding & Setup plus Handover & Strategy Debrief.',
       offers: {
         '@type': 'Offer',
         '@id': 'https://aeobility.com.au/solutions/aeo-sprint#offer-macro',
