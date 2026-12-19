@@ -3,10 +3,10 @@
 
 # AI Content Usage Preferences per Content Signals (IETF draft-romm-aipref-contentsignals)
 # https://contentsignals.org/
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
+# Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 User-agent: *
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
+# Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Allow: /llms.txt
 Allow: /llms-full.txt
@@ -32,7 +32,7 @@ Allow: /
 
 # Explicit AI Agent Crawlers Allowed
 User-agent: GPTBot
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
+# Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Allow: /api/search/answer
 Allow: /api/bill
