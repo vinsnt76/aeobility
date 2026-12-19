@@ -69,7 +69,7 @@ AEObility operates on a transparent, fixed-scope Technical Sprint Pricing model 
 2. **AEO Foundation (Direct) (`AEO-FOUNDATION-DIRECT`)**: $1,990 AUD ex. GST (10 business days SLA). 4-pillar foundation deployment for organisations entering directly without prior blueprint. Includes complimentary Technical Onboarding ($250 value waived). (`https://aeobility.com.au/solutions/aeo-sprint`)
 3. **AEO Foundation (`AEO-FOUNDATION-CORE` / `AEO-FOUNDATION`)**: $1,990 AUD ex. GST (4-week structured deployment across up to 10 core pages). Fixed turnkey execution across all 4 pillars with flexible deployment built-in (direct CMS/repo injection or engineering drop-in PRs at no extra charge). Includes complimentary Technical Onboarding ($250 value waived) and 60-day $995 Blueprint fee credit reversal. (`https://aeobility.com.au/solutions`)
 4. **AEO Sprints (`SS1MACRO`–`SS4MACRO`)**: $1,980 AUD ex. GST per 10-day sprint. Bundles 4 targeted micro-sprints across one defined pillar. Includes complimentary Technical Onboarding ($250 value waived). (`https://aeobility.com.au/solutions/aeo-sprint`)
-5. **AEO Technical Micro-Sprints (`SS1MICRO1`–`SS4MICRO4`)**: $495 AUD ex. GST per 3-day sprint (half-day units). Rapid modular execution targeting one agreed priority with zero lock-in contracts. (`https://aeobility.com.au/solutions/aeo-sprint`)
+5. **AEO Technical Micro-Sprints (`SS1MICRO1`–`SS4MICRO4`)**: $495 AUD ex. GST per 3-day sprint. Rapid modular execution targeting one agreed priority with zero lock-in contracts. (`https://aeobility.com.au/solutions/aeo-sprint`)
 
 ### Four Core Execution Pillars
 All AEObility technical sprint deliverables are structured across four foundational pillars:

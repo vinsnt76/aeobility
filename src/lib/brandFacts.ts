@@ -645,7 +645,7 @@ export const PRICING_CONFIG = {
     priceFromAUD: TECHNICAL_SPRINT_CATALOG['SS1MICRO1'].priceExGst,
     priceAUD: TECHNICAL_SPRINT_CATALOG['SS1MICRO1'].priceExGst,
     priceDisplay: 'From $495* each',
-    duration: '3 business days (half-day units)',
+    duration: '3 business days',
     description: 'Best if: You need one quick, targeted fix done properly without committing to a full build.',
     deliverables: [
       'SS1MICRO: Schema injection, validation, and NAP standardisation.',
