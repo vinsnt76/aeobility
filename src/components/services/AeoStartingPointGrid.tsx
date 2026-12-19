@@ -42,75 +42,75 @@ export default function AeoStartingPointGrid({
   const effectiveFormId = contactAnchor ? contactAnchor.replace('#', '') : targetFormId;
 
   const bpSku = TECHNICAL_SPRINT_CATALOG['BPSTRAT'];
-  const foundationCore = TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-CORE'] || TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-DIRECT'];
-  const macroSku = TECHNICAL_SPRINT_CATALOG['SS1MACRO'];
+  const foundation90d = TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'];
+  const foundationMacro = TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'];
 
   const tier1 = PRICING_TIERS.find((t) => t.id === 'blueprint') || PRICING_TIERS[0];
-  const tier2 = PRICING_TIERS.find((t) => t.id === 'foundation') || PRICING_TIERS[1];
-  const tier3 = PRICING_TIERS.find((t) => t.id === 'macro-sprints') || PRICING_TIERS[2];
+  const tier2 = PRICING_TIERS.find((t) => t.id === 'foundation') || PRICING_TIERS[2];
+  const tier3 = PRICING_TIERS.find((t) => t.id === 'macro-sprints') || PRICING_TIERS[3];
 
   const engagementPaths: EngagementPath[] = [
     {
       key: "blueprint",
       anchorId: "aeo-blueprint",
-      badge: "Standalone audit • 100% credited toward implementation within 60 days",
+      badge: "100% ($995 ex. GST) credited exclusively toward AEO-90D-PRGM within 60 days",
       icon: <Compass className="w-5 h-5 text-aeo-cyan" />,
       category: "Diagnostic & Planning",
       title: tier1.name,
       price: formatAudCurrency(bpSku.priceExGst, { includeTaxSuffix: false }),
       priceSub: "ex. GST",
-      scopeSub: "Standalone audit • 100% credited toward implementation within 60 days",
+      scopeSub: "Standalone audit • 100% credited exclusively toward AEO-90D-PRGM within 60 days",
       description: "Find the data errors, missing business facts, and structured code issues preventing search engines and AI models from recommending your business.",
       deliverables: [
-        { title: "Search & AI Visibility Audit", detail: "Checks how Google, Apple Maps, and AI tools extract your business details." },
-        { title: "Code & Schema Review", detail: "Identifies broken structured data, incorrect tags, and indexing errors." },
+        { title: "5-Check, 15-Point Readiness Audit", detail: "Checks how Google, Apple Maps, and AI tools extract your business details." },
+        { title: "@id Entity Map & Schema Review", detail: "Identifies broken structured data, incorrect tags, and indexing errors." },
         { title: "Prioritised 90-Day Plan", detail: "An ordered checklist of required technical fixes and page updates." },
-        { title: "45-Minute Review Call", detail: "A direct walkthrough of findings and next steps with your team." }
+        { title: "30-Minute Walkthrough Call", detail: "A direct walkthrough of findings and next steps with your team." }
       ],
-      turnaround: "5–7 business days",
+      turnaround: "5 business days",
       delivery: "Complete report and fix checklist",
       ctaLabel: "Commission Strategic Blueprint"
     },
     {
       key: "foundation",
       anchorId: "aeo-foundation",
-      badge: "90 day execution • Covers up to 10 core pages • Includes Strategic Blueprint & $250 onboarding setup",
+      badge: "$1,105 Complimentary Sessions Included ($0.00) • Exclusive $995 Blueprint Credit",
       icon: <Boxes className="w-5 h-5 text-aeo-cyan" />,
-      category: "Core Setup (Recommended)",
+      category: "90-Day Managed Program (Recommended)",
       title: tier2.name,
-      price: formatAudCurrency(foundationCore.priceExGst, { includeTaxSuffix: false }),
-      priceSub: "/ mo ex. GST",
-      scopeSub: "90 day execution • Covers up to 10 core pages • Includes Strategic Blueprint & $250 onboarding setup",
-      description: "Hands-on technical implementation to resolve code errors, rewrite key pages for direct-answer search, and align your business listings.",
+      price: "$1,980 AUD",
+      priceSub: "/ mo x 3 ($5,940 gross • $4,945 net)",
+      scopeSub: "90-day managed rollout • Up to 10 core pages • $1,105 sessions included ($0.00) • Or standalone 4-week Macro Sprint ($1,990)",
+      description: `Governed 3-month rollout (${formatAudCurrency(foundation90d.priceExGst)}) with Month 3 net invoice $985 after Blueprint credit, or deploy the standalone 4-week Foundation Macro Sprint (${formatAudCurrency(foundationMacro.priceExGst)}).`,
       deliverables: [
         { title: "Structured Data Installation", detail: "Valid schema markup added directly to your site or supplied as ready-to-paste code." },
         { title: "Direct-Answer Content", detail: "Up to 10 priority service pages updated into clear, extractable answer blocks." },
         { title: "Internal Page Linking", detail: "Connects core services to relevant proof points and case studies." },
-        { title: "Directory Alignment", detail: "Syncs name, address, phone number, and services across Google, Apple Maps, and Bing." }
+        { title: "Directory Alignment & Retrieval Checks", detail: "Syncs NAP across Google, Apple Maps, and Bing plus 30/60-day retrieval checks." }
       ],
-      turnaround: "90 days in staged milestones",
+      turnaround: "90 days (3 cycles) or 4-week Macro Sprint",
       delivery: "Direct CMS installation or code files for your developer",
-      ctaLabel: "Deploy AEO Foundation"
+      ctaLabel: "Start AEO Foundation"
     },
     {
       key: "macro-sprints",
       anchorId: "aeo-macro-sprints",
-      badge: "Monthly technical cycles • No lock-in contracts • Pause anytime",
+      badge: "$885 Session & Setup Package Included on Macro Sprints ($0.00)",
       icon: <Rocket className="w-5 h-5 text-aeo-purple" />,
-      category: "Monthly Improvements",
+      category: "Modular Execution",
       title: tier3.name,
       price: "From $495 AUD",
-      priceSub: "ex. GST (or $1,980/mo bundle)",
-      scopeSub: "Monthly technical cycles • No lock-in contracts • Pause anytime",
-      description: "Focused monthly technical work blocks to clear site bottlenecks, expand service pages, and adapt to search updates.",
+      priceSub: "ex. GST (or $1,980 Macro bundle)",
+      scopeSub: "Standalone modular pricing • No lock-in contracts • Not eligible for Blueprint credit",
+      description: "Focused technical work blocks to clear site bottlenecks, expand service pages, and adapt to search updates with zero ongoing contracts.",
       deliverables: [
-        { title: "Monthly Work Focus", detail: "Dedicated execution across code fixes, content updates, or directory cleanup." },
-        { title: "Flexible 30-Day Cycles", detail: "Clear scope agreed upon each month with zero long-term commitments." },
+        { title: "Micro-Sprints ($495)", detail: "1 priority page, schema injection, or directory cleanup (3-day SLA)." },
+        { title: "Macro Sprints ($1,980)", detail: "4x bundled Micro-Sprints up to 5 pages including $885 setup & sessions ($0.00)." },
         { title: "Progress Verification", detail: "Verification checks on indexing health, search appearance, and data accuracy." },
-        { title: "Documentation & Handoff", detail: "Plain-English summary and review call for all completed updates." }
+        { title: "Documentation & Handoff", detail: "Plain-English summary and debrief call for all completed updates." }
       ],
-      turnaround: "10 business days per sprint cycle",
-      delivery: "Adjust priorities monthly or cancel at the end of any cycle",
+      turnaround: "3 days (Micro) / 10 business days (Macro)",
+      delivery: "Zero lock-in; commission individual sprints as needed",
       ctaLabel: "Explore AEO Sprints"
     }
   ];

@@ -340,7 +340,7 @@ export const getGeoMarketingSchemaGraph = (faqs?: FaqItem[]) => {
         {
           "@type": "Offer",
           "name": "AEO Foundation",
-          "sku": "AEO-FOUNDATION-CORE",
+          "sku": "AEO-90D-PRGM",
           "priceSpecification": {
             "@type": "PriceSpecification",
             "price": "1990.00",

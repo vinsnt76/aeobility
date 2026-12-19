@@ -21,8 +21,8 @@ export interface FaqItem {
 export const getAeoSprintSchemaGraph = (faqs: FaqItem[]) => {
   const macroSprints = getMacroSprints();
   const microSprints = getMicroSprints();
-  const foundationTurnkey = TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'];
-  const foundationDirect = TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-DIRECT'];
+  const foundationTurnkey = TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'];
+  const foundationDirect = TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'];
   const defaultMicro = TECHNICAL_SPRINT_CATALOG['SS1MICRO1'];
 
   return {

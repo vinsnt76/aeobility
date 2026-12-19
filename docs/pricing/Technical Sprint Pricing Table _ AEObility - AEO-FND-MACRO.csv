@@ -1,16 +1,16 @@
-AEObility - AEO Foundation Walkthrough,,,
-SKU: AEO-FOUNDATION-CORE | Turnkey multi-page execution bridging strategic discovery into live technical deployment across priority commercial pages (up to 10 core pages).,,,
-"All pricing is quoted in Australian Dollars (AUD), excluding GST. Includes 100% Blueprint Credit-Back mechanism within 60 days.",,,
+AEObility — Foundation Implementation Walkthrough,,,
+SKU: AEO-FND-MACRO | Turnkey multi-page execution bridging strategic discovery into live technical deployment across priority commercial pages (up to 10 core pages).,,,
+"All pricing is quoted in Australian Dollars (AUD), excluding GST. The 60-day 100% Blueprint credit ($995 ex. GST) applies exclusively to AEO Foundation — 90-Day Managed Program (AEO-90D-PRGM).",,,
 ,,,
 Milestone / Payment Stage,Pathway A: Direct Modular Foundation,Pathway B: Blueprint-Led Foundation,Commercial Terms & Governance
 Stage 1: Strategic Blueprint Discovery,$0.00,$995.00,Standalone 90-day diagnostic roadmap & technical gap analysis; establishes strategic baseline before modular sprint deployment.
 Technical Onboarding & Setup (ONBOARD),$0.00,$0.00,"Initial technical client setup, access validation, and baseline environment initialization; 100% included ($0.00, $250 value) in modular Foundation package."
-Stage 2: AEO Foundation,"$1,990.00","$1,990.00",Fixed-scope modular deployment covering core deliverables across priority commercial pages.
+Stage 2: Foundation Implementation,"$1,990.00","$1,990.00",Fixed-scope modular deployment covering core deliverables across priority commercial pages.
 Strategic Blueprint Credit (60-Day Reversal),$0.00,$0.00,"Modular Foundation pricing retains standalone Blueprint diagnostic; direct modular deployment available at $1,990 without Blueprint."
 Net Implementation Balance Due,"$1,990.00","$1,990.00",Net invoice amount payable upon implementation kickoff to initiate live technical sprint deployment.
 Total Combined Client Outlay,"$1,990.00","$2,985.00","$1,990 direct modular deployment vs. $2,985 comprehensive Blueprint-led implementation."
 Ongoing Retainers,$0.00,$0.00,"No lock-in retainers; 100% client IP ownership of all custom schemas, code, and content blocks upon completion."
-"Modular Foundation Architecture: Direct implementation at $1,990 AUD ex. GST (Pathway A), or $2,985 AUD ex. GST staged via Strategic Blueprint (Pathway B). Technical onboarding ($250 value) included complimentary.",,,
+"Modular Foundation Architecture: Direct implementation at $1,990 AUD ex. GST (Pathway A), or $2,985 AUD ex. GST staged via Strategic Blueprint (Pathway B). Technical onboarding ($250 value), CL-INTAKE ($220 value), CL-REVIEW ($285 value), and CL-ADV ($350 value) included complimentary at $0.00.",,,
 Scope Pillar,Pillar Focus,Key Technical Deliverables,Impact on AI & Search Retrieval
 Pillar 1: Structured Data & Schema Graph Deployment,Nested JSON-LD & Entity Graph,"Custom nested JSON-LD schema injected into DOM across priority commercial pages (Organization, LocalBusiness, Service, PostalAddress, GeoCoordinates, FAQPage); schema drift repair & syntax validation.",Canonical sameAs links and Schema.org entities resolve identity ambiguity; enables explicit machine extraction by search crawlers and LLM retrieval engines without probabilistic guesswork.
 Pillar 2: Atomic Answer Copywriting & Structuring,90–120 Token Passage Structuring,Answer-first copy restructuring across up to 10 priority commercial pages; align H1/H2/H3 hierarchy to search intent; format 90–120 token extraction-ready text blocks.,"Optimizes passage retrieval eligibility for conversational engines (ChatGPT, Perplexity, Google AI Overviews) by formatting high-intent answers into clean, self-contained extraction blocks."
@@ -28,15 +28,7 @@ Governance: Weekly sprint milestones with live environment validation. Direct CM
 Governance Category,Specification,Operational Standard,Client Commercial Protection
 Deliverable Ownership,100% Client IP Ownership,"All custom JSON-LD schemas, refactored content blocks, and documentation transferred outright at completion.","Zero lock-in contracts, proprietary platform traps, or continuous licensing dependencies."
 Deployment Flexibility,Direct CMS or Engineering Drop-in,"Direct deployment into client CMS/repository, or production-ready code blocks provided to in-house developers.",Fits existing workflows without requiring access handovers if internal security policies prohibit it.
-Subsequent Scope Support,Modular Micro-Sprints ($495–$695),Post-handover modifications or new pages are deployed via discrete targeted micro-sprints.,Predictable fixed pricing per sprint without compulsory monthly agency management retainers.
+Subsequent Scope Support,Modular Micro-Sprints ($495),Post-handover modifications or new pages are deployed via discrete targeted micro-sprints.,Predictable fixed pricing per sprint without compulsory monthly agency management retainers.
 Scope Exclusion: Rebuilds,CMS & Web Application Exclusions,"Custom web application engineering, database migrations, and structural theme re-designs are strictly out of scope.",Protects project delivery timeline; avoids billable scope bloat from non-AEO platform issues.
 Scope Exclusion: Copy & Ecom,Perpetual Copy & Bulk Inventory,"Ongoing weekly blogging, social media creation, and large e-commerce catalogues (100s–1000s of SKUs) excluded.",Focuses high-impact engineering exclusively on core high-intent commercial service pages.
 Out-of-Scope Rule: Technical adjustments outside defined Foundation scope are billed at standard rate of $220 + GST per hour with prior written authorization.,,,
-,,,
-Commercial Stage,Offering Name,Investment (AUD ex. GST),Strategic Purpose & Deliverable Scope
-Stage 1: Discover,AI Visibility Score (Free Audit),$0 (Free),"Automated 6-stage telemetry diagnostic checking entity clarity, crawl readiness, and AI search visibility within 24 hours."
-Stage 2: Define,Strategic Blueprint (BPSTRAT),$995 AUD,Standalone 90-day operational roadmap and technical gap analysis; diagnostic foundation for staged deployment.
-Stage 3: Build (Foundational),AEO Foundation,"$1,990 AUD ($2,985 with Blueprint)","Modular Foundation deployment across priority commercial pages ($1,990 direct, or $2,985 staged via Strategic Blueprint; technical onboarding included at $0.00)."
-Stage 4: Expand (Modular),AEO Modular Sprints (Micro & Macro),From $495 AUD,"Targeted 3-hour micro-sprints ($495) or 12-hour macro-sprints ($1,950) for ongoing page expansion, schema maintenance, and catalog scaling without retainers."
-Stage 5: Scale (Enterprise),Custom Enterprise Architecture,By Application,"Bespoke multi-location brand architectures, national franchises, enterprise semantic lattices, and extensive e-commerce catalogues."
-"Strategic Alignment: Seamless 5-stage customer journey from free diagnostic discovery to enterprise scaling, offering $1,990 modular Foundation deployment ($2,985 with Blueprint) and 100% client IP ownership.",,,

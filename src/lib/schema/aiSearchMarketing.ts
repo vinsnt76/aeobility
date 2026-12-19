@@ -280,7 +280,7 @@ export const getAiSearchMarketingSchemaGraph = (faqs?: FaqItem[]) => {
           "@id": "https://aeobility.com.au/services/ai-search-marketing#offer-foundation",
           "name": "AEO Foundation",
           "url": "https://aeobility.com.au/services/ai-search-marketing#ai-foundation",
-          "sku": "AEO-FOUNDATION-CORE",
+          "sku": "AEO-90D-PRGM",
           "priceSpecification": {
             "@type": "PriceSpecification",
             "price": "1990.00",

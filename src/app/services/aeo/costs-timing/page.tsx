@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import Link from 'next/link';
 import Footer from '@/components/Footer';
 import Navbar from '@/components/Navbar';
@@ -28,6 +28,8 @@ import {
 import Breadcrumbs from '@/components/Breadcrumbs';
 import { Metadata } from 'next';
 import { TECHNICAL_SPRINT_CATALOG, PRICING_TIERS, GOVERNANCE_RULES, formatAudCurrency } from '@/lib/pricing';
+import SkuPricingTable from '@/components/pricing/SkuPricingTable';
+import BlueprintCreditToggle from '@/components/pricing/BlueprintCreditToggle';
 
 export const metadata: Metadata = {
   title: 'AEO Service Costs, Pricing & Timelines | AEObility',
@@ -45,7 +47,8 @@ export const metadata: Metadata = {
 
 export default function AEOPricingPage() {
   const bpSku = TECHNICAL_SPRINT_CATALOG['BPSTRAT'];
-  const foundationCore = TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-CORE'] || TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'];
+  const foundationCore = TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'];
+  const foundationMacro = TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'];
   const macroSku = TECHNICAL_SPRINT_CATALOG['SS1MACRO'];
   const onboardingSku = TECHNICAL_SPRINT_CATALOG['ONBOARD'];
 
@@ -109,8 +112,8 @@ export default function AEOPricingPage() {
             'item': {
               '@type': 'Service',
               '@id': 'https://aeobility.com.au/solutions/aeo-sprint#service',
-              'name': 'AEO Foundation',
-              'description': 'A 4-week structured deployment executing connected schema graphs, atomic page rewrites, and internal link architecture.',
+              'name': 'AEO Foundation: 90-Day Managed Program',
+              'description': 'Governed 90-day rollout ($5,940 gross / $4,945 net after $995 Blueprint credit on Month 3) executing connected schema graphs, atomic page rewrites, semantic lattice, and Brand Facts across up to 10 pages.',
               'provider': {
                 '@type': 'ProfessionalService',
                 '@id': 'https://aeobility.com.au/#organization',
@@ -156,7 +159,7 @@ export default function AEOPricingPage() {
             'name': 'How much does Answer Engine Optimisation (AEO) cost in Australia?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': `In Australia, fixed-scope Answer Engine Optimisation (AEO) with AEObility starts with a free AI Visibility Score. The standalone Strategic Blueprint costs ${formatAudCurrency(bpSku.priceExGst, { includeTaxSuffix: false })} AUD ex. GST (100% credited toward eligible implementation within ${GOVERNANCE_RULES.creditWindowDays} days). Targeted Micro-Sprints start at $495 AUD ex. GST, Governed Macro Sprints are ${formatAudCurrency(macroSku.priceExGst, { includeTaxSuffix: false })} AUD/month ex. GST with zero contract lock-in, and AEO Foundation is ${formatAudCurrency(foundationCore.priceExGst, { includeTaxSuffix: false })} AUD ex. GST across up to ${GOVERNANCE_RULES.turnkeyPageLimit} core commercial pages.`
+              'text': `In Australia, fixed-scope Answer Engine Optimisation (AEO) with AEObility starts with a free AI Visibility Score. The standalone Strategic Blueprint costs ${formatAudCurrency(bpSku.priceExGst, { includeTaxSuffix: false })} AUD ex. GST (100% credited exclusively toward AEO Foundation: 90-Day Managed Program within ${GOVERNANCE_RULES.creditWindowDays} days). Targeted Micro-Sprints start at $495 AUD ex. GST, Pillar Macro Sprints are ${formatAudCurrency(macroSku.priceExGst, { includeTaxSuffix: false })} AUD ex. GST, AEO Foundation: Macro Sprint is ${formatAudCurrency(foundationMacro.priceExGst, { includeTaxSuffix: false })} AUD ex. GST (4 weeks), and the governed AEO Foundation: 90-Day Managed Program is ${formatAudCurrency(foundationCore.priceExGst, { includeTaxSuffix: false })} AUD ex. GST ($1,980/mo x 3; $4,945 net after Blueprint credit).`
             }
           },
           {
@@ -589,6 +592,15 @@ export default function AEOPricingPage() {
               Review procedures →
             </Link>
           </div>
+        </section>
+
+        {/* 4.5 Live Credit Calculator & Master SSOT SKU Catalogue */}
+        <section id="master-sku-catalogue" className="space-y-8 scroll-mt-24">
+          <BlueprintCreditToggle />
+          <SkuPricingTable
+            title="Master Technical Sprint & Service Catalogue (AUD)"
+            subtitle="Complete reconciled SKU table (ex. & inc. GST), delivery SLAs, complimentary session bundles, and credit policies."
+          />
         </section>
 
         {/* 5. Pricing, Timelines & Scope Exclusions FAQ Section */}

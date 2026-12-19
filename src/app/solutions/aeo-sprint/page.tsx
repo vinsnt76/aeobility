@@ -62,7 +62,7 @@ export default function AEOSprintPage() {
   });
 
   const bpSku = TECHNICAL_SPRINT_CATALOG['BPSTRAT'];
-  const foundationCore = TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-CORE'] || TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'];
+  const foundationCore = TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'];
   const macroSku = TECHNICAL_SPRINT_CATALOG['SS1MACRO'];
   const microSku = TECHNICAL_SPRINT_CATALOG['SS1MICRO1'];
 
@@ -109,7 +109,7 @@ export default function AEOSprintPage() {
     },
     {
       question: "How does the Blueprint fee credit apply to AEO Foundation?",
-      answer: `If you have completed the Strategic Blueprint and book AEO Foundation within ${GOVERNANCE_RULES.creditWindowDays} days of handover, we will apply the full ${formatAudCurrency(bpSku.priceExGst, { includeTaxSuffix: false })} Blueprint fee to the Foundation work. The credit does not apply to standalone Micro-Sprints and cannot be exchanged for cash.`
+      answer: `If you have completed the Strategic Blueprint and start AEO Foundation: 90-Day Managed Program (AEO-90D-PRGM) within ${GOVERNANCE_RULES.creditWindowDays} calendar days, we apply the full ${formatAudCurrency(bpSku.priceExGst, { includeTaxSuffix: false })} Blueprint fee to your Month 3 invoice (Month 3 net balance: $985 ex. GST). The credit does not apply to standalone Micro-Sprints, Macro Sprints 1-4, or AEO-FND-MACRO.`
     },
     {
       question: "Are there any ongoing retainers or lock-in contracts?",

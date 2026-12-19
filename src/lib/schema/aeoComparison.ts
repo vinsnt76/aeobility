@@ -120,7 +120,7 @@ export const getAeoComparisonSchemaGraph = (faqs?: FaqItem[]) => {
           "@type": "Offer",
           "@id": "https://aeobility.com.au/services/aeo/comparison#offer-foundation",
           "name": "AEO Foundation",
-          "sku": "AEO-FOUNDATION-CORE",
+          "sku": "AEO-90D-PRGM",
           "priceSpecification": {
             "@type": "PriceSpecification",
             "price": "1990.00",

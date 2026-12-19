@@ -230,12 +230,12 @@ export const BRAND_KNOWLEDGE_LATTICE: FactProvenance[] = [
     lastVerified: "2026-12-16"
   },
   {
-    statement: "The Strategic Blueprint fee of $995 AUD is 100% credited toward AEO Foundation within 60 calendar days",
+    statement: "The Strategic Blueprint fee of $995 AUD ex. GST is 100% credited exclusively toward AEO Foundation: 90-Day Managed Program (AEO-90D-PRGM) within 60 calendar days (Month 3 net invoice $985 ex. GST)",
     source: "https://aeobility.com.au/solutions/aeo-blueprint",
     evidenceType: "FirstPartyPage",
     status: "verified",
     firstPublished: "2026-01-15",
-    lastVerified: "2026-10-24"
+    lastVerified: "2026-12-19"
   },
   {
     statement: "AEObility waives the $250 Technical Onboarding fee on Turnkey Foundation and Macro Sprint packages",
@@ -558,48 +558,45 @@ export const PRICING_CONFIG = {
     ]
   },
   FoundationCore: {
-    sku: TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-CORE'].code,
-    name: TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-CORE'].name,
-    priceFromAUD: TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-CORE'].priceExGst,
-    priceAUD: TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-CORE'].priceExGst,
-    duration: TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-CORE'].deliverySla,
-    description: `${TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-CORE'].purpose} Includes complimentary Technical Onboarding ($250 value waived).`,
+    sku: TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].code,
+    canonicalSku: 'GEO-FOUNDATION-4WK',
+    name: TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].name,
+    priceFromAUD: TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].priceExGst,
+    priceAUD: TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].priceExGst,
+    duration: TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].deliverySla,
+    description: TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].purpose,
     deliverables: [
-      ...TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-CORE'].deliverables,
-      'Complimentary Technical Onboarding ($250 value waived)'
+      ...TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].deliverables,
     ],
     commercialPaths: [
-      { label: 'AI Search Agency', href: '/services/ai-search-agency' },
-      { label: 'AEO Sprints', href: '/solutions/aeo-sprint' }
+      { label: 'Solutions & Pricing', href: '/solutions' },
+      { label: 'AI Search Agency', href: '/services/ai-search-agency' }
     ]
   },
   FoundationImplementationDirect: {
-    sku: TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-DIRECT'].code,
-    name: TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-DIRECT'].name,
-    priceFromAUD: TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-DIRECT'].priceExGst,
-    priceAUD: TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-DIRECT'].priceExGst,
-    duration: TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-DIRECT'].deliverySla,
-    description: `${TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-DIRECT'].purpose} Includes complimentary Technical Onboarding ($250 value waived).`,
+    sku: TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].code,
+    name: TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].name,
+    priceFromAUD: TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].priceExGst,
+    priceAUD: TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].priceExGst,
+    duration: TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].deliverySla,
+    description: TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].purpose,
     deliverables: [
-      ...TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-DIRECT'].deliverables,
-      'Complimentary Technical Onboarding ($250 value waived)'
+      ...TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].deliverables,
     ],
     commercialPaths: [
       { label: 'AEO Sprints', href: '/solutions/aeo-sprint' }
     ]
   },
   FoundationImplementation: {
-    sku: TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'].code,
-    canonicalSku: 'GEO-FOUNDATION-4WK',
-    name: TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'].name,
-    priceFromAUD: TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'].priceExGst,
-    priceAUD: TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'].priceExGst,
-    duration: TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'].deliverySla,
-    description: `${TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'].purpose} Turnkey 4-pillar deployment across up to ${GOVERNANCE_RULES.turnkeyPageLimit} core commercial pages. Includes complimentary Technical Onboarding ($250 value waived) and 60-day $995 Blueprint fee credit reversal.`,
+    sku: TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'].code,
+    canonicalSku: 'AEO-90D-PRGM',
+    name: TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'].name,
+    priceFromAUD: TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'].priceExGst,
+    priceAUD: TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'].priceExGst,
+    duration: TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'].deliverySla,
+    description: TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'].purpose,
     deliverables: [
-      ...TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'].deliverables,
-      'Complimentary Technical Onboarding ($250 value waived)',
-      `Eligible for 100% Blueprint fee credit reversal within ${GOVERNANCE_RULES.creditWindowDays} days`
+      ...TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'].deliverables,
     ],
     commercialPaths: [
       { label: 'AI Search Agency', href: '/services/ai-search-agency' },
@@ -612,13 +609,13 @@ export const PRICING_CONFIG = {
     priceFromAUD: TECHNICAL_SPRINT_CATALOG['SS1MACRO'].priceExGst,
     priceAUD: TECHNICAL_SPRINT_CATALOG['SS1MACRO'].priceExGst,
     duration: '10 business days',
-    description: `Fixed-scope 10-day macro sprints (${formatAudCurrency(TECHNICAL_SPRINT_CATALOG['SS1MACRO'].priceExGst)} AUD ex. GST each) bundling 4 micro-sprints across Identity & Schema, Answer Architecture, Semantic Lattice, or Brand Facts & Trust. Includes complimentary Technical Onboarding ($250 value waived).`,
+    description: `Fixed-scope 10-day macro sprints (${formatAudCurrency(TECHNICAL_SPRINT_CATALOG['SS1MACRO'].priceExGst)} each) bundling 4 micro-sprints up to 5 pages across Identity & Schema, Answer Architecture, Semantic Lattice, or Brand Facts & Trust. Includes $885 complimentary setup & sessions ($0.00; excludes CL-INTAKE). Standalone; not eligible for 60-day Blueprint credit.`,
     deliverables: [
       'SS1MACRO: Identity & Schema Architecture (10 days)',
       'SS2MACRO: Answer Engine Architecture (10 days)',
       'SS3MACRO: Semantic Lattice & Internal Linking (10 days)',
       'SS4MACRO: Brand Facts & External Trust Consensus (10 days)',
-      'Complimentary Technical Onboarding ($250 value waived on bundles)'
+      'Complimentary $885 Setup & Session Package ($0.00): ONBOARD ($250), CL-REVIEW ($285), and CL-ADV ($350)'
     ],
     commercialPaths: [
       { label: 'AEO Sprints', href: '/solutions/aeo-sprint' }
@@ -667,7 +664,7 @@ export const PRICING_CONFIG = {
     codeSeries: 'SS1-SS4-MACRO',
     sku: 'AEO-FOUNDATION',
     name: 'AEO Foundation',
-    basePriceFrom: TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'].priceExGst,
+    basePriceFrom: TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].priceExGst,
     deliveryWindow: '4-week structured deployment',
     contractTerm: 'None (Fixed-scope execution)'
   }
@@ -716,13 +713,13 @@ export const BRAND_PRICING_SCHEMA = {
     },
     {
       '@type': 'Product',
-      '@id': 'https://aeobility.com.au/solutions/aeo-sprint#foundation-direct-product',
-      sku: 'AEO-FOUNDATION-DIRECT',
-      name: 'AEO Foundation (Direct)',
-      description: 'Turnkey 4-pillar AEO Foundation deployment for businesses with pre-existing blueprints or internal developer capacity. Includes complimentary Technical Onboarding ($250 value waived).',
+      '@id': 'https://aeobility.com.au/solutions/aeo-sprint#foundation-macro-product',
+      sku: 'AEO-FND-MACRO',
+      name: 'AEO Foundation: Macro Sprint',
+      description: 'Fixed-scope 4-pillar turnkey deployment across up to 10 core pages (4 weeks, no ongoing retainer). Includes $1,105 complimentary setup and advisory sessions at $0.00. Standalone pricing; not eligible for 60-day Blueprint credit.',
       offers: {
         '@type': 'Offer',
-        '@id': 'https://aeobility.com.au/solutions/aeo-sprint#offer-foundation-direct',
+        '@id': 'https://aeobility.com.au/solutions/aeo-sprint#offer-foundation-macro',
         price: 1990,
         priceCurrency: 'AUD',
         availability: 'https://schema.org/InStock',
@@ -731,7 +728,7 @@ export const BRAND_PRICING_SCHEMA = {
           price: 1990,
           priceCurrency: 'AUD',
           valueAddedTaxIncluded: false,
-          unitText: '10 business days'
+          unitText: '4 Weeks (One-Time Sprint)'
         },
         seller: {
           '@type': 'ProfessionalService',
@@ -742,18 +739,18 @@ export const BRAND_PRICING_SCHEMA = {
     {
       '@type': 'Product',
       '@id': 'https://aeobility.com.au/solutions/aeo-foundation#product',
-      sku: 'AEO-FOUNDATION',
-      name: 'AEO Foundation',
-      description: 'Turnkey 4-pillar deployment across up to 10 core commercial pages: connected information layers, structured schemas, atomic page rewrites, and citation provenance. Includes complimentary Technical Onboarding ($250 value waived) and 60-day $995 Blueprint credit reversal.',
+      sku: 'AEO-90D-PRGM',
+      name: 'AEO Foundation: 90-Day Managed Program',
+      description: 'Governed 90-day rollout ($1,980/mo x 3 months; $5,940 gross / $4,945 net after $995 Blueprint credit) across up to 10 core pages with 8 priority fixes, 30/60-day retrieval checks, and handover roadmap. Includes $1,105 complimentary sessions at $0.00.',
       offers: {
         '@type': 'Offer',
         '@id': 'https://aeobility.com.au/solutions/aeo-foundation#offer',
-        price: 1990,
+        price: 5940,
         priceCurrency: 'AUD',
         availability: 'https://schema.org/InStock',
         priceSpecification: {
           '@type': 'UnitPriceSpecification',
-          price: 1990,
+          price: 5940,
           priceCurrency: 'AUD',
           valueAddedTaxIncluded: false,
           unitText: '4-week structured deployment'

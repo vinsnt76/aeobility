@@ -11,6 +11,8 @@ import { HUB_SUBNAV_MAPS } from '@/components/navigation/NavData';
 import { trackGaEvent } from '@/lib/gtag';
 import { getSolutionsSchemaGraph } from '@/lib/schema/solutions';
 import { TECHNICAL_SPRINT_CATALOG, PRICING_TIERS, GOVERNANCE_RULES, formatAudCurrency } from '@/lib/pricing';
+import SkuPricingTable from '@/components/pricing/SkuPricingTable';
+import BlueprintCreditToggle from '@/components/pricing/BlueprintCreditToggle';
 import { 
   CheckCircle2, 
   ArrowRight, 
@@ -164,15 +166,14 @@ export default function SolutionsPage() {
   };
 
   const bpSku = TECHNICAL_SPRINT_CATALOG['BPSTRAT'];
-  const foundationCore = TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-CORE'] || TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'];
-  const foundationDirect = TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-DIRECT'] || foundationCore;
-  const foundationTurnkey = TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'] || foundationCore;
+  const foundationCore = TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'];
+  const foundationMacro = TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'];
   const macroSku = TECHNICAL_SPRINT_CATALOG['SS1MACRO'];
   const microSku = TECHNICAL_SPRINT_CATALOG['SS1MICRO1'];
 
   const tier1 = PRICING_TIERS.find((t) => t.id === 'blueprint') || PRICING_TIERS[0];
-  const tier2 = PRICING_TIERS.find((t) => t.id === 'foundation') || PRICING_TIERS[1];
-  const tier3 = PRICING_TIERS.find((t) => t.id === 'macro-sprints') || PRICING_TIERS[2];
+  const tier2 = PRICING_TIERS.find((t) => t.id === 'foundation') || PRICING_TIERS[2];
+  const tier3 = PRICING_TIERS.find((t) => t.id === 'macro-sprints') || PRICING_TIERS[3];
 
   const faqs = [
     {
@@ -181,11 +182,11 @@ export default function SolutionsPage() {
     },
     {
       question: "What is included in AEO Foundation?",
-      answer: `AEO Foundation combines agreed priority improvements across technical schema, key service pages, internal linking, and business-information consistency in a four-week fixed turnkey engagement at ${formatAudCurrency(foundationCore.priceExGst)} across up to ${GOVERNANCE_RULES.turnkeyPageLimit} core pages.`
+      answer: `We offer two AEO Foundation pathways across up to ${GOVERNANCE_RULES.turnkeyPageLimit} core pages: the standalone 4-week AEO Foundation: Macro Sprint (${formatAudCurrency(foundationMacro.priceExGst)}) with no ongoing retainer, or the governed AEO Foundation: 90-Day Managed Program (${formatAudCurrency(foundationCore.priceExGst)}, billed at $1,980/mo x 3). Both include $1,105 in complimentary onboarding and advisory sessions at $0.00.`
     },
     {
       question: "How does the 100% fee credit work?",
-      answer: `If you complete the Strategic Blueprint and book AEO Foundation within ${GOVERNANCE_RULES.creditWindowDays} days of handover, we apply the full ${formatAudCurrency(bpSku.priceExGst, { includeTaxSuffix: false })} Blueprint fee to your implementation cost. The credit applies to AEO Foundation only, is applied to the agreed implementation fee and cannot be exchanged for cash.`
+      answer: `If you complete the Strategic Blueprint (${formatAudCurrency(bpSku.priceExGst)}) and start the AEO Foundation: 90-Day Managed Program (AEO-90D-PRGM) within ${GOVERNANCE_RULES.creditWindowDays} calendar days, we apply the full $995 credit directly to your Month 3 invoice (Month 3 net balance: $985 ex. GST; total net program cost $4,945 ex. GST). Standalone Macro Sprints and AEO-FND-MACRO are excluded from the 60-day Blueprint credit.`
     },
     {
       question: "How long does AEO Foundation take?",
@@ -476,56 +477,14 @@ export default function SolutionsPage() {
               ))}
             </div>
 
-            {/* Master 5-Tier Service Comparison Matrix Table */}
-            <div id="solutions-matrix" className="overflow-x-auto rounded-xl border border-white/10 bg-zinc-950/80 shadow-md scroll-mt-24">
-              <table className="w-full text-left text-xs font-serif border-collapse min-w-[620px]">
-                <thead>
-                  <tr className="bg-white/5 border-b border-white/10 text-white font-mono text-[11px] font-bold uppercase tracking-wider">
-                    <th className="p-3.5 sm:p-4">Service / Tier</th>
-                    <th className="p-3.5 sm:p-4">Target Scope</th>
-                    <th className="p-3.5 sm:p-4">Best For</th>
-                    <th className="p-3.5 sm:p-4">Delivery SLA</th>
-                    <th className="p-3.5 sm:p-4 text-right">Price (ex. GST)</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-white/5 text-zinc-300">
-                  <tr className="hover:bg-white/[0.02] transition">
-                    <td className="p-3.5 sm:p-4 font-bold text-white font-sans">{tier1.name}</td>
-                    <td className="p-3.5 sm:p-4">Full Digital Audit &amp; 90-Day Roadmap</td>
-                    <td className="p-3.5 sm:p-4">Diagnosing entity gaps before building</td>
-                    <td className="p-3.5 sm:p-4 font-mono text-zinc-400">{bpSku.deliverySla}</td>
-                    <td className="p-3.5 sm:p-4 text-right font-mono font-bold text-cyan-300">{formatAudCurrency(bpSku.priceExGst, { includeTaxSuffix: false })} (100% Credited)</td>
-                  </tr>
-                  <tr className="hover:bg-white/[0.02] transition">
-                    <td className="p-3.5 sm:p-4 font-bold text-white font-sans">{foundationDirect.name}</td>
-                    <td className="p-3.5 sm:p-4">Core 4-Pillar Modular Deployment (Up to {GOVERNANCE_RULES.turnkeyPageLimit} Pages)</td>
-                    <td className="p-3.5 sm:p-4">Direct implementation for developer/in-house teams</td>
-                    <td className="p-3.5 sm:p-4 font-mono text-zinc-400">{foundationDirect.deliverySla}</td>
-                    <td className="p-3.5 sm:p-4 text-right font-mono font-bold text-cyan-300">{formatAudCurrency(foundationDirect.priceExGst, { includeTaxSuffix: false })} / mo</td>
-                  </tr>
-                  <tr className="hover:bg-white/[0.02] transition">
-                    <td className="p-3.5 sm:p-4 font-bold text-white font-sans">{foundationTurnkey.name}</td>
-                    <td className="p-3.5 sm:p-4">Turnkey 4-Pillar Deployment (Up to {GOVERNANCE_RULES.turnkeyPageLimit} Pages)</td>
-                    <td className="p-3.5 sm:p-4">Complete end-to-end execution across priority services</td>
-                    <td className="p-3.5 sm:p-4 font-mono text-zinc-400">{foundationTurnkey.deliverySla}</td>
-                    <td className="p-3.5 sm:p-4 text-right font-mono font-bold text-cyan-300">{formatAudCurrency(foundationTurnkey.priceExGst, { includeTaxSuffix: false })} / mo</td>
-                  </tr>
-                  <tr className="hover:bg-white/[0.02] transition">
-                    <td className="p-3.5 sm:p-4 font-bold text-white font-sans">Governed Macro Sprints</td>
-                    <td className="p-3.5 sm:p-4">4x Bundled Micro-Sprints per Cycle (Pillars 1-4)</td>
-                    <td className="p-3.5 sm:p-4">Targeted monthly execution with zero retainer lock-in</td>
-                    <td className="p-3.5 sm:p-4 font-mono text-zinc-400">{macroSku.deliverySla}</td>
-                    <td className="p-3.5 sm:p-4 text-right font-mono font-bold text-cyan-300">{formatAudCurrency(macroSku.priceExGst, { includeTaxSuffix: false })} / mo</td>
-                  </tr>
-                  <tr className="hover:bg-white/[0.02] transition">
-                    <td className="p-3.5 sm:p-4 font-bold text-white font-sans">AEO Micro-Sprints</td>
-                    <td className="p-3.5 sm:p-4">1 Defined Priority Page or Schema Fix</td>
-                    <td className="p-3.5 sm:p-4">Quick half-day fixes for specific bottlenecks</td>
-                    <td className="p-3.5 sm:p-4 font-mono text-zinc-400">{microSku.deliverySla}</td>
-                    <td className="p-3.5 sm:p-4 text-right font-mono font-bold text-cyan-300">From {formatAudCurrency(microSku.priceExGst, { includeTaxSuffix: false })}</td>
-                  </tr>
-                </tbody>
-              </table>
+            {/* Interactive Credit Calculator + Master SSOT SKU Pricing Table */}
+            <div id="solutions-matrix" className="space-y-8 scroll-mt-24">
+              <BlueprintCreditToggle />
+              <SkuPricingTable
+                onSelectSku={(skuCode) => selectSprintForForm(skuCode)}
+                title="Master Technical Sprint & Service Catalogue (SSOT)"
+                subtitle="Every billable SKU, delivery SLA, AUD price (ex. & inc. GST), complimentary session bundle ($1,105 on Foundation / $885 on Macro), and credit eligibility rule."
+              />
             </div>
 
             {/* Inclusions Box */}
@@ -791,10 +750,16 @@ export default function SolutionsPage() {
                       className="w-full bg-black/60 border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-cyan-400 transition-colors font-medium"
                     >
                       <option value="unsure">Not sure yet - Help me decide</option>
-                      <option value="blueprint">Strategic Blueprint ({formatAudCurrency(bpSku.priceExGst)})</option>
-                      <option value="foundation">AEO Foundation ({formatAudCurrency(foundationCore.priceExGst)})</option>
-                      <option value="macro-sprint">AEO Sprints ({formatAudCurrency(macroSku.priceExGst)} / mo)</option>
-                      <option value="micro-sprint">Targeted Micro-Sprint ({formatAudCurrency(microSku.priceExGst)})</option>
+                      <option value="BPMICRO">Micro-Blueprint Scope Validation ({formatAudCurrency(TECHNICAL_SPRINT_CATALOG['BPMICRO'].priceExGst)})</option>
+                      <option value="BPSTRAT">Strategic Blueprint ({formatAudCurrency(bpSku.priceExGst)})</option>
+                      <option value="AEO-FND-MACRO">AEO Foundation: Macro Sprint ({formatAudCurrency(foundationMacro.priceExGst)})</option>
+                      <option value="AEO-90D-PRGM">AEO Foundation: 90-Day Managed Program ({formatAudCurrency(foundationCore.priceExGst)})</option>
+                      <option value="SS1MACRO">SS1-SS4 Macro Sprint ({formatAudCurrency(macroSku.priceExGst)})</option>
+                      <option value="SS1MICRO1">Targeted Micro-Sprint ({formatAudCurrency(microSku.priceExGst)})</option>
+                      <option value="CL-INTAKE">Architecture &amp; Discovery Kickoff ({formatAudCurrency(TECHNICAL_SPRINT_CATALOG['CL-INTAKE'].priceExGst)})</option>
+                      <option value="CL-REVIEW">Sprint Handover &amp; Strategy Debrief ({formatAudCurrency(TECHNICAL_SPRINT_CATALOG['CL-REVIEW'].priceExGst)})</option>
+                      <option value="CL-ADV">Monthly Advisory Call ({formatAudCurrency(TECHNICAL_SPRINT_CATALOG['CL-ADV'].priceExGst)})</option>
+                      <option value="HOURLY-DEV">Hourly Technical Engineering ({formatAudCurrency(TECHNICAL_SPRINT_CATALOG['HOURLY-DEV'].priceExGst)} / hr)</option>
                     </select>
                   </div>
 

@@ -6,7 +6,7 @@ import { trackGaEvent } from '@/lib/gtag';
 import { TECHNICAL_SPRINT_CATALOG, formatAudCurrency } from '@/lib/pricing';
 
 export default function QuoteFormSection() {
-  const defaultService = `${TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'].name} (${formatAudCurrency(TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'].priceExGst)})`;
+  const defaultService = `${TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'].name} (${formatAudCurrency(TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'].priceExGst)})`;
 
   const [formData, setFormData] = useState({
     name: '',
@@ -225,20 +225,35 @@ export default function QuoteFormSection() {
                       className="w-full px-4 py-2.5 bg-[#080B12] border border-slate-600 rounded-xl text-sm text-slate-100 appearance-none focus:outline-none focus:border-cyan-400 focus:ring-2 focus:ring-cyan-400/25 transition-all pr-10 cursor-pointer"
                     >
                       <optgroup label="AEO Foundation">
-                        <option value={`${TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'].name} (${formatAudCurrency(TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'].priceExGst)})`}>
-                          {TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'].name} ({formatAudCurrency(TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'].priceExGst)})
+                        <option value={`${TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'].name} (${formatAudCurrency(TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'].priceExGst)})`}>
+                          {TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'].name} ($1,980/mo x 3 · $5,940 gross / $4,945 net)
                         </option>
-                        <option value={`${TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-DIRECT'].name} (${formatAudCurrency(TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-DIRECT'].priceExGst)})`}>
-                          {TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-DIRECT'].name} ({formatAudCurrency(TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-DIRECT'].priceExGst)})
+                        <option value={`${TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].name} (${formatAudCurrency(TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].priceExGst)})`}>
+                          {TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].name} ({formatAudCurrency(TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'].priceExGst)})
                         </option>
                       </optgroup>
 
-                      <optgroup label="Strategic Blueprint">
+                      <optgroup label="Diagnostic &amp; Blueprint">
                         <option value={`${TECHNICAL_SPRINT_CATALOG['BPSTRAT'].name} (${formatAudCurrency(TECHNICAL_SPRINT_CATALOG['BPSTRAT'].priceExGst)})`}>
-                          {TECHNICAL_SPRINT_CATALOG['BPSTRAT'].name} ({formatAudCurrency(TECHNICAL_SPRINT_CATALOG['BPSTRAT'].priceExGst)}) - 100% Credit Back
+                          {TECHNICAL_SPRINT_CATALOG['BPSTRAT'].name} ({formatAudCurrency(TECHNICAL_SPRINT_CATALOG['BPSTRAT'].priceExGst)}) - 100% Credit toward AEO-90D-PRGM
+                        </option>
+                        <option value={`${TECHNICAL_SPRINT_CATALOG['BPMICRO'].name} (${formatAudCurrency(TECHNICAL_SPRINT_CATALOG['BPMICRO'].priceExGst)})`}>
+                          {TECHNICAL_SPRINT_CATALOG['BPMICRO'].name} ({formatAudCurrency(TECHNICAL_SPRINT_CATALOG['BPMICRO'].priceExGst)}) - 30d Upgrade Credit
                         </option>
                         <option value={`${TECHNICAL_SPRINT_CATALOG['FREE-AUDIT'].name} (${formatAudCurrency(TECHNICAL_SPRINT_CATALOG['FREE-AUDIT'].priceExGst)})`}>
                           {TECHNICAL_SPRINT_CATALOG['FREE-AUDIT'].name} (Free)
+                        </option>
+                      </optgroup>
+
+                      <optgroup label="Advisory &amp; Fixed-Fee Sessions">
+                        <option value={`${TECHNICAL_SPRINT_CATALOG['CL-INTAKE'].name} (${formatAudCurrency(TECHNICAL_SPRINT_CATALOG['CL-INTAKE'].priceExGst)})`}>
+                          {TECHNICAL_SPRINT_CATALOG['CL-INTAKE'].name} ({formatAudCurrency(TECHNICAL_SPRINT_CATALOG['CL-INTAKE'].priceExGst)})
+                        </option>
+                        <option value={`${TECHNICAL_SPRINT_CATALOG['CL-REVIEW'].name} (${formatAudCurrency(TECHNICAL_SPRINT_CATALOG['CL-REVIEW'].priceExGst)})`}>
+                          {TECHNICAL_SPRINT_CATALOG['CL-REVIEW'].name} ({formatAudCurrency(TECHNICAL_SPRINT_CATALOG['CL-REVIEW'].priceExGst)})
+                        </option>
+                        <option value={`${TECHNICAL_SPRINT_CATALOG['CL-ADV'].name} (${formatAudCurrency(TECHNICAL_SPRINT_CATALOG['CL-ADV'].priceExGst)})`}>
+                          {TECHNICAL_SPRINT_CATALOG['CL-ADV'].name} ({formatAudCurrency(TECHNICAL_SPRINT_CATALOG['CL-ADV'].priceExGst)})
                         </option>
                       </optgroup>
 

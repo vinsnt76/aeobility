@@ -18,8 +18,8 @@ export interface FaqItem {
 
 export const getSolutionsSchemaGraph = (faqs?: FaqItem[]) => {
   const bpStrat = TECHNICAL_SPRINT_CATALOG['BPSTRAT'];
-  const foundationTurnkey = TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION'];
-  const foundationDirect = TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-DIRECT'];
+  const foundation90d = TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'];
+  const foundationMacro = TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'];
   const macroSample = TECHNICAL_SPRINT_CATALOG['SS1MACRO'];
   const microSample = TECHNICAL_SPRINT_CATALOG['SS1MICRO1'];
 
@@ -29,7 +29,7 @@ export const getSolutionsSchemaGraph = (faqs?: FaqItem[]) => {
       "@id": "https://aeobility.com.au/solutions#webpage",
       "url": "https://aeobility.com.au/solutions",
       "name": "Transparent AEO Solutions, Sprints & Pricing | AEObility",
-      "description": `Explore transparent pricing models for Australian businesses. Standalone ${formatAudCurrency(bpStrat.priceExGst)} Blueprint audit, fixed-scope micro-sprints from ${formatAudCurrency(microSample.priceExGst)}, macro sprints from ${formatAudCurrency(macroSample.priceExGst)}, and AEO Foundation from ${formatAudCurrency(foundationDirect.priceExGst)}.`,
+      "description": `Explore transparent pricing models for Australian businesses. Standalone ${formatAudCurrency(bpStrat.priceExGst)} Blueprint audit, fixed-scope micro-sprints from ${formatAudCurrency(microSample.priceExGst)}, macro sprints from ${formatAudCurrency(macroSample.priceExGst)}, AEO Foundation Macro Sprint (${formatAudCurrency(foundationMacro.priceExGst)}), and 90-Day Managed Program (${formatAudCurrency(foundation90d.priceExGst)}).`,
       "inLanguage": "en-AU",
       "isPartOf": {
         "@id": "https://aeobility.com.au/#website"
@@ -84,7 +84,7 @@ export const getSolutionsSchemaGraph = (faqs?: FaqItem[]) => {
           },
           "availability": "https://schema.org/InStock",
           "category": "AEO Strategic Diagnostic",
-          "description": `${bpStrat.purpose} Standalone digital presence audit and prioritised 90-day execution roadmap. 100% credited toward AEO Foundation within ${GOVERNANCE_RULES.creditWindowDays} calendar days.`,
+          "description": `${bpStrat.purpose}`,
           "eligibleCustomerType": "Australian SMBs, Allied Health Clinics, and Home Service Trades",
           "seller": {
             "@id": "https://aeobility.com.au/#organization"
@@ -92,22 +92,22 @@ export const getSolutionsSchemaGraph = (faqs?: FaqItem[]) => {
         },
         {
           "@type": "Offer",
-          "@id": "https://aeobility.com.au/solutions#offer-foundation-direct",
-          "name": foundationDirect.name,
-          "url": "https://aeobility.com.au/solutions/aeo-sprint",
-          "sku": foundationDirect.code,
-          "price": foundationDirect.priceExGst,
+          "@id": "https://aeobility.com.au/solutions#offer-foundation-macro",
+          "name": foundationMacro.name,
+          "url": "https://aeobility.com.au/solutions#solutions-foundation",
+          "sku": foundationMacro.code,
+          "price": foundationMacro.priceExGst,
           "priceCurrency": "AUD",
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
-            "price": foundationDirect.priceExGst,
+            "price": foundationMacro.priceExGst,
             "priceCurrency": "AUD",
             "valueAddedTaxIncluded": false,
-            "unitText": foundationDirect.deliverySla
+            "unitText": foundationMacro.deliverySla
           },
           "availability": "https://schema.org/InStock",
           "category": "AEO Foundation",
-          "description": `${foundationDirect.purpose} Includes complimentary Technical Onboarding ($250 value).`,
+          "description": foundationMacro.purpose,
           "eligibleCustomerType": "Australian SMBs, Allied Health Clinics, and Home Service Trades",
           "seller": {
             "@id": "https://aeobility.com.au/#organization"
@@ -116,21 +116,21 @@ export const getSolutionsSchemaGraph = (faqs?: FaqItem[]) => {
         {
           "@type": "Offer",
           "@id": "https://aeobility.com.au/solutions#offer-foundation",
-          "name": foundationTurnkey.name,
+          "name": foundation90d.name,
           "url": "https://aeobility.com.au/solutions#solutions-foundation",
-          "sku": foundationTurnkey.code,
-          "price": foundationTurnkey.priceExGst,
+          "sku": foundation90d.code,
+          "price": foundation90d.priceExGst,
           "priceCurrency": "AUD",
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
-            "price": foundationTurnkey.priceExGst,
+            "price": foundation90d.priceExGst,
             "priceCurrency": "AUD",
             "valueAddedTaxIncluded": false,
-            "unitText": foundationTurnkey.deliverySla
+            "unitText": foundation90d.deliverySla
           },
           "availability": "https://schema.org/InStock",
           "category": "AEO Foundation",
-          "description": `${foundationTurnkey.purpose} Turnkey 4-pillar execution across up to ${GOVERNANCE_RULES.turnkeyPageLimit} core commercial pages. Includes complimentary Technical Onboarding ($250 value).`,
+          "description": foundation90d.purpose,
           "eligibleCustomerType": "Australian SMBs, Allied Health Clinics, and Home Service Trades",
           "seller": {
             "@id": "https://aeobility.com.au/#organization"

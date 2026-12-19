@@ -22,12 +22,13 @@ function CheckBadge({ color = 'cyan' }: { color?: 'cyan' | 'slate' }) {
 
 export function CoreEngagementsGrid() {
   const bpSku = TECHNICAL_SPRINT_CATALOG['BPSTRAT'];
-  const foundationCore = TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-CORE'] || TECHNICAL_SPRINT_CATALOG['AEO-FOUNDATION-DIRECT'];
+  const foundation90d = TECHNICAL_SPRINT_CATALOG['AEO-90D-PRGM'];
+  const foundationMacro = TECHNICAL_SPRINT_CATALOG['AEO-FND-MACRO'];
   const macroSku = TECHNICAL_SPRINT_CATALOG['SS1MACRO'];
 
   const tier1 = PRICING_TIERS.find((t) => t.id === 'blueprint') || PRICING_TIERS[0];
-  const tier2 = PRICING_TIERS.find((t) => t.id === 'foundation') || PRICING_TIERS[1];
-  const tier3 = PRICING_TIERS.find((t) => t.id === 'macro-sprints') || PRICING_TIERS[2];
+  const tier2 = PRICING_TIERS.find((t) => t.id === 'foundation') || PRICING_TIERS[2];
+  const tier3 = PRICING_TIERS.find((t) => t.id === 'macro-sprints') || PRICING_TIERS[3];
 
   return (
     <section aria-labelledby="packages-title" className="w-full bg-[#08090C] py-16 md:py-20 border-t border-[#1E293B]">
@@ -122,7 +123,7 @@ export function CoreEngagementsGrid() {
                 <div className="bg-[#08090C]/90 border border-[#00E5FF]/30 rounded-xl p-4 mb-6 flex items-start gap-3">
                   <ShieldCheck className="w-5 h-5 text-[#00E5FF] shrink-0 mt-0.5" />
                   <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
-                    <strong className="font-bold text-white">100% Credit Guarantee:</strong> Your full $995 AUD Strategic Blueprint fee is credited directly toward AEO Foundation implementation when activated within 60 days.
+                    <strong className="font-bold text-white">100% Credit Guarantee:</strong> 100% ($995 ex. GST) credited exclusively toward the AEO Foundation 90-Day Managed Program (AEO-90D-PRGM) within 60 calendar days (excludes standalone Macro Sprints).
                   </p>
                 </div>
 
@@ -145,37 +146,37 @@ export function CoreEngagementsGrid() {
 
           {/* Right Column (lg:col-span-5): Secondary Stacked Sidebar */}
           <div className="lg:col-span-5 flex flex-col gap-6">
-            {/* Secondary Card 1: AEO Foundation */}
+            {/* Secondary Card 1: AEO Foundation: 90-Day Managed Program */}
             <article className="bg-[#0D1117] border border-[#1E293B] rounded-2xl p-6 transition-all duration-300 space-y-4">
               <header className="space-y-2.5">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <span className="px-2.5 py-0.5 rounded-full bg-slate-800/80 border border-slate-700 text-[11px] font-mono font-semibold text-slate-300 uppercase tracking-wider">
-                    Core Implementation
+                    90-Day Managed Program
                   </span>
-                  <span className="font-mono text-xs text-slate-400 uppercase tracking-wider">
-                    90-DAY EXECUTION
+                  <span className="font-mono text-xs text-emerald-300 font-semibold uppercase tracking-wider">
+                    $1,105 SESSIONS INCLUDED ($0.00)
                   </span>
                 </div>
 
                 <div>
                   <h3 className="text-xl sm:text-2xl font-bold text-white leading-snug tracking-tight">{tier2.name}</h3>
-                  <p className="flex items-baseline gap-1.5 mt-1">
+                  <p className="flex flex-wrap items-baseline gap-x-2 gap-y-1 mt-1">
                     <span className="text-2xl font-extrabold text-white font-mono">
-                      {formatAudCurrency(foundationCore.priceExGst, { includeTaxSuffix: false })}
+                      $1,980 AUD
                     </span>
-                    <span className="font-mono text-xs text-slate-400 uppercase tracking-wider">/ MO EX. GST</span>
+                    <span className="font-mono text-xs text-slate-400 uppercase tracking-wider">/ MO x 3 ($5,940 GROSS • $4,945 NET WITH BP CREDIT)</span>
                   </p>
                 </div>
               </header>
 
               <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-                Hands-on technical implementation to resolve code errors, rewrite up to 10 core pages for direct-answer search, and align your business listings.
+                Governed 3-month rollout across up to 10 pages with 8 priority fixes, 30/60-day retrieval checks, and handover roadmap. Or deploy the standalone 4-week Foundation Macro Sprint ({formatAudCurrency(foundationMacro.priceExGst)}).
               </p>
 
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-3 border-t border-[#1E293B] text-xs font-sans list-none p-0 m-0">
                 <li className="flex items-center gap-2 text-slate-200">
                   <CheckBadge color="slate" />
-                  <span>Structured Data Installation</span>
+                  <span>Structured Data &amp; Schema Graph</span>
                 </li>
                 <li className="flex items-center gap-2 text-slate-200">
                   <CheckBadge color="slate" />
@@ -187,19 +188,19 @@ export function CoreEngagementsGrid() {
                 </li>
                 <li className="flex items-center gap-2 text-slate-200">
                   <CheckBadge color="slate" />
-                  <span>Directory &amp; Map Alignment</span>
+                  <span>Exclusive $995 BP Credit (M3 $985)</span>
                 </li>
               </ul>
 
               <div className="pt-2">
                 <PackageSelectLink
                   href={tier2.ctaHref}
-                  packageId={foundationCore.code}
+                  packageId={foundation90d.code}
                   packageName={tier2.name}
-                  priceExGst={foundationCore.priceExGst}
+                  priceExGst={foundation90d.priceExGst}
                   className="w-full inline-flex items-center justify-center border border-[#1E293B] hover:border-slate-500 bg-transparent text-slate-200 hover:text-white font-medium py-3 px-5 rounded-xl transition-colors text-xs sm:text-sm cursor-pointer"
                 >
-                  <span>Deploy AEO Foundation →</span>
+                  <span>Start 90-Day Managed Program →</span>
                 </PackageSelectLink>
               </div>
             </article>
@@ -212,7 +213,7 @@ export function CoreEngagementsGrid() {
                     Modular Execution
                   </span>
                   <span className="bg-[#F59E0B]/10 text-[#F59E0B] border border-[#F59E0B]/30 text-xs font-semibold px-2.5 py-0.5 rounded-full font-mono uppercase tracking-wider">
-                    10-DAY CYCLES
+                    $885 SESSIONS INCLUDED ON MACRO
                   </span>
                 </div>
 

@@ -44,38 +44,44 @@ AEObility refactors digital content and schema graphs so AI search engines (Chat
 
 # 3. Technical Sprint Pricing Architecture & Solution Topologies
 
-### Tier 1: Strategic Blueprint (`/solutions/aeo-blueprint`)
-- **SKU**: `BPSTRAT`
-- **Price**: $995 AUD ex. GST (5 business days SLA)
-- **Deliverables**: Comprehensive site crawl, entity mapping, LLM answer-gap analysis, schema specification, and prioritised 90-day action plan.
-- **Risk Reversal**: 100% credited toward AEO Foundation within 60 calendar days.
+### Tier 1: Diagnostic & Strategic Blueprint (`/solutions/aeo-blueprint`)
+- **Micro-Blueprint (`BPMICRO`)**: $295 AUD ex. GST ($324.50 inc. GST; 1 business day SLA). 100% ($295) upgrade credit toward `BPSTRAT` or a technical sprint within 30 calendar days.
+- **Strategic Blueprint (`BPSTRAT`)**: $995 AUD ex. GST ($1,094.50 inc. GST; 5 business days SLA). 5-check, 15-point AEO & GEO readiness audit, `@id` entity map, code & schema recommendations, prioritised 90-day roadmap, and walkthrough call.
+- **Risk Reversal**: 100% ($995 ex. GST) credited exclusively toward AEO Foundation: 90-Day Managed Program (`AEO-90D-PRGM`) within 60 calendar days (excludes `AEO-FND-MACRO` and Macro Sprints 1-4).
 
 ### Tier 2: AEO Foundation (`/solutions`)
-- **AEO Foundation (Direct) (`AEO-FOUNDATION-DIRECT`)**: $1,990 AUD ex. GST (10 business days SLA). 4-pillar modular foundation deployment for organisations entering directly without prior blueprint. Includes complimentary Technical Onboarding ($250 value waived).
-- **AEO Foundation (`AEO-FOUNDATION-CORE` / `AEO-FOUNDATION`)**: $1,990 AUD ex. GST (4-week structured deployment across up to 10 core pages). Fixed turnkey execution across all 4 pillars with flexible deployment built-in (direct CMS injection or engineering PRs at no extra charge). Includes complimentary Technical Onboarding ($250 value waived) and eligible for 100% Blueprint credit reversal ($995 credit within 60 days).
+- **AEO Foundation: Macro Sprint (`AEO-FND-MACRO`)**: $1,990 AUD ex. GST ($2,189 inc. GST; 4-week one-time sprint across up to 10 core pages; no ongoing retainer). Includes $1,105 complimentary setup and advisory sessions at $0.00 (`ONBOARD` $250, `CL-INTAKE` $220, `CL-REVIEW` $285, `CL-ADV` $350). Standalone pricing; not eligible for 60-day Blueprint credit.
+- **AEO Foundation: 90-Day Managed Program (`AEO-90D-PRGM`)**: $5,940 AUD ex. GST ($6,534 inc. GST; 3 monthly cycles at $1,980/mo across up to 10 core pages; 8 priority fixes, 30/60-day retrieval checks, and `HO-ROADMAP`). Includes $1,105 complimentary sessions at $0.00 and is exclusively eligible for the 60-day $995 Blueprint credit ($4,945 net ex. GST; Month 3 net invoice $985 ex. GST + $98.50 GST).
 
 ### Tier 3: AEO Sprints (`/solutions/aeo-sprint`)
 - **SKUs**: `SS1MACRO` (Identity & Schema), `SS2MACRO` (Answer Architecture), `SS3MACRO` (Semantic Lattice), `SS4MACRO` (Brand Facts & Trust)
-- **Price**: $1,980 AUD ex. GST per 10-day sprint
-- **Deliverables**: Bundles 4 targeted half-day micro-sprints across one defined pillar. Includes complimentary Technical Onboarding ($250 value waived).
+- **Price**: $1,980 AUD ex. GST ($2,178 inc. GST) per 10-day sprint (up to 5 pages)
+- **Deliverables**: Bundles 4 targeted half-day micro-sprints across one defined pillar. Includes $885 complimentary setup and advisory sessions at $0.00 (`ONBOARD` $250, `CL-REVIEW` $285, `CL-ADV` $350; excludes `CL-INTAKE`). Standalone pricing; not eligible for 60-day Blueprint credit.
 
 ### Tier 4: AEO Technical Micro-Sprints (`/solutions/aeo-sprint`)
-- **SKUs**: `SS1MICRO1`–`SS4MICRO4`
-- **Price**: $495 AUD ex. GST per 3-day sprint (half-day units)
+- **SKUs**: `SS1MICRO1`-`SS4MICRO4`
+- **Price**: $495 AUD ex. GST ($544.50 inc. GST) per 3-day sprint (+$250 `ONBOARD` if standalone)
 - **Deliverables**: Rapid modular execution targeting one agreed priority with zero lock-in contracts (schema injection, single-page atomic rewrite, semantic lattice patch, or citation cleanup).
 
-### Four Core Execution Pillars
-- **Pillar SS1: Brand Identity & Schema Architecture** (`SS1MACRO`, `SS1MICRO1`–`SS1MICRO4`): Programmatic LocalBusiness and Organisation schema injection, Service schema mapping, canonical business facts consolidation, and nested JSON-LD validation and repairs.
-- **Pillar SS2: Commercial Answer Architecture** (`SS2MACRO`, `SS2MICRO1`–`SS2MICRO4`): Restructuring priority commercial pages into 90–120 token atomic answer blocks, conversational FAQ extraction and expansion, passage-level structuring, and conversational query alignment.
-- **Pillar SS3: Semantic Lattice & Query Coverage** (`SS3MACRO`, `SS3MICRO1`–`SS3MICRO4`): Building deterministic internal concept lattices, descriptive contextual anchor text routing, concept cluster reinforcement, and orphan node integration.
-- **Pillar SS4: Brand Facts & External Trust Consensus** (`SS4MACRO`, `SS4MICRO1`–`SS4MICRO4`): Hyper-local NAP profile standardisation across top directories, citation cleanup, canonical Brand Facts page deployment, and Apple Maps & Bing Places signal alignment.
+### Fixed-Fee Advisory Sessions & Engineering
+- **`CL-INTAKE`**: Architecture & Discovery Kickoff ($220 ex. GST standalone; $0.00 with `AEO-FND-MACRO` and `AEO-90D-PRGM`).
+- **`CL-REVIEW`**: Sprint Handover & Strategy Debrief ($285 ex. GST standalone; $0.00 with Foundation and Macro Sprints).
+- **`CL-ADV`**: Monthly Advisory Call ($350 ex. GST standalone; $0.00 with Foundation and Macro Sprints).
+- **`HO-ROADMAP`**: Handover Roadmap & Strategic Transition ($155 ex. GST standalone; included in `AEO-90D-PRGM`).
+- **`HOURLY-DEV`**: Hourly Technical Engineering ($220 AUD ex. GST / hr).
 
-### Commercial Governance Rules
-- **60-Day Reversal Window**: 100% of the $995 Blueprint fee is credited back against AEO Foundation or Macro Sprints booked within 60 calendar days.
-- **Onboarding Fee Waiver**: The $250 Technical Onboarding (`ONBOARD`) fee is 100% waived ($0.00) when bundled into Turnkey Foundation or Macro Sprints.
-- **Out-of-Scope Developer Rate**: Standard $220 AUD ex. GST per hour (`HOURLY-DEV`) for custom edge routing, CMS modifications, or bespoke API integration.
-- **Monthly Retainer Cadence**: Governed 30-day sprint cycles ($1,980/month MRR) with zero lock-in contracts.
-- **Intellectual Property Ownership**: Clients own 100% of all schemas, content, and code upon final invoice settlement.
+### Four Core Execution Pillars
+- **Pillar SS1: Brand Identity & Schema Architecture** (`SS1MACRO`, `SS1MICRO1`-`SS1MICRO4`): Programmatic LocalBusiness and Organisation schema injection, Service schema mapping, canonical business facts consolidation, and nested JSON-LD validation and repairs.
+- **Pillar SS2: Commercial Answer Architecture** (`SS2MACRO`, `SS2MICRO1`-`SS2MICRO4`): Restructuring priority commercial pages into 90-120 token atomic answer blocks, conversational FAQ extraction and expansion, passage-level structuring, and conversational query alignment.
+- **Pillar SS3: Semantic Lattice & Query Coverage** (`SS3MACRO`, `SS3MICRO1`-`SS3MICRO4`): Building deterministic internal concept lattices, descriptive contextual anchor text routing, concept cluster reinforcement, and orphan node integration.
+- **Pillar SS4: Brand Facts & External Trust Consensus** (`SS4MACRO`, `SS4MICRO1`-`SS4MICRO4`): Hyper-local NAP profile standardisation across top directories, citation cleanup, canonical Brand Facts page deployment, and Apple Maps & Bing Places signal alignment.
+
+### Commercial Governance Rules (GOV-01 to GOV-05)
+- **60-Day Blueprint Credit (`GOV-01` / `GOV-02`)**: 100% of the $995 Blueprint fee is credited exclusively against the Month 3 invoice of `AEO-90D-PRGM` within 60 calendar days (Month 3 net invoice $985 ex. GST + $98.50 GST per ATO Ruling GSTR 2000/19).
+- **30-Day Micro-Blueprint Credit**: 100% of the $295 `BPMICRO` fee is credited toward `BPSTRAT` or a technical sprint within 30 calendar days.
+- **Onboarding Fee Waiver (`GOV-03`)**: The $250 Technical Onboarding (`ONBOARD`) fee is 100% waived ($0.00) on Blueprint, Macro Sprints, `AEO-FND-MACRO`, and `AEO-90D-PRGM`.
+- **Out-of-Scope Developer Rate**: Standard $220 AUD ex. GST per hour (`HOURLY-DEV`).
+- **Intellectual Property Ownership (`GOV-05`)**: Clients own 100% of all schemas, content, and code outright upon completion.
 ---
 
 # 4. Primary Service Playbook & Node Topologies
