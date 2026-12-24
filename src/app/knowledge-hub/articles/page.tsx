@@ -269,6 +269,25 @@ export default function ArticlesHubPage() {
             ))}
           </div>
 
+          {/* Commercial Implementation Handoff */}
+          <div className="p-6 rounded-2xl bg-zinc-950/80 border border-aeo-cyan/25 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="space-y-1">
+              <h2 className="text-base sm:text-lg font-bold text-white font-soehne-breit">
+                Looking for hands-on Generative Engine Optimisation in Perth or Australia?
+              </h2>
+              <p className="text-xs sm:text-sm text-zinc-300 font-serif">
+                Move from research to implementation with structured entity graphs, location nodes, and verified citation signals.
+              </p>
+            </div>
+            <Link
+              href="/services/geo-marketing"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-aeo-cyan/15 border border-aeo-cyan/40 text-xs font-semibold text-aeo-cyan hover:bg-aeo-cyan hover:text-black transition-colors shrink-0"
+            >
+              <span>Explore Generative Engine Optimisation (GEO) services</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </Link>
+          </div>
+
           {/* Quick Hub Navigation */}
           <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 pt-6 border-t border-white/5">
             <Link href="/knowledge-hub" className="group text-sm font-semibold text-aeo-cyan hover:text-white transition-colors flex items-center gap-1">

@@ -223,7 +223,7 @@ export default function AEOSprintPage() {
                 <span className="text-zinc-600">|</span>
                 <span>Macro Sprints at {formatAudCurrency(macroSku.priceExGst)} / mo</span>
                 <span className="text-zinc-600">|</span>
-                <span>AEO Foundation ({formatAudCurrency(foundationCore.priceExGst)})</span>
+                <span>AEO Foundation: 90-Day Managed Program ($1,980* ex. GST/mo × 3)</span>
               </div>
             </div>
 
@@ -370,7 +370,7 @@ export default function AEOSprintPage() {
                   <span>Multi-Page Implementation Tier</span>
                 </div>
                 <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight font-soehne-breit">
-                  AEO Foundation
+                  AEO Foundation: 90-Day Managed Program
                 </h2>
                 <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed font-serif">
                   For businesses that need connected multi-page improvements. Includes full 4-pillar deployment across structured data, atomic page rewrites, internal linking, and Brand Facts directory citation parity across up to {GOVERNANCE_RULES.turnkeyPageLimit} core pages. Complimentary Technical Onboarding and Setup ({formatAudCurrency(TECHNICAL_SPRINT_CATALOG['ONBOARD'].priceExGst, { includeTaxSuffix: false })} value) included.
@@ -387,11 +387,18 @@ export default function AEOSprintPage() {
 
               <div className="flex flex-col items-start md:items-end justify-between space-y-4 shrink-0 w-full md:w-auto">
                 <div className="text-left md:text-right">
-                  <span className="text-2xl font-extrabold text-cyan-300 font-mono block">
-                    {formatAudCurrency(foundationCore.priceExGst, { includeTaxSuffix: false })}
+                  <span className="text-[11px] font-mono text-purple-300 uppercase tracking-wider block mb-1">
+                    Code: AEO-90D-PRGM
                   </span>
-                  <span className="text-xs text-zinc-400 font-mono">ex. GST | Fixed Turnkey Investment</span>
-                  <span className="text-[11px] text-zinc-400 font-serif block mt-0.5">Four-week structured deployment across up to 10 core pages.</span>
+                  <span className="text-2xl font-extrabold text-cyan-300 font-mono block">
+                    $1,980* ex. GST
+                  </span>
+                  <span className="text-xs text-zinc-300 font-mono block">
+                    ($1,980/mo × 3) | 90 day Commitment
+                  </span>
+                  <span className="text-[11px] text-cyan-400 font-mono block mt-0.5">
+                    ($4,945 Net after -$995 BP Credit)
+                  </span>
                 </div>
                 <button
                   type="button"
@@ -578,7 +585,7 @@ export default function AEOSprintPage() {
                       <option value="structure">SS3: Semantic Lattice ({formatAudCurrency(microSku.priceExGst)})</option>
                       <option value="authority">SS4: Brand Facts & Citations ({formatAudCurrency(microSku.priceExGst)})</option>
                       <option value="macro-sprints">Governed Macro Sprints ({formatAudCurrency(macroSku.priceExGst)} / mo)</option>
-                      <option value="foundation">AEO Foundation ({formatAudCurrency(foundationCore.priceExGst)})</option>
+                      <option value="foundation">AEO Foundation: 90-Day Managed Program ($1,980* ex. GST/mo × 3 | $4,945 Net after -$995 BP Credit)</option>
                       <option value="unsure">Not sure yet - Help me decide</option>
                     </select>
                   </div>

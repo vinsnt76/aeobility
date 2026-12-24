@@ -6,7 +6,6 @@ import {
   TECHNICAL_SPRINT_CATALOG,
   GOVERNANCE_RULES,
   calculateNetBalance,
-  calculateIncGst,
   formatAudCurrency,
 } from '@/lib/pricing';
 
@@ -20,9 +19,7 @@ export function BlueprintCreditToggle() {
   const macroSprint = TECHNICAL_SPRINT_CATALOG['SS1MACRO'];
 
   const prgmNetExGst = calculateNetBalance(prgm90d.priceExGst, hasBlueprintCredit);
-  const prgmNetIncGst = calculateIncGst(prgmNetExGst);
   const month3NetExGst = hasBlueprintCredit ? (prgm90d.month3NetInvoiceExGst ?? 985) : 1980;
-  const month3NetGst = Math.round(month3NetExGst * GOVERNANCE_RULES.gstRate * 100) / 100;
 
   const bpNetExGst = hasMicroCredit
     ? Math.max(0, bpStrat.priceExGst - GOVERNANCE_RULES.microUpgradeCreditAmountExGst)
@@ -34,7 +31,7 @@ export function BlueprintCreditToggle() {
         <div className="space-y-1">
           <div className="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-[#5CEEFF]">
             <Calculator className="w-4 h-4" />
-            <span>Live Credit &amp; Net GST Calculator (ATO GSTR 2000/19)</span>
+            <span>Live Blueprint &amp; Upgrade Credit Calculator (AUD ex. GST)</span>
           </div>
           <h3 className="text-lg sm:text-xl font-bold text-white font-soehne-breit">
             See How Blueprint &amp; Micro-Blueprint Credits Apply
@@ -87,10 +84,10 @@ export function BlueprintCreditToggle() {
             <span className="text-[11px] font-normal text-zinc-300">ex. GST</span>
           </div>
           <p className="text-[11px] text-zinc-300 font-mono">
-            Total inc. GST: {formatAudCurrency(prgmNetIncGst, { includeTaxSuffix: false, roundToZero: false })}
+            $1,980/mo × 3 · 90 day Commitment
           </p>
           <p className="text-[11px] text-zinc-300 font-serif leading-relaxed pt-1 border-t border-white/10">
-            Month 3 net invoice: <strong className="text-white">${month3NetExGst} ex. GST</strong> (+ ${month3NetGst.toFixed(2)} GST). Includes $1,105 complimentary setup &amp; advisory sessions ($0.00).
+            Month 3 net invoice: <strong className="text-white">${month3NetExGst} ex. GST</strong>. Includes $1,105 complimentary setup &amp; advisory sessions ($0.00).
           </p>
         </div>
 
@@ -109,9 +106,6 @@ export function BlueprintCreditToggle() {
             {formatAudCurrency(fndMacro.priceExGst, { includeTaxSuffix: false })}{' '}
             <span className="text-[11px] font-normal text-zinc-300">ex. GST</span>
           </div>
-          <p className="text-[11px] text-zinc-300 font-mono">
-            Total inc. GST: {formatAudCurrency(fndMacro.priceIncGst, { includeTaxSuffix: false })}
-          </p>
           <p className="text-[11px] text-zinc-300 font-serif leading-relaxed pt-1 border-t border-white/10">
             One-time 4-week turnkey deployment across 10 pages. Includes $1,105 complimentary sessions ($0.00). Excluded from 60-day Blueprint credit.
           </p>
@@ -144,7 +138,7 @@ export function BlueprintCreditToggle() {
       <div className="flex items-start gap-2.5 text-[11px] text-zinc-300 font-serif pt-2 border-t border-white/10">
         <ShieldCheck className="w-4 h-4 text-[#5CEEFF] shrink-0 mt-0.5" />
         <span>
-          <strong className="text-white font-sans">Commercial Governance (GOV-01 to GOV-05):</strong> 100% client IP ownership on all custom code and schema. The 60-day $995 Strategic Blueprint credit applies exclusively to AEO-90D-PRGM Month 3, with 10% GST calculated strictly on the net balance due ($985 ex. GST = $98.50 GST).
+          <strong className="text-white font-sans">Commercial Governance (GOV-01 to GOV-05):</strong> All prices are quoted in AUD exclusive of GST. 100% client IP ownership on all custom code and schema. The 60-day $995 Strategic Blueprint credit applies exclusively to AEO-90D-PRGM Month 3 ($985 ex. GST net invoice).
         </span>
       </div>
     </div>

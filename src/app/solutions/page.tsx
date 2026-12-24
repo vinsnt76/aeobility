@@ -483,7 +483,7 @@ export default function SolutionsPage() {
               <SkuPricingTable
                 onSelectSku={(skuCode) => selectSprintForForm(skuCode)}
                 title="Master Technical Sprint & Service Catalogue (SSOT)"
-                subtitle="Every billable SKU, delivery SLA, AUD price (ex. & inc. GST), complimentary session bundle ($1,105 on Foundation / $885 on Macro), and credit eligibility rule."
+                subtitle="Every billable SKU, delivery SLA, AUD price (ex. GST), complimentary session bundle ($1,105 on Foundation / $885 on Macro), and credit eligibility rule."
               />
             </div>
 

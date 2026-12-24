@@ -35,8 +35,8 @@ interface SkuPricingTableProps {
 export function SkuPricingTable({
   skuCodes = DEFAULT_MASTER_SKU_ORDER,
   title = 'Master Technical Sprint & Service Catalogue (AUD)',
-  subtitle = 'Single Source of Truth (SSOT) pricing reconciled to Australian GST and commercial governance rules. All figures in AUD.',
-  showIncGst = true,
+  subtitle = 'Single Source of Truth (SSOT) pricing reconciled to commercial governance rules. All figures in AUD ex. GST.',
+  showIncGst = false,
   onSelectSku,
 }: SkuPricingTableProps) {
   const rows: SprintSKU[] = skuCodes

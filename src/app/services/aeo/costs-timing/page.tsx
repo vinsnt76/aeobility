@@ -599,7 +599,7 @@ export default function AEOPricingPage() {
           <BlueprintCreditToggle />
           <SkuPricingTable
             title="Master Technical Sprint & Service Catalogue (AUD)"
-            subtitle="Complete reconciled SKU table (ex. & inc. GST), delivery SLAs, complimentary session bundles, and credit policies."
+            subtitle="Complete reconciled SKU table (AUD ex. GST), delivery SLAs, complimentary session bundles, and credit policies."
           />
         </section>
 

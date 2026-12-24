@@ -16,14 +16,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: "SEO Specialist Perth | Freelance AEO Consultant | AEObility",
-  description: "Perth SEO specialist & freelance AEO consultant engineering local semantic search frameworks. If I can fix it straight away, no charge.",
+  title: "Perth Technical AEO & Local-Entity Implementation | AEObility",
+  description: "Technical Answer Engine Optimisation (AEO) and local-entity schema implementation for Perth and Western Australian businesses. Fixed-scope sprints, zero lock-in.",
   alternates: {
     canonical: "https://aeobility.com.au/services/perth/seo-specialist",
   },
   openGraph: {
-    title: "SEO Specialist Perth | Freelance AEO Consultant | AEObility",
-    description: "Perth SEO specialist & freelance AEO consultant engineering local semantic search frameworks. If I can fix it straight away, no charge.",
+    title: "Perth Technical AEO & Local-Entity Implementation | AEObility",
+    description: "Technical Answer Engine Optimisation (AEO) and local-entity schema implementation for Perth and Western Australian businesses. Fixed-scope sprints, zero lock-in.",
     url: "https://aeobility.com.au/services/perth/seo-specialist",
     siteName: "AEObility",
     locale: "en_AU",
@@ -33,23 +33,23 @@ export const metadata: Metadata = {
         url: "https://aeobility.com.au/images/about/Profile-Picture-Vinnie.png",
         width: 1200,
         height: 800,
-        alt: "Vince Baker - Lead Freelance SEO & AEO Specialist in Perth, Western Australia.",
+        alt: "Vince Baker - Perth Technical AEO and Local-Entity Implementation Specialist at AEObility.",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "SEO Specialist Perth | Freelance AEO Consultant | AEObility",
-    description: "Perth SEO specialist & freelance AEO consultant engineering local semantic search frameworks. If I can fix it straight away, no charge.",
+    title: "Perth Technical AEO & Local-Entity Implementation | AEObility",
+    description: "Technical Answer Engine Optimisation (AEO) and local-entity schema implementation for Perth and Western Australian businesses.",
     images: ["https://aeobility.com.au/images/about/Profile-Picture-Vinnie.png"],
   },
   keywords: [
-    "seo specialist perth",
+    "technical aeo perth",
+    "local entity implementation perth",
+    "perth schema markup implementation",
     "generative engine optimisation perth",
-    "aeo agency perth",
-    "freelance seo specialist perth",
-    "local seo perth",
-    "aeo specialist perth"
+    "aeo implementation wa",
+    "local entity architecture perth"
   ]
 };
 
@@ -162,19 +162,19 @@ export default function PerthSeoSpecialistPage() {
           <section className="text-center max-w-4xl mx-auto space-y-6">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs text-aeo-cyan font-mono font-medium">
               <MapPin className="w-4 h-4 text-aeo-cyan" />
-              <span>Perth Local SEO &amp; AEO Specialist</span>
+              <span>Perth Technical AEO &amp; Local-Entity Architecture</span>
             </div>
 
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight font-soehne-breit">
-              Perth SEO Specialist &amp; <span className="text-gradient-aeo">Freelance AEO Consultant</span>
+              Perth Technical AEO &amp; <span className="text-gradient-aeo">Local-Entity Implementation</span>
             </h1>
 
             <p className="text-lg sm:text-xl text-cyan-300 font-semibold max-w-3xl mx-auto font-soehne-breit">
-              Engineering local search visibility, technical website audits, and AI search entity architecture for Western Australian businesses.
+              Engineering local entity graphs, JSON-LD schema architecture, and verified citation signals for Western Australian businesses.
             </p>
 
             <p className="text-base text-zinc-300 font-serif leading-relaxed max-w-3xl mx-auto">
-              Moving beyond legacy keyword stuffing. Vince Baker delivers structured local SEO, Schema.org microdata, and Generative Engine Optimisation (GEO) to help Perth businesses dominate Google Maps, local search results, and AI answer platforms.
+              This implementation hub covers hands-on Schema.org microdata, suburb entity nodes, and Generative Engine Optimisation (GEO) deployments across Perth and WA. Looking for direct 1-on-1 advisory? Work with our <Link href="/about/freelance-seo-consultant-perth" className="text-aeo-cyan hover:underline">Perth freelance SEO consultant</Link>.
             </p>
 
             {/* Suburb Cluster Badges */}
@@ -252,8 +252,8 @@ export default function PerthSeoSpecialistPage() {
           {/* Core Services Section */}
           <section className="space-y-6 border-t border-white/10 pt-12">
             <div className="space-y-2">
-              <h2 className="text-2xl sm:text-3xl font-bold text-white font-soehne-breit">Perth Local SEO &amp; AEO Deliverables</h2>
-              <p className="text-xs sm:text-sm text-zinc-400 font-serif">Fixed-scope implementations focused on local map packs and AI citation readiness.</p>
+              <h2 className="text-2xl sm:text-3xl font-bold text-white font-soehne-breit">Perth Technical AEO &amp; Local-Entity Deliverables</h2>
+              <p className="text-xs sm:text-sm text-zinc-400 font-serif">Fixed-scope schema, entity-graph, and citation-readiness implementations for WA businesses.</p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">

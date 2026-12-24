@@ -541,7 +541,7 @@ export default function AISearchMarketingPage() {
             </div>
             <div className="flex flex-wrap items-center justify-center gap-3">
               <Link href="/services/ai-search-marketing/perth" className="px-4 py-2 rounded-xl bg-white/5 border border-white/10 hover:border-cyan-400 text-xs font-medium text-zinc-300 hover:text-white transition">
-                Perth AI Search
+                AI search optimisation Perth
               </Link>
               <Link href="/services/ai-search-marketing/sydney" className="px-4 py-2 rounded-xl bg-white/5 border border-white/10 hover:border-cyan-400 text-xs font-medium text-zinc-300 hover:text-white transition">
                 Sydney AI Search
