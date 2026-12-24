@@ -8,6 +8,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import { HUB_SUBNAV_MAPS } from '@/components/navigation/NavData';
+import { BRAND_FACTS } from '@/lib/brandFacts';
 import { 
   Wrench, 
   Search, 
@@ -159,15 +160,15 @@ export default function AiSeoToolsPage() {
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": "-31.9523",
-          "longitude": "115.8613"
+          "latitude": String(BRAND_FACTS.principalPlaceOfBusiness.geo.latitude),
+          "longitude": String(BRAND_FACTS.principalPlaceOfBusiness.geo.longitude)
         },
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Perth",
+          "addressLocality": BRAND_FACTS.principalPlaceOfBusiness.locality,
           "addressRegion": "WA",
-          "postalCode": "6000",
-          "addressCountry": "AU"
+          "postalCode": BRAND_FACTS.principalPlaceOfBusiness.postalCode,
+          "addressCountry": BRAND_FACTS.principalPlaceOfBusiness.country
         },
         "areaServed": [
           {

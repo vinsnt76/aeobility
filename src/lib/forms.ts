@@ -252,7 +252,7 @@ export const Forms = {
                       Ready to bridge your AI visibility gaps?
                     </h4>
                     <p style="color: #94a3b8; font-size: 12px; margin: 0 0 18px 0;">
-                      10-business-day fixed-scope setup &bull; 100% credited to future sprints &bull; Zero lock-in
+                      5-business-day fixed-scope setup &bull; 100% credited to future sprints &bull; Zero lock-in
                     </p>
 
                     <!-- Primary CTA -->
@@ -264,7 +264,7 @@ export const Forms = {
 
                     <!-- Secondary CTA -->
                     <div>
-                      <a href="https://aeobility.com.au/booking" style="background-color: #1e293b; color: #e2e8f0; border: 1px solid #334155; padding: 11px 24px; text-decoration: none; font-weight: 600; border-radius: 8px; display: inline-block; font-size: 12px;">
+                      <a href="https://aeobility.com.au/book" style="background-color: #1e293b; color: #e2e8f0; border: 1px solid #334155; padding: 11px 24px; text-decoration: none; font-weight: 600; border-radius: 8px; display: inline-block; font-size: 12px;">
                         Schedule Call to Discuss Results &rarr;
                       </a>
                     </div>

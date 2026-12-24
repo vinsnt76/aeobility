@@ -6,6 +6,7 @@ import { Metadata } from 'next';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import SubNavPills from '@/components/navigation/SubNavPills';
 import { HUB_SUBNAV_MAPS } from '@/components/navigation/NavData';
+import { BRAND_FACTS } from '@/lib/brandFacts';
 
 export const metadata: Metadata = {
   title: "Contact & Technical AEO Support | AEObility Perth WA",
@@ -53,15 +54,15 @@ export default function ContactPage() {
         ],
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Perth",
-          "addressRegion": "Western Australia",
-          "postalCode": "6000",
+          "addressLocality": BRAND_FACTS.principalPlaceOfBusiness.locality,
+          "addressRegion": BRAND_FACTS.principalPlaceOfBusiness.region,
+          "postalCode": BRAND_FACTS.principalPlaceOfBusiness.postalCode,
           "addressCountry": "Australia"
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": -31.9505,
-          "longitude": 115.8605
+          "latitude": BRAND_FACTS.principalPlaceOfBusiness.geo.latitude,
+          "longitude": BRAND_FACTS.principalPlaceOfBusiness.geo.longitude
         },
         "openingHoursSpecification": {
           "@type": "OpeningHoursSpecification",

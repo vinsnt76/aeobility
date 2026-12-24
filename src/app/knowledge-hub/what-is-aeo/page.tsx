@@ -9,6 +9,7 @@ import Footer from '@/components/Footer';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import SubNavPills from '@/components/navigation/SubNavPills';
 import { HUB_SUBNAV_MAPS } from '@/components/navigation/NavData';
+import { BRAND_FACTS } from '@/lib/brandFacts';
 import { 
   BookOpen, 
   HelpCircle, 
@@ -190,14 +191,15 @@ export default function WhatIsAeoPage() {
           "name": "Perth, Western Australia, Australia",
           "address": {
             "@type": "PostalAddress",
-            "addressLocality": "Perth",
-            "addressRegion": "Western Australia",
+            "addressLocality": BRAND_FACTS.principalPlaceOfBusiness.locality,
+            "addressRegion": BRAND_FACTS.principalPlaceOfBusiness.region,
+            "postalCode": BRAND_FACTS.principalPlaceOfBusiness.postalCode,
             "addressCountry": "Australia"
           },
           "geo": {
             "@type": "GeoCoordinates",
-            "latitude": -31.9505,
-            "longitude": 115.8605
+            "latitude": BRAND_FACTS.principalPlaceOfBusiness.geo.latitude,
+            "longitude": BRAND_FACTS.principalPlaceOfBusiness.geo.longitude
           }
         },
         "fileFormat": "image/webp",

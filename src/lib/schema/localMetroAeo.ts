@@ -3,6 +3,8 @@
  * Path: src/lib/schema/localMetroAeo.ts
  */
 
+import { BRAND_FACTS } from '@/lib/brandFacts';
+
 export interface FaqItem {
   question: string;
   answer: string;
@@ -34,9 +36,9 @@ export const METRO_CONFIGS: Record<string, LocalMetroConfig> = {
     city: "Perth",
     state: "WA",
     stateFull: "Western Australia",
-    postcode: "6000",
-    latitude: -31.9505,
-    longitude: 115.8605,
+    postcode: BRAND_FACTS.principalPlaceOfBusiness.postalCode,
+    latitude: BRAND_FACTS.principalPlaceOfBusiness.geo.latitude,
+    longitude: BRAND_FACTS.principalPlaceOfBusiness.geo.longitude,
     slug: "perth",
     wikiUrl: "https://en.wikipedia.org/wiki/Perth",
     wikidata: "https://www.wikidata.org/wiki/Q3183",

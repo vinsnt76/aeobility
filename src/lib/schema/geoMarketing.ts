@@ -2,6 +2,8 @@
  * AEObility Canonical GEO Marketing Schema.org Graph Builder
  * Path: src/lib/schema/geoMarketing.ts
  */
+import { BRAND_FACTS } from '@/lib/brandFacts';
+
 export interface FaqItem {
   question: string;
   answer: string;
@@ -96,15 +98,15 @@ export const getGeoMarketingSchemaGraph = (faqs?: FaqItem[]) => {
       "telephone": "+61480286282",
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Perth",
-        "addressRegion": "Western Australia",
-        "postalCode": "6000",
-        "addressCountry": "AU"
+        "addressLocality": BRAND_FACTS.principalPlaceOfBusiness.locality,
+        "addressRegion": BRAND_FACTS.principalPlaceOfBusiness.region,
+        "postalCode": BRAND_FACTS.principalPlaceOfBusiness.postalCode,
+        "addressCountry": BRAND_FACTS.principalPlaceOfBusiness.country
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": -31.9505,
-        "longitude": 115.8605
+        "latitude": BRAND_FACTS.principalPlaceOfBusiness.geo.latitude,
+        "longitude": BRAND_FACTS.principalPlaceOfBusiness.geo.longitude
       },
       "openingHoursSpecification": [
         {

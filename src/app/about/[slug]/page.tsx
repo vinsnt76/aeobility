@@ -12,6 +12,7 @@ import { roleConfigs } from '../config';
 import { notFound } from 'next/navigation';
 
 import QuoteFormSection from '@/components/QuoteFormSection';
+import { BRAND_FACTS } from '@/lib/brandFacts';
 
 interface PageProps {
   params: Promise<{
@@ -126,15 +127,15 @@ export default async function Page({ params }: PageProps) {
         },
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Perth",
+          "addressLocality": BRAND_FACTS.principalPlaceOfBusiness.locality,
           "addressRegion": "WA",
-          "postalCode": "6000",
-          "addressCountry": "AU"
+          "postalCode": BRAND_FACTS.principalPlaceOfBusiness.postalCode,
+          "addressCountry": BRAND_FACTS.principalPlaceOfBusiness.country
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": -31.9505,
-          "longitude": 115.8605
+          "latitude": BRAND_FACTS.principalPlaceOfBusiness.geo.latitude,
+          "longitude": BRAND_FACTS.principalPlaceOfBusiness.geo.longitude
         },
         "areaServed": [
           {

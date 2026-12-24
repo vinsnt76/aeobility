@@ -7,6 +7,7 @@ import Footer from '@/components/Footer';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import SubNavPills from '@/components/navigation/SubNavPills';
 import { HUB_SUBNAV_MAPS } from '@/components/navigation/NavData';
+import { BRAND_FACTS } from '@/lib/brandFacts';
 import { 
   MapPin, 
   Search, 
@@ -83,15 +84,15 @@ export default function PerthSeoSpecialistPage() {
         "priceRange": "$$$",
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Perth",
+          "addressLocality": BRAND_FACTS.principalPlaceOfBusiness.locality,
           "addressRegion": "WA",
-          "postalCode": "6000",
-          "addressCountry": "AU"
+          "postalCode": BRAND_FACTS.principalPlaceOfBusiness.postalCode,
+          "addressCountry": BRAND_FACTS.principalPlaceOfBusiness.country
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": -31.9505,
-          "longitude": 115.8605
+          "latitude": BRAND_FACTS.principalPlaceOfBusiness.geo.latitude,
+          "longitude": BRAND_FACTS.principalPlaceOfBusiness.geo.longitude
         },
         "areaServed": [
           { "@type": "City", "name": "Perth, WA" },

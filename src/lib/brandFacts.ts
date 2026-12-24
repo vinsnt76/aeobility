@@ -36,7 +36,11 @@ export const BRAND_FACTS = {
     locality: "Dianella",
     region: "Western Australia",
     postalCode: "6059",
-    country: "AU"
+    country: "AU",
+    geo: {
+      latitude: -31.8900,
+      longitude: 115.8690
+    }
   },
   holder: {
     name: "Vincent Anthony Baker",
@@ -1206,15 +1210,15 @@ export const PUBLIC_SCHEMA_GRAPH = {
       },
       address: {
         '@type': 'PostalAddress',
-        addressLocality: 'Perth',
-        addressRegion: 'Western Australia',
-        postalCode: '6000',
-        addressCountry: 'AU'
+        addressLocality: BRAND_FACTS.principalPlaceOfBusiness.locality,
+        addressRegion: BRAND_FACTS.principalPlaceOfBusiness.region,
+        postalCode: BRAND_FACTS.principalPlaceOfBusiness.postalCode,
+        addressCountry: BRAND_FACTS.principalPlaceOfBusiness.country
       },
       geo: {
         '@type': 'GeoCoordinates',
-        latitude: -31.9505,
-        longitude: 115.8605
+        latitude: BRAND_FACTS.principalPlaceOfBusiness.geo.latitude,
+        longitude: BRAND_FACTS.principalPlaceOfBusiness.geo.longitude
       },
       openingHoursSpecification: [
         {

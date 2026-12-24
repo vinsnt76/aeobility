@@ -472,6 +472,9 @@ export default function PerthAISearchMarketingPage() {
               <Link href="/services/ai-search-marketing/adelaide" className="px-4 py-2 rounded-xl bg-white/5 border border-white/10 hover:border-cyan-400 text-xs font-medium text-zinc-300 hover:text-white transition">
                 Adelaide AI Search
               </Link>
+              <Link href="/about/freelance-ai-consultant-perth" className="px-4 py-2 rounded-xl bg-cyan-950/60 border border-cyan-500/40 hover:border-cyan-300 text-xs font-semibold text-cyan-300 hover:text-white transition">
+                Freelance AI Consultant Perth
+              </Link>
             </div>
           </section>
 
