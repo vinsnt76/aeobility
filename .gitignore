@@ -53,4 +53,5 @@ scratch/
 scripts/keys/
 scripts/gsc/
 benchmark_run_*.json
+reports/
 
