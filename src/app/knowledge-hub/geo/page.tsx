@@ -211,18 +211,18 @@ export default function GEOKnowledgeNodePage() {
         },
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Perth",
+          "addressLocality": "Dianella",
           "addressRegion": "WA",
-          "postalCode": "6000",
+          "postalCode": "6059",
           "addressCountry": "AU"
         },
         "location": {
           "@type": "Place",
-          "name": "AEObility Perth HQ",
+          "name": "AEObility Perth HQ (Dianella)",
           "geo": {
             "@type": "GeoCoordinates",
-            "latitude": -31.9505,
-            "longitude": 115.8605
+            "latitude": -31.8900,
+            "longitude": 115.8690
           }
         }
       },
@@ -238,11 +238,11 @@ export default function GEOKnowledgeNodePage() {
         "contentUrl": "https://aeobility.com.au/images/knowledge-hub/fix-local-discovery-with-geo-seo_AEObility.webp",
         "contentLocation": {
           "@type": "Place",
-          "name": "Perth, Western Australia",
+          "name": "Dianella, Perth, Western Australia",
           "geo": {
             "@type": "GeoCoordinates",
-            "latitude": -31.9505,
-            "longitude": 115.8605
+            "latitude": -31.8900,
+            "longitude": 115.8690
           }
         },
         "fileFormat": "image/webp",
@@ -296,17 +296,20 @@ export default function GEOKnowledgeNodePage() {
         "@id": "https://aeobility.com.au/#local",
         "name": "AEObility",
         "url": "https://aeobility.com.au",
+        "parentOrganization": {
+          "@id": "https://aeobility.com.au/#organization"
+        },
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Perth",
+          "addressLocality": "Dianella",
           "addressRegion": "WA",
-          "postalCode": "6000",
+          "postalCode": "6059",
           "addressCountry": "AU"
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": -31.9505,
-          "longitude": 115.8605
+          "latitude": -31.8900,
+          "longitude": 115.8690
         },
         "areaServed": [
           {
@@ -324,29 +327,57 @@ export default function GEOKnowledgeNodePage() {
 
   const jsonLdExample = `{
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "@id": "https://aeobility.com.au/#organization",
-  "name": "AEObility",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Perth",
-    "addressRegion": "WA",
-    "postalCode": "6000",
-    "addressCountry": "AU"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "-31.9505",
-    "longitude": "115.8605"
-  },
-  "areaServed": [
+  "@graph": [
     {
-      "@type": "AdministrativeArea",
-      "name": "Perth Metropolitan Area"
+      "@type": "LocalBusiness",
+      "@id": "https://aeobility.com.au/#organization",
+      "name": "AEObility",
+      "url": "https://aeobility.com.au/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dianella",
+        "addressRegion": "WA",
+        "postalCode": "6059",
+        "addressCountry": "AU"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -31.8900,
+        "longitude": 115.8690
+      },
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "Perth Metropolitan Area"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Western Australia"
+        }
+      ],
+      "sameAs": [
+        "https://abr.business.gov.au/ABN/View?id=61029803255",
+        "https://www.linkedin.com/company/aeobility"
+      ]
     },
     {
-      "@type": "AdministrativeArea",
-      "name": "Western Australia"
+      "@type": "Service",
+      "@id": "https://aeobility.com.au/services/geo-marketing#service",
+      "name": "Generative Engine Optimisation (GEO) Services",
+      "serviceType": "Generative Engine Optimisation",
+      "provider": {
+        "@id": "https://aeobility.com.au/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "Perth Metropolitan Area"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Western Australia"
+        }
+      ]
     }
   ]
 }`;
@@ -444,10 +475,10 @@ export default function GEOKnowledgeNodePage() {
               className="atomic-answer-block relative isolate overflow-hidden p-6 bg-slate-900/60 backdrop-blur-xl border border-white/10 border-l-4 border-l-[#00E5FF] rounded-2xl space-y-3 shadow-2xl"
             >
               <h2 className="font-display text-2xl font-bold text-white">
-                GEO vs Local &amp; Geolocation SEO: What Is the Difference?
+                When Does a Local Business Need GEO Instead of Just Local SEO?
               </h2>
-              <p className="font-sans text-base text-slate-300 leading-relaxed">
-                <strong>Generative Engine Optimisation (GEO)</strong> is distinct from traditional local or geolocation SEO. Local SEO optimises Google Business Profile pins, suburb keywords, and proximity signals to rank in Google Maps and classic ten-blue-link results. GEO structures your business facts, service boundaries, and credentials into connected machine-readable graphs so Google AI Overviews, ChatGPT, and Perplexity verify and recommend your brand.
+              <p className="font-sans text-base text-slate-200 leading-relaxed">
+                Your business needs <strong>Generative Engine Optimisation (GEO)</strong> when Google Maps rankings alone stop bringing leads because buyers are asking ChatGPT, Perplexity, and Google AI Overviews who to hire. Traditional local SEO optimises Google Business Profile pins and suburb keywords for classic ten-blue-link results, while GEO structures your business facts, service boundaries, and credentials into connected machine-readable graphs so AI search engines verify and recommend your brand first.
               </p>
             </section>
 
@@ -518,7 +549,7 @@ export default function GEOKnowledgeNodePage() {
                 <span>Conceptual Sequence &amp; Empirical Case Evidence</span>
               </div>
               <p className="text-xs sm:text-sm text-white/90 font-light leading-relaxed">
-                <strong>GEO verifies who and where a local business is.</strong> AEO helps shape the concise, evidence-backed content that answer engines can retrieve and present when responding to a user’s question. Explore our <Link href="/services/aeo/definition" className="text-aeo-cyan hover:underline font-semibold">AEO Definition &amp; Concepts Guide</Link>, <Link href="/knowledge-hub/aeo" className="text-aeo-cyan hover:underline font-semibold">AEO Core Principles</Link>, <Link href="/services/geo-marketing" className="text-aeo-cyan hover:underline font-semibold">GEO Marketing Services</Link>, and <Link href="/services/perth/seo-specialist" className="text-aeo-cyan hover:underline font-semibold">Perth Local SEO Specialist</Link> hub, alongside our <Link href="/knowledge-hub/case-studies/baby-bento" className="text-aeo-cyan hover:underline font-semibold">Baby Bento Case Study</Link> for answer-focused content structure, question coverage, and empirical retrieval proof.
+                <strong>GEO verifies who and where a local business is.</strong> AEO helps shape the concise, evidence-backed content that answer engines can retrieve and present when responding to a user’s question. Explore our <Link href="/services/aeo/definition" className="text-aeo-cyan hover:underline font-semibold">AEO Definition &amp; Concepts Guide</Link>, <Link href="/knowledge-hub/aeo" className="text-aeo-cyan hover:underline font-semibold">AEO Core Principles</Link>, <Link href="/services/ai-search-marketing/perth" className="text-aeo-cyan hover:underline font-semibold">AI search optimisation Perth</Link>, <Link href="/services/geo-marketing" className="text-aeo-cyan hover:underline font-semibold">GEO Marketing Services</Link>, and <Link href="/services/perth/seo-specialist" className="text-aeo-cyan hover:underline font-semibold">Perth Local SEO Specialist</Link> hub, alongside our <Link href="/knowledge-hub/case-studies/baby-bento" className="text-aeo-cyan hover:underline font-semibold">Baby Bento Case Study</Link> for answer-focused content structure, question coverage, and empirical retrieval proof.
               </p>
             </div>
 
@@ -688,6 +719,19 @@ export default function GEOKnowledgeNodePage() {
               </table>
             </div>
 
+            {/* Verified Perth Local Proof Mini-Case Callout */}
+            <div className="my-6 rounded-xl border border-emerald-500/30 bg-emerald-950/20 p-5 space-y-2">
+              <div className="text-xs font-mono uppercase tracking-wider text-emerald-400 font-bold">
+                Verified Perth Benchmark Evidence (78-Day Rollout)
+              </div>
+              <p className="text-xs sm:text-sm text-slate-200 font-sans leading-relaxed">
+                On a fresh Australian domain with zero legacy backlinks, deploying connected `@id` entity schema and structured service boundaries achieved Page 1 positions across 75,000 Perth and national impressions within 78 days: position 9.0 for <code className="text-emerald-300 font-mono">aeo services perth</code> (58,000 impressions) and position 4.0 for <code className="text-emerald-300 font-mono">aeo seo australia</code> (17,000 impressions), alongside 1,052 AI citations on our query fan-out guide.{' '}
+                <Link href="/knowledge-hub/case-studies/aeo-geo-blueprint-90-days" className="text-aeo-cyan hover:underline font-semibold">
+                  Read the full 90-Day Perth Case Study &rarr;
+                </Link>
+              </p>
+            </div>
+
             {/* Commercial Conversion Corridor CTA Block */}
             <div className="my-8 rounded-xl border border-purple-500/30 bg-slate-900/80 p-6 backdrop-blur-md">
               <span className="font-mono text-xs uppercase tracking-widest text-[#00E5FF]">
@@ -848,7 +892,7 @@ export default function GEOKnowledgeNodePage() {
                 <span>Valid GEO Microdata Blueprint</span>
               </h3>
               <p className="text-xs sm:text-sm text-white/70 font-light leading-relaxed">
-                Add this <code className="text-aeo-cyan font-mono">LocalBusiness</code> JSON-LD as a script block in the page <code className="text-aeo-cyan font-mono">&lt;head&gt;</code> or body, and customise it to match visible, canonical business facts:
+                Add this connected <code className="text-aeo-cyan font-mono">@graph</code> JSON-LD (separating <code className="text-aeo-cyan font-mono">LocalBusiness</code> and <code className="text-aeo-cyan font-mono">Service</code> via <code className="text-aeo-cyan font-mono">@id</code>) in the page <code className="text-aeo-cyan font-mono">&lt;head&gt;</code> or body, and customise it to match your visible, canonical business facts:
               </p>
 
               <details className="group border border-white/10 rounded-2xl bg-slate-900/60 backdrop-blur-xl overflow-hidden transition-all duration-200" open>
