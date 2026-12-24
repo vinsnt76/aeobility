@@ -1,6 +1,7 @@
 "use client";
 
 import React from 'react';
+import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
 import { RoleConfig } from '@/app/about/config';
@@ -80,6 +81,9 @@ const Welcome: React.FC<WelcomeProps> = ({ config }) => {
             <p className="text-lg md:text-xl text-gray-600 dark:text-gray-400 leading-relaxed font-medium">
               {config?.hero.description || 'Delivering modern, scalable, technical solutions.'}
             </p>
+            <p className="text-xs sm:text-sm font-mono text-aeo-cyan">
+              Perth, WA availability · Fixed-scope sprints · 5-business-day Blueprint SLA
+            </p>
           </motion.div>
 
           <motion.div
@@ -88,19 +92,18 @@ const Welcome: React.FC<WelcomeProps> = ({ config }) => {
             transition={{ duration: 0.6, delay: 0.2, ease: "easeOut" }}
             className="flex flex-wrap items-center justify-center md:justify-start gap-4"
           >
+            <Link
+              href="/book"
+              className="bg-gradient-to-r from-aeo-cyan to-aeo-purple text-black px-8 py-4 rounded-2xl font-bold shadow-xl shadow-aeo-cyan/20 hover:scale-[1.02] transition-all duration-300 inline-flex items-center justify-center"
+            >
+              Book 15-Min Clarity Call
+            </Link>
             <button 
               type="button"
               onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}
-              className="bg-gradient-to-r from-aeo-cyan to-aeo-purple text-black px-8 py-4 rounded-2xl font-bold shadow-xl shadow-aeo-cyan/20 hover:scale-[1.02] transition-all duration-300"
+              className="px-8 py-4 rounded-2xl font-bold border-2 border-gray-200 dark:border-gray-800 text-white hover:bg-white/10 transition-all duration-300 cursor-pointer"
             >
               Explore Capabilities
-            </button>
-            <button 
-              type="button"
-              onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-              className="px-8 py-4 rounded-2xl font-bold border-2 border-gray-200 dark:border-gray-800 text-white hover:bg-white/10 transition-all duration-300"
-            >
-              Get In Touch
             </button>
           </motion.div>
           

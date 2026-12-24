@@ -387,13 +387,17 @@ export default function AiSeoToolsPage() {
               </p>
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 rounded-xl bg-cyan-950/30 border border-cyan-500/30">
                 <p className="text-xs sm:text-sm text-slate-200 font-medium">
-                  Test your FAQ schema, snippet structure, and live AI citation readiness in 30 seconds.
+                  Before paying for another SEO tool, test what Google AI Overviews, ChatGPT, and Perplexity actually see on your site - run the{' '}
+                  <Link href="/diagnostic" className="text-aeo-cyan underline font-semibold hover:text-cyan-300">
+                    Free 60-Second AI Visibility Scan
+                  </Link>
+                  .
                 </p>
                 <Link
                   href="/diagnostic"
-                  className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-[#00E5FF] hover:bg-cyan-300 text-slate-950 font-bold text-xs sm:text-sm whitespace-nowrap transition-colors shadow-[0_0_15px_rgba(0,229,255,0.3)]"
+                  className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-[#00E5FF] hover:bg-cyan-300 text-slate-950 font-bold text-xs sm:text-sm whitespace-nowrap transition-colors shadow-[0_0_15px_rgba(0,229,255,0.3)] shrink-0"
                 >
-                  <span>Run Free AI Search Diagnostic</span>
+                  <span>Free 60-Second AI Visibility Scan</span>
                   <ArrowRight className="w-4 h-4" />
                 </Link>
               </div>
@@ -559,6 +563,16 @@ export default function AiSeoToolsPage() {
                     <td className="p-4 text-cyan-300 font-semibold">Supported (Distinguishes general technical guides from someone looking to hire a specialist in Perth)</td>
                     <td className="p-4 text-zinc-400">Not Supported</td>
                     <td className="p-4 text-zinc-500">Not Supported (Relies on exact-match text strings)</td>
+                  </tr>
+                  <tr>
+                    <td className="p-4 font-bold text-white">FAQ Schema, AEO Snippets &amp; @id Graphs</td>
+                    <td className="p-4 text-cyan-300 font-semibold">
+                      Validates connected <code className="font-mono">@id</code> entity graphs, <code className="font-mono">FAQPage</code> schema, and snippet passages - backed by{' '}
+                      <Link href="/services/geo-marketing" className="underline hover:text-white">GEO Marketing Services</Link> and{' '}
+                      <Link href="/knowledge-hub/what-is-aeo" className="underline hover:text-white">What is AEO?</Link>
+                    </td>
+                    <td className="p-4 text-zinc-400">Flat Disconnected JSON Snippets</td>
+                    <td className="p-4 text-zinc-500">Basic Rich-Result Check Only</td>
                   </tr>
                 </tbody>
               </table>
