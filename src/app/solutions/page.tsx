@@ -227,7 +227,7 @@ export default function SolutionsPage() {
         { title: "Prioritised 90-Day Plan", detail: "An ordered checklist of required technical fixes and page updates." },
         { title: "45-Minute Review Call", detail: "A direct walkthrough of findings and next steps with your team." }
       ],
-      turnaround: "5–7 business days",
+      turnaround: "5 business days",
       delivery: "Complete report and fix checklist",
       ctaLabel: "Commission Strategic Blueprint"
     },

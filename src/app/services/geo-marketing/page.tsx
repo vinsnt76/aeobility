@@ -253,6 +253,38 @@ export default function GeoMarketingPage() {
               </p>
             </div>
 
+            {/* GEO Audit & 5-Point System Download & Strategic Audit Bridge */}
+            <div className="p-5 rounded-xl bg-slate-900/70 border border-cyan-500/35 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div className="space-y-1">
+                <span className="text-xs font-mono uppercase tracking-wider text-cyan-300 font-bold block">
+                  5-Point GEO vs. SEO Audit Checklist
+                </span>
+                <p className="text-xs sm:text-sm text-zinc-300 font-serif leading-relaxed">
+                  Compare traditional SEO audit metrics against machine-readable GEO visibility signals (cosine similarity, entity clarity, location vector space, and RAG survival), or commission a full{' '}
+                  <Link href="/solutions/aeo-blueprint" className="text-cyan-400 underline hover:text-cyan-300 font-semibold">
+                    Strategic Audit
+                  </Link>
+                  .
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-2.5 shrink-0">
+                <a
+                  href="/files/5-Point-GEO-vs-SEO-Audit-Checklist_AEObility.pdf"
+                  download
+                  className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-white/5 border border-white/15 hover:border-cyan-400 text-white text-xs font-mono font-bold transition-colors"
+                >
+                  <span>Download 5-Point Checklist (PDF)</span>
+                </a>
+                <Link
+                  href="/solutions/aeo-blueprint"
+                  className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-cyan-400 hover:bg-cyan-300 text-black text-xs font-mono font-bold transition-colors"
+                >
+                  <span>Strategic Audit</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
+            </div>
+
             {/* Practical Evidence Block: 90-Day Build */}
             <div className="p-4 rounded-xl bg-cyan-950/30 border border-cyan-500/30 text-xs sm:text-sm text-cyan-200 font-serif leading-relaxed space-y-1">
               <strong className="text-white font-semibold font-sans block text-sm">How We Proved This: Our 90-Day Build</strong>

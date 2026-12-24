@@ -754,7 +754,7 @@ export default function GEOKnowledgeNodePage() {
                   href="/services/geo-marketing"
                   className="inline-flex items-center justify-center rounded-lg border border-slate-700 bg-slate-800 px-4 py-2 font-sans text-sm font-medium text-white hover:bg-slate-700"
                 >
-                  View GEO Marketing Services
+                  GEO Audit &amp; 5-Point System
                 </a>
                 <a
                   href="/services/aeo/local-business"
