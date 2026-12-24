@@ -366,6 +366,7 @@ export default function ContactForm() {
                 </label>
                 <select
                   id="category"
+                  required
                   value={formData.category}
                   onChange={(e) => setFormData({ ...formData, category: e.target.value })}
                   className="w-full h-11 px-4 rounded-xl bg-[#080B12] border border-slate-600 text-slate-100 focus:outline-none focus:border-aeo-cyan focus:ring-2 focus:ring-aeo-cyan/25 text-sm transition-all shadow-[inset_0_2px_4px_rgba(0,0,0,0.5)] cursor-pointer"

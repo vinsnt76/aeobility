@@ -106,7 +106,9 @@ export default function DiagnosticEngine() {
   const [telemetry, setTelemetry] = useState<TelemetryResult | null>(null);
   const [processingStage, setProcessingStage] = useState(0);
   const [isSplitRailActive, setIsSplitRailActive] = useState(false);
-  const hasAutoRunRef = useRef(false);
+  const lastAutoKeyRef = useRef<string | null>(null);
+  const scanInFlightRef = useRef(false);
+  const networkStartedRef = useRef(false);
 
   // Extract BPSTRAT product parameters from canonical schema & CBKL coverage
   const bpstratPrice = PRICING_CONFIG.blueprint.price;
@@ -132,7 +134,9 @@ export default function DiagnosticEngine() {
   ];
 
   const runScan = async (rawUrl: string, rawIntent: string) => {
-    if (!rawUrl || !rawIntent) return;
+    if (!rawUrl || !rawIntent || scanInFlightRef.current) return;
+    scanInFlightRef.current = true;
+    networkStartedRef.current = false;
 
     // Normalize URL
     let normalizedUrl = rawUrl.trim();
@@ -162,13 +166,28 @@ export default function DiagnosticEngine() {
     setStep('PROCESSING');
     setProcessingStage(0);
 
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 30000);
+
+    // Watchdog: if fetch never fires within 2s, fall back cleanly to manual INPUT view
+    const watchdogId = setTimeout(() => {
+      if (!networkStartedRef.current) {
+        controller.abort();
+        scanInFlightRef.current = false;
+        setStep('INPUT');
+      }
+    }, 2000);
+
     // Start background fetch with safe parsing
     const fetchPromise = (async () => {
       try {
+        networkStartedRef.current = true;
+        clearTimeout(watchdogId);
         const res = await fetch('/api/diagnostic', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ url: normalizedUrl, intent: rawIntent.trim() }),
+          signal: controller.signal,
         });
 
         const contentType = res.headers.get('content-type') || '';
@@ -188,6 +207,9 @@ export default function DiagnosticEngine() {
         }
       } catch (err: unknown) {
         throw err;
+      } finally {
+        clearTimeout(timeoutId);
+        clearTimeout(watchdogId);
       }
     })();
 
@@ -224,7 +246,7 @@ export default function DiagnosticEngine() {
     } catch (e: unknown) {
       console.error('Diagnostic engine fetch error:', e);
       const rawMsg = e instanceof Error ? e.message : 'Failed to fetch site information';
-      const cleanMsg = (rawMsg.includes('Unexpected token') || rawMsg.includes('JSON') || rawMsg.includes('An error'))
+      const cleanMsg = (rawMsg.includes('Unexpected token') || rawMsg.includes('JSON') || rawMsg.includes('An error') || rawMsg.includes('abort'))
         ? 'We were unable to reach or analyse this website. Please verify the URL is online and publicly accessible.'
         : rawMsg;
 
@@ -239,17 +261,33 @@ export default function DiagnosticEngine() {
         error: cleanMsg
       } as unknown as TelemetryResult);
       setStep('SCORE_REVEAL');
+    } finally {
+      scanInFlightRef.current = false;
     }
   };
 
   useEffect(() => {
-    const queryUrl = searchParams.get('url');
-    const queryIntent = searchParams.get('intent');
-    const auto = searchParams.get('auto');
+    const fallbackParams = typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
+    const queryUrl = searchParams.get('url') || fallbackParams?.get('url') || '';
+    const queryIntent = searchParams.get('intent') || fallbackParams?.get('intent') || '';
+    const auto = searchParams.get('auto') ?? fallbackParams?.get('auto');
 
-    if (queryUrl && queryIntent && auto !== 'false' && !hasAutoRunRef.current) {
-      hasAutoRunRef.current = true;
-      runScan(queryUrl, queryIntent);
+    if (queryUrl && queryIntent) {
+      setUrl(queryUrl);
+      setIntent(queryIntent);
+      const autoKey = `${queryUrl}|${queryIntent}`;
+      if (auto !== 'false' && lastAutoKeyRef.current !== autoKey && !scanInFlightRef.current) {
+        lastAutoKeyRef.current = autoKey;
+        const timer = setTimeout(() => {
+          runScan(queryUrl, queryIntent);
+        }, 0);
+        return () => {
+          clearTimeout(timer);
+          if (!networkStartedRef.current) {
+            lastAutoKeyRef.current = null;
+          }
+        };
+      }
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [searchParams]);
@@ -469,6 +507,19 @@ export default function DiagnosticEngine() {
                 );
               })}
             </div>
+
+            <div className="pt-2 flex justify-end">
+              <button
+                type="button"
+                onClick={() => {
+                  scanInFlightRef.current = false;
+                  setStep('INPUT');
+                }}
+                className="text-xs font-mono text-zinc-400 hover:text-cyan-300 underline cursor-pointer"
+              >
+                Switch to manual scan
+              </button>
+            </div>
           </div>
         )}
 
@@ -664,7 +715,7 @@ export default function DiagnosticEngine() {
                         },
                         {
                           step: 4,
-                          title: `Execute 10-Day Implementation Roadmap`,
+                          title: `Execute 90-Day Blueprint Roadmap`,
                           description: `Use the Strategic Blueprint to prioritise and resolve the highest-impact technical, content, and entity actions.`
                         }
                       ];
@@ -692,7 +743,7 @@ export default function DiagnosticEngine() {
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-[11px] font-mono text-zinc-400">
                   <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
                     <span className="flex items-center gap-1 text-emerald-400">
-                      <CheckCircle2 className="w-3.5 h-3.5 shrink-0" /> 10-business-day delivery
+                      <CheckCircle2 className="w-3.5 h-3.5 shrink-0" /> 5-business-day delivery
                     </span>
                     <span className="flex items-center gap-1 text-emerald-400">
                       <CheckCircle2 className="w-3.5 h-3.5 shrink-0" /> 100% credited to sprints
@@ -738,7 +789,7 @@ export default function DiagnosticEngine() {
                   <p className="text-[12px] text-[#94A3B8] font-mono text-center pt-0.5 flex items-center justify-center gap-1.5 flex-wrap">
                     <span>🔒 100% Deterministic Schema Guarantee</span>
                     <span>&bull;</span>
-                    <span>10-Day Delivery</span>
+                    <span>5-Business-Day Delivery</span>
                     <span>&bull;</span>
                     <span>Full Implementation Code</span>
                   </p>
@@ -986,7 +1037,7 @@ export default function DiagnosticEngine() {
                     },
                     {
                       step: 4,
-                      title: `Execute 10-Day Implementation Roadmap`,
+                      title: `Execute 90-Day Blueprint Roadmap`,
                       description: `Use the Strategic Blueprint to prioritise and resolve the highest-impact technical, content, and entity actions.`
                     }
                   ]
@@ -1011,7 +1062,7 @@ export default function DiagnosticEngine() {
           {/* 6. Commercial Resolution & Verification Footer */}
           <div className="pt-2 border-t border-slate-200 flex items-center justify-between text-[8px] text-slate-600 font-mono">
             <div>
-              <span className="font-bold text-slate-900">Recommended Next Step:</span> Strategic Blueprint (${bpstratPrice} AUD ex. GST) • 10-day delivery • 100% credited to sprints
+              <span className="font-bold text-slate-900">Recommended Next Step:</span> Strategic Blueprint (${bpstratPrice} AUD ex. GST) • 5-business-day delivery • 100% credited to sprints
             </div>
             <div className="text-right">
               <span className="font-bold text-slate-900">Direct Link:</span> https://aeobility.com.au/solutions/aeo-blueprint

@@ -136,7 +136,7 @@ export async function generateInsightEngineResult(
       },
       {
         step: 4,
-        title: `Execute 10-Day Implementation Roadmap`,
+        title: `Execute 90-Day Blueprint Roadmap`,
         description: `Use the Strategic Blueprint to resolve the "${blindSpotTitle}" gap on ${domainLabel} and lock in top AI search recommendations.`
       }
     ]
@@ -230,7 +230,7 @@ export async function generateInsightEngineResult(
         },
         {
           "step": 4,
-          "title": "Execute 10-Day Implementation Roadmap",
+          "title": "Execute 90-Day Blueprint Roadmap",
           "description": "How the Strategic Blueprint prioritises and resolves ${domainLabel}'s high-impact gaps."
         }
       ]
